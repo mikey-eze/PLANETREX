@@ -1,0 +1,2740 @@
+{
+  "paired": false,
+  "resource_score": null,
+  "planetary": {
+    "jezero": {
+      "context": "Past lake and rock-water interaction. Modern local ice not assessed.",
+      "source": "https://www.nasa.gov/missions/mars-2020-perseverance/nasas-perseverance-makes-new-discoveries-in-mars-jezero-crater/",
+      "ice_mass_fraction": null
+    },
+    "hadley": {
+      "context": "Water measured in lunar volcanic glass is sample-scale evidence. No local ice estimate.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4128269/",
+      "sample_context": "https://ntrs.nasa.gov/citations/20070025090",
+      "ice_mass_fraction": null
+    }
+  },
+  "scope": "2025 grid-point snow and precipitation. Natural Earth map intersections within 12 km are review flags only. No groundwater or buried ice inference.",
+  "ranked_review": {
+    "jezero": {
+      "100": [
+        [
+          5,
+          "earth_+60_+010",
+          [
+            "lakes"
+          ]
+        ],
+        [
+          23,
+          "earth_+60_-150",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          30,
+          "refined_-14.5500_-69.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          55,
+          "refined_-15.4500_-70.0000",
+          [
+            "lakes"
+          ]
+        ],
+        [
+          70,
+          "earth_-75_-130",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          75,
+          "refined_-29.5500_-70.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          83,
+          "refined_-30.4500_-70.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          87,
+          "refined_-29.5500_-70.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          91,
+          "refined_-29.5500_-69.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          92,
+          "refined_-30.0000_-69.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          93,
+          "refined_-30.4500_-69.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          95,
+          "earth_-30_-070",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          96,
+          "refined_+45.4500_+10.4500",
+          [
+            "lakes"
+          ]
+        ],
+        [
+          98,
+          "refined_-15.4500_-69.5500",
+          [
+            "lakes"
+          ]
+        ],
+        [
+          104,
+          "earth_-75_-070",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          108,
+          "earth_-75_+070",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          109,
+          "refined_+74.5500_-30.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          110,
+          "refined_+74.5500_-29.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          114,
+          "earth_-75_-010",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          115,
+          "earth_+75_-050",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          116,
+          "refined_+75.0000_-29.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          118,
+          "refined_+74.5500_-30.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          119,
+          "earth_-75_+030",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          121,
+          "earth_+75_-030",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          124,
+          "earth_-75_-090",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          128,
+          "refined_+75.4500_-29.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          129,
+          "refined_+75.0000_-30.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          130,
+          "refined_+75.4500_-30.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          131,
+          "earth_-75_+150",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          133,
+          "refined_-75.4500_+129.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          134,
+          "refined_+75.4500_-30.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          135,
+          "earth_-75_+050",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          136,
+          "earth_-75_+110",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          137,
+          "refined_-75.0000_+129.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          138,
+          "refined_-75.0000_+90.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          139,
+          "earth_-75_+130",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          140,
+          "refined_-75.4500_+130.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          141,
+          "earth_-75_+090",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          142,
+          "refined_-74.5500_+130.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          143,
+          "refined_-74.5500_+129.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          144,
+          "refined_-75.0000_+130.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          145,
+          "refined_-75.4500_+130.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          146,
+          "earth_-75_+010",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          147,
+          "refined_-74.5500_+90.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          148,
+          "refined_-75.0000_+89.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          149,
+          "refined_-75.4500_+90.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          150,
+          "refined_-75.4500_+89.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          151,
+          "refined_-74.5500_+130.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          152,
+          "refined_-74.5500_+90.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          153,
+          "refined_-75.4500_+90.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          155,
+          "refined_-74.5500_+89.5500",
+          [
+            "glaciated_areas"
+          ]
+        ]
+      ],
+      "200": [
+        [
+          7,
+          "earth_+60_+010",
+          [
+            "lakes"
+          ]
+        ],
+        [
+          8,
+          "earth_+60_-150",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          34,
+          "refined_-15.4500_-70.0000",
+          [
+            "lakes"
+          ]
+        ],
+        [
+          45,
+          "earth_-75_-130",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          53,
+          "refined_-14.5500_-69.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          83,
+          "refined_-29.5500_-70.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          89,
+          "refined_-30.4500_-70.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          91,
+          "refined_-29.5500_-70.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          93,
+          "refined_-15.4500_-69.5500",
+          [
+            "lakes"
+          ]
+        ],
+        [
+          94,
+          "refined_+45.4500_+10.4500",
+          [
+            "lakes"
+          ]
+        ],
+        [
+          95,
+          "refined_-29.5500_-69.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          96,
+          "refined_-30.4500_-69.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          100,
+          "refined_-30.0000_-69.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          101,
+          "earth_-75_-070",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          102,
+          "earth_-30_-070",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          108,
+          "refined_+74.5500_-30.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          109,
+          "earth_-75_+070",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          110,
+          "refined_+74.5500_-29.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          114,
+          "earth_-75_-010",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          115,
+          "refined_+75.0000_-29.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          117,
+          "refined_+74.5500_-30.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          118,
+          "earth_+75_-050",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          121,
+          "earth_+75_-030",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          123,
+          "earth_-75_+030",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          125,
+          "earth_-75_-090",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          127,
+          "refined_+75.0000_-30.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          129,
+          "refined_+75.4500_-29.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          130,
+          "refined_+75.4500_-30.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          131,
+          "earth_-75_+150",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          133,
+          "refined_+75.4500_-30.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          134,
+          "refined_-75.4500_+129.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          135,
+          "refined_-75.0000_+90.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          136,
+          "refined_-75.0000_+129.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          137,
+          "earth_-75_+090",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          138,
+          "refined_-75.4500_+130.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          139,
+          "earth_-75_+130",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          140,
+          "earth_-75_+050",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          141,
+          "refined_-75.0000_+130.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          142,
+          "earth_-75_+110",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          143,
+          "refined_-74.5500_+130.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          144,
+          "refined_-75.4500_+130.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          145,
+          "refined_-74.5500_+90.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          147,
+          "refined_-74.5500_+129.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          148,
+          "earth_-75_+010",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          149,
+          "refined_-75.4500_+90.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          150,
+          "refined_-75.0000_+89.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          151,
+          "refined_-75.4500_+89.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          152,
+          "refined_-74.5500_+90.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          153,
+          "refined_-75.4500_+90.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          154,
+          "refined_-74.5500_+130.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          156,
+          "refined_-74.5500_+89.5500",
+          [
+            "glaciated_areas"
+          ]
+        ]
+      ]
+    },
+    "hadley": {
+      "100": [
+        [
+          15,
+          "refined_-14.5500_-69.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          16,
+          "earth_+60_+010",
+          [
+            "lakes"
+          ]
+        ],
+        [
+          19,
+          "refined_-29.5500_-70.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          34,
+          "earth_+60_-150",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          37,
+          "refined_-29.5500_-69.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          41,
+          "refined_-30.4500_-69.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          43,
+          "refined_-30.4500_-70.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          48,
+          "refined_-29.5500_-70.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          52,
+          "refined_-30.0000_-69.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          62,
+          "earth_-30_-070",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          88,
+          "refined_-15.4500_-70.0000",
+          [
+            "lakes"
+          ]
+        ],
+        [
+          95,
+          "earth_-75_-130",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          98,
+          "refined_+45.4500_+10.4500",
+          [
+            "lakes"
+          ]
+        ],
+        [
+          105,
+          "refined_-15.4500_-69.5500",
+          [
+            "lakes"
+          ]
+        ],
+        [
+          106,
+          "earth_-75_-070",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          111,
+          "earth_-75_+070",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          112,
+          "earth_-75_-010",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          113,
+          "refined_+74.5500_-30.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          116,
+          "refined_+74.5500_-29.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          118,
+          "earth_-75_+030",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          122,
+          "earth_+75_-050",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          124,
+          "refined_+74.5500_-30.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          125,
+          "refined_+75.0000_-29.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          126,
+          "earth_-75_-090",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          127,
+          "earth_+75_-030",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          128,
+          "earth_-75_+050",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          129,
+          "refined_+75.4500_-29.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          130,
+          "earth_-75_+110",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          132,
+          "earth_-75_+150",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          133,
+          "refined_+75.0000_-30.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          134,
+          "refined_+75.4500_-30.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          135,
+          "refined_-75.4500_+129.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          136,
+          "refined_-74.5500_+130.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          137,
+          "earth_-75_+130",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          138,
+          "refined_-74.5500_+129.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          139,
+          "refined_-75.4500_+130.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          140,
+          "refined_-75.0000_+129.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          141,
+          "earth_-75_+010",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          142,
+          "refined_-75.4500_+130.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          143,
+          "refined_-75.0000_+130.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          144,
+          "refined_-75.0000_+90.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          145,
+          "refined_+75.4500_-30.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          146,
+          "earth_-75_+090",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          147,
+          "refined_-74.5500_+130.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          148,
+          "refined_-75.0000_+89.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          149,
+          "refined_-75.4500_+89.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          150,
+          "refined_-75.4500_+90.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          151,
+          "refined_-74.5500_+90.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          153,
+          "refined_-75.4500_+90.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          154,
+          "refined_-74.5500_+90.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          155,
+          "refined_-74.5500_+89.5500",
+          [
+            "glaciated_areas"
+          ]
+        ]
+      ],
+      "200": [
+        [
+          6,
+          "earth_+60_-150",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          17,
+          "refined_-14.5500_-69.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          22,
+          "refined_-29.5500_-70.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          30,
+          "earth_+60_+010",
+          [
+            "lakes"
+          ]
+        ],
+        [
+          37,
+          "refined_-30.4500_-69.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          38,
+          "refined_-29.5500_-69.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          48,
+          "refined_-30.4500_-70.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          50,
+          "refined_-29.5500_-70.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          58,
+          "refined_-15.4500_-70.0000",
+          [
+            "lakes"
+          ]
+        ],
+        [
+          59,
+          "refined_-30.0000_-69.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          67,
+          "earth_-30_-070",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          92,
+          "earth_-75_-130",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          100,
+          "refined_+45.4500_+10.4500",
+          [
+            "lakes"
+          ]
+        ],
+        [
+          106,
+          "earth_-75_-070",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          107,
+          "refined_-15.4500_-69.5500",
+          [
+            "lakes"
+          ]
+        ],
+        [
+          111,
+          "refined_+74.5500_-30.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          112,
+          "refined_+74.5500_-29.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          114,
+          "earth_-75_+070",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          119,
+          "earth_-75_-010",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          120,
+          "refined_+74.5500_-30.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          121,
+          "refined_+75.0000_-29.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          124,
+          "earth_+75_-050",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          126,
+          "earth_+75_-030",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          127,
+          "earth_-75_+030",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          128,
+          "earth_-75_-090",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          129,
+          "refined_+75.0000_-30.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          130,
+          "refined_+75.4500_-29.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          131,
+          "refined_+75.4500_-30.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          132,
+          "earth_-75_+150",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          133,
+          "refined_-75.4500_+129.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          135,
+          "refined_+75.4500_-30.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          136,
+          "earth_-75_+050",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          137,
+          "refined_-75.4500_+130.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          138,
+          "earth_-75_+110",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          139,
+          "refined_-75.0000_+129.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          140,
+          "refined_-75.0000_+90.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          141,
+          "earth_-75_+130",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          142,
+          "earth_-75_+090",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          143,
+          "refined_-74.5500_+130.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          144,
+          "refined_-74.5500_+129.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          145,
+          "refined_-75.0000_+130.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          146,
+          "refined_-75.4500_+130.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          147,
+          "earth_-75_+010",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          148,
+          "refined_-74.5500_+90.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          149,
+          "refined_-75.4500_+90.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          150,
+          "refined_-75.0000_+89.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          151,
+          "refined_-75.4500_+89.5500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          152,
+          "refined_-74.5500_+90.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          153,
+          "refined_-74.5500_+130.4500",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          154,
+          "refined_-75.4500_+90.0000",
+          [
+            "glaciated_areas"
+          ]
+        ],
+        [
+          155,
+          "refined_-74.5500_+89.5500",
+          [
+            "glaciated_areas"
+          ]
+        ]
+      ]
+    }
+  },
+  "earth": {
+    "earth_-75_-130": {
+      "lat": -75,
+      "lon": -130,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 1180.41
+    },
+    "earth_-75_-090": {
+      "lat": -75,
+      "lon": -90,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 400.01
+    },
+    "earth_-75_-070": {
+      "lat": -75,
+      "lon": -70,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 275.7
+    },
+    "earth_-75_-010": {
+      "lat": -75,
+      "lon": -10,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 240.74
+    },
+    "earth_-75_+010": {
+      "lat": -75,
+      "lon": 10,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 57.12
+    },
+    "earth_-75_+030": {
+      "lat": -75,
+      "lon": 30,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 80.19
+    },
+    "earth_-75_+050": {
+      "lat": -75,
+      "lon": 50,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 46.86
+    },
+    "earth_-75_+070": {
+      "lat": -75,
+      "lon": 70,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 131.41
+    },
+    "earth_-75_+090": {
+      "lat": -75,
+      "lon": 90,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 69.38
+    },
+    "earth_-75_+110": {
+      "lat": -75,
+      "lon": 110,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 34.9
+    },
+    "earth_-75_+130": {
+      "lat": -75,
+      "lon": 130,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 31.79
+    },
+    "earth_-75_+150": {
+      "lat": -75,
+      "lon": 150,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 59.34
+    },
+    "earth_-45_-070": {
+      "lat": -45,
+      "lon": -70,
+      "map_review": [],
+      "positive_snow_months": 10,
+      "estimated_precip_mm": 379.66
+    },
+    "earth_-45_+170": {
+      "lat": -45,
+      "lon": 170,
+      "map_review": [],
+      "positive_snow_months": 8,
+      "estimated_precip_mm": 770.55
+    },
+    "earth_-30_-070": {
+      "lat": -30,
+      "lon": -70,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": 12,
+      "estimated_precip_mm": 102.15
+    },
+    "earth_-30_+030": {
+      "lat": -30,
+      "lon": 30,
+      "map_review": [],
+      "positive_snow_months": 5,
+      "estimated_precip_mm": 2404.05
+    },
+    "earth_-30_+130": {
+      "lat": -30,
+      "lon": 130,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 150.39
+    },
+    "earth_-30_+150": {
+      "lat": -30,
+      "lon": 150,
+      "map_review": [],
+      "positive_snow_months": 1,
+      "estimated_precip_mm": 668.91
+    },
+    "earth_-15_-070": {
+      "lat": -15,
+      "lon": -70,
+      "map_review": [],
+      "positive_snow_months": 12,
+      "estimated_precip_mm": 661.92
+    },
+    "earth_-15_-050": {
+      "lat": -15,
+      "lon": -50,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 894.01
+    },
+    "earth_-15_+030": {
+      "lat": -15,
+      "lon": 30,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 749.69
+    },
+    "earth_-15_+050": {
+      "lat": -15,
+      "lon": 50,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 2069.03
+    },
+    "earth_-15_+130": {
+      "lat": -15,
+      "lon": 130,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 767.29
+    },
+    "earth_+00_-090": {
+      "lat": 0,
+      "lon": -90,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 427.08
+    },
+    "earth_+00_-070": {
+      "lat": 0,
+      "lon": -70,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 2751.57
+    },
+    "earth_+00_-050": {
+      "lat": 0,
+      "lon": -50,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 1855.13
+    },
+    "earth_+00_+010": {
+      "lat": 0,
+      "lon": 10,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 1506.63
+    },
+    "earth_+00_+030": {
+      "lat": 0,
+      "lon": 30,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 1068.9
+    },
+    "earth_+00_+110": {
+      "lat": 0,
+      "lon": 110,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 3436.51
+    },
+    "earth_+00_+130": {
+      "lat": 0,
+      "lon": 130,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 2633.44
+    },
+    "earth_+15_-090": {
+      "lat": 15,
+      "lon": -90,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 1189.85
+    },
+    "earth_+15_-010": {
+      "lat": 15,
+      "lon": -10,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 312.53
+    },
+    "earth_+15_+010": {
+      "lat": 15,
+      "lon": 10,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 428.16
+    },
+    "earth_+15_+030": {
+      "lat": 15,
+      "lon": 30,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 239.32
+    },
+    "earth_+15_+050": {
+      "lat": 15,
+      "lon": 50,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 21.29
+    },
+    "earth_+30_-110": {
+      "lat": 30,
+      "lon": -110,
+      "map_review": [],
+      "positive_snow_months": 1,
+      "estimated_precip_mm": 465.28
+    },
+    "earth_+30_-090": {
+      "lat": 30,
+      "lon": -90,
+      "map_review": [],
+      "positive_snow_months": 3,
+      "estimated_precip_mm": 1338.63
+    },
+    "earth_+30_+010": {
+      "lat": 30,
+      "lon": 10,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 50.46
+    },
+    "earth_+30_+030": {
+      "lat": 30,
+      "lon": 30,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 113.92
+    },
+    "earth_+30_+050": {
+      "lat": 30,
+      "lon": 50,
+      "map_review": [],
+      "positive_snow_months": 4,
+      "estimated_precip_mm": 350.36
+    },
+    "earth_+30_+070": {
+      "lat": 30,
+      "lon": 70,
+      "map_review": [],
+      "positive_snow_months": 1,
+      "estimated_precip_mm": 288.84
+    },
+    "earth_+30_+090": {
+      "lat": 30,
+      "lon": 90,
+      "map_review": [],
+      "positive_snow_months": 12,
+      "estimated_precip_mm": 452.13
+    },
+    "earth_+30_+110": {
+      "lat": 30,
+      "lon": 110,
+      "map_review": [],
+      "positive_snow_months": 6,
+      "estimated_precip_mm": 1739.75
+    },
+    "earth_+45_-110": {
+      "lat": 45,
+      "lon": -110,
+      "map_review": [],
+      "positive_snow_months": 12,
+      "estimated_precip_mm": 743.13
+    },
+    "earth_+45_-090": {
+      "lat": 45,
+      "lon": -90,
+      "map_review": [],
+      "positive_snow_months": 8,
+      "estimated_precip_mm": 905.11
+    },
+    "earth_+45_-070": {
+      "lat": 45,
+      "lon": -70,
+      "map_review": [],
+      "positive_snow_months": 8,
+      "estimated_precip_mm": 974.02
+    },
+    "earth_+45_+010": {
+      "lat": 45,
+      "lon": 10,
+      "map_review": [],
+      "positive_snow_months": 5,
+      "estimated_precip_mm": 1486.33
+    },
+    "earth_+45_+050": {
+      "lat": 45,
+      "lon": 50,
+      "map_review": [],
+      "positive_snow_months": 4,
+      "estimated_precip_mm": 157.52
+    },
+    "earth_+45_+070": {
+      "lat": 45,
+      "lon": 70,
+      "map_review": [],
+      "positive_snow_months": 5,
+      "estimated_precip_mm": 95.17
+    },
+    "earth_+45_+090": {
+      "lat": 45,
+      "lon": 90,
+      "map_review": [],
+      "positive_snow_months": 8,
+      "estimated_precip_mm": 207.18
+    },
+    "earth_+45_+110": {
+      "lat": 45,
+      "lon": 110,
+      "map_review": [],
+      "positive_snow_months": 8,
+      "estimated_precip_mm": 177.94
+    },
+    "earth_+45_+130": {
+      "lat": 45,
+      "lon": 130,
+      "map_review": [],
+      "positive_snow_months": 8,
+      "estimated_precip_mm": 594.92
+    },
+    "earth_+60_-150": {
+      "lat": 60,
+      "lon": -150,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": 12,
+      "estimated_precip_mm": 3864.17
+    },
+    "earth_+60_-130": {
+      "lat": 60,
+      "lon": -130,
+      "map_review": [],
+      "positive_snow_months": 11,
+      "estimated_precip_mm": 689.4
+    },
+    "earth_+60_-110": {
+      "lat": 60,
+      "lon": -110,
+      "map_review": [],
+      "positive_snow_months": 9,
+      "estimated_precip_mm": 446.69
+    },
+    "earth_+60_-070": {
+      "lat": 60,
+      "lon": -70,
+      "map_review": [],
+      "positive_snow_months": 11,
+      "estimated_precip_mm": 751.74
+    },
+    "earth_+60_+010": {
+      "lat": 60,
+      "lon": 10,
+      "map_review": [
+        "lakes"
+      ],
+      "positive_snow_months": 10,
+      "estimated_precip_mm": 1118.83
+    },
+    "earth_+60_+030": {
+      "lat": 60,
+      "lon": 30,
+      "map_review": [],
+      "positive_snow_months": 8,
+      "estimated_precip_mm": 887.74
+    },
+    "earth_+60_+050": {
+      "lat": 60,
+      "lon": 50,
+      "map_review": [],
+      "positive_snow_months": 9,
+      "estimated_precip_mm": 939.48
+    },
+    "earth_+60_+070": {
+      "lat": 60,
+      "lon": 70,
+      "map_review": [],
+      "positive_snow_months": 9,
+      "estimated_precip_mm": 834.42
+    },
+    "earth_+60_+090": {
+      "lat": 60,
+      "lon": 90,
+      "map_review": [],
+      "positive_snow_months": 10,
+      "estimated_precip_mm": 870.79
+    },
+    "earth_+60_+110": {
+      "lat": 60,
+      "lon": 110,
+      "map_review": [],
+      "positive_snow_months": 10,
+      "estimated_precip_mm": 668.3
+    },
+    "earth_+60_+130": {
+      "lat": 60,
+      "lon": 130,
+      "map_review": [],
+      "positive_snow_months": 9,
+      "estimated_precip_mm": 458.46
+    },
+    "earth_+60_+150": {
+      "lat": 60,
+      "lon": 150,
+      "map_review": [],
+      "positive_snow_months": 10,
+      "estimated_precip_mm": 1070.46
+    },
+    "earth_+60_+170": {
+      "lat": 60,
+      "lon": 170,
+      "map_review": [],
+      "positive_snow_months": 9,
+      "estimated_precip_mm": 980.47
+    },
+    "earth_+75_-110": {
+      "lat": 75,
+      "lon": -110,
+      "map_review": [],
+      "positive_snow_months": 12,
+      "estimated_precip_mm": 408.35
+    },
+    "earth_+75_-090": {
+      "lat": 75,
+      "lon": -90,
+      "map_review": [],
+      "positive_snow_months": 12,
+      "estimated_precip_mm": 369.89
+    },
+    "earth_+75_-050": {
+      "lat": 75,
+      "lon": -50,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 581.58
+    },
+    "earth_+75_-030": {
+      "lat": 75,
+      "lon": -30,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 136.86
+    },
+    "earth_+75_+090": {
+      "lat": 75,
+      "lon": 90,
+      "map_review": [],
+      "positive_snow_months": 12,
+      "estimated_precip_mm": 505.1
+    },
+    "earth_+75_+110": {
+      "lat": 75,
+      "lon": 110,
+      "map_review": [],
+      "positive_snow_months": 12,
+      "estimated_precip_mm": 362.72
+    },
+    "earth_+75_+150": {
+      "lat": 75,
+      "lon": 150,
+      "map_review": [],
+      "positive_snow_months": 12,
+      "estimated_precip_mm": 401.33
+    },
+    "refined_-15.0000_-49.5500": {
+      "lat": -15,
+      "lon": -49.55,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 859.86
+    },
+    "refined_-14.5500_-50.0000": {
+      "lat": -14.55,
+      "lon": -50,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 919.95
+    },
+    "refined_-15.0000_-50.4500": {
+      "lat": -15,
+      "lon": -50.45,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 904.56
+    },
+    "refined_-15.4500_-50.0000": {
+      "lat": -15.45,
+      "lon": -50,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 925.83
+    },
+    "refined_-14.5500_-49.5500": {
+      "lat": -14.55,
+      "lon": -49.55,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 903.64
+    },
+    "refined_-14.5500_-50.4500": {
+      "lat": -14.55,
+      "lon": -50.45,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 914.14
+    },
+    "refined_-15.4500_-49.5500": {
+      "lat": -15.45,
+      "lon": -49.55,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 853.67
+    },
+    "refined_-15.4500_-50.4500": {
+      "lat": -15.45,
+      "lon": -50.45,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 930.42
+    },
+    "refined_-30.0000_+150.4500": {
+      "lat": -30,
+      "lon": 150.45,
+      "map_review": [],
+      "positive_snow_months": 4,
+      "estimated_precip_mm": 768.25
+    },
+    "refined_-29.5500_+150.0000": {
+      "lat": -29.55,
+      "lon": 150,
+      "map_review": [],
+      "positive_snow_months": 1,
+      "estimated_precip_mm": 622.65
+    },
+    "refined_-30.0000_+149.5500": {
+      "lat": -30,
+      "lon": 149.55,
+      "map_review": [],
+      "positive_snow_months": 1,
+      "estimated_precip_mm": 560.64
+    },
+    "refined_-30.4500_+150.0000": {
+      "lat": -30.45,
+      "lon": 150,
+      "map_review": [],
+      "positive_snow_months": 2,
+      "estimated_precip_mm": 701.66
+    },
+    "refined_-29.5500_+150.4500": {
+      "lat": -29.55,
+      "lon": 150.45,
+      "map_review": [],
+      "positive_snow_months": 4,
+      "estimated_precip_mm": 718.77
+    },
+    "refined_-29.5500_+149.5500": {
+      "lat": -29.55,
+      "lon": 149.55,
+      "map_review": [],
+      "positive_snow_months": 1,
+      "estimated_precip_mm": 543.94
+    },
+    "refined_-30.4500_+150.4500": {
+      "lat": -30.45,
+      "lon": 150.45,
+      "map_review": [],
+      "positive_snow_months": 4,
+      "estimated_precip_mm": 776.91
+    },
+    "refined_-30.4500_+149.5500": {
+      "lat": -30.45,
+      "lon": 149.55,
+      "map_review": [],
+      "positive_snow_months": 2,
+      "estimated_precip_mm": 592.5
+    },
+    "refined_-30.0000_-69.5500": {
+      "lat": -30,
+      "lon": -69.55,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": 12,
+      "estimated_precip_mm": 230.43
+    },
+    "refined_-29.5500_-70.0000": {
+      "lat": -29.55,
+      "lon": -70,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": 11,
+      "estimated_precip_mm": 104.13
+    },
+    "refined_-30.0000_-70.4500": {
+      "lat": -30,
+      "lon": -70.45,
+      "map_review": [],
+      "positive_snow_months": 11,
+      "estimated_precip_mm": 99.44
+    },
+    "refined_-30.4500_-70.0000": {
+      "lat": -30.45,
+      "lon": -70,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": 11,
+      "estimated_precip_mm": 141.99
+    },
+    "refined_-29.5500_-69.5500": {
+      "lat": -29.55,
+      "lon": -69.55,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": 11,
+      "estimated_precip_mm": 249.4
+    },
+    "refined_-29.5500_-70.4500": {
+      "lat": -29.55,
+      "lon": -70.45,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": 12,
+      "estimated_precip_mm": 89.01
+    },
+    "refined_-30.4500_-69.5500": {
+      "lat": -30.45,
+      "lon": -69.55,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": 12,
+      "estimated_precip_mm": 231.04
+    },
+    "refined_-30.4500_-70.4500": {
+      "lat": -30.45,
+      "lon": -70.45,
+      "map_review": [],
+      "positive_snow_months": 11,
+      "estimated_precip_mm": 112.84
+    },
+    "refined_+15.0000_-89.5500": {
+      "lat": 15,
+      "lon": -89.55,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 909.95
+    },
+    "refined_+15.4500_-90.0000": {
+      "lat": 15.45,
+      "lon": -90,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 1252.19
+    },
+    "refined_+15.0000_-90.4500": {
+      "lat": 15,
+      "lon": -90.45,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 1858.57
+    },
+    "refined_+14.5500_-90.0000": {
+      "lat": 14.55,
+      "lon": -90,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 1242.84
+    },
+    "refined_+15.4500_-89.5500": {
+      "lat": 15.45,
+      "lon": -89.55,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 1011.78
+    },
+    "refined_+15.4500_-90.4500": {
+      "lat": 15.45,
+      "lon": -90.45,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 1747.01
+    },
+    "refined_+14.5500_-89.5500": {
+      "lat": 14.55,
+      "lon": -89.55,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 1045.48
+    },
+    "refined_+14.5500_-90.4500": {
+      "lat": 14.55,
+      "lon": -90.45,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 1870.43
+    },
+    "refined_-75.0000_+90.4500": {
+      "lat": -75,
+      "lon": 90.45,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 66.03
+    },
+    "refined_-74.5500_+90.0000": {
+      "lat": -74.55,
+      "lon": 90,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 71.22
+    },
+    "refined_-75.0000_+89.5500": {
+      "lat": -75,
+      "lon": 89.55,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 72.42
+    },
+    "refined_-75.4500_+90.0000": {
+      "lat": -75.45,
+      "lon": 90,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 65.71
+    },
+    "refined_-74.5500_+90.4500": {
+      "lat": -74.55,
+      "lon": 90.45,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 68.8
+    },
+    "refined_-74.5500_+89.5500": {
+      "lat": -74.55,
+      "lon": 89.55,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 73.95
+    },
+    "refined_-75.4500_+90.4500": {
+      "lat": -75.45,
+      "lon": 90.45,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 61.45
+    },
+    "refined_-75.4500_+89.5500": {
+      "lat": -75.45,
+      "lon": 89.55,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 69.06
+    },
+    "refined_-75.0000_+130.4500": {
+      "lat": -75,
+      "lon": 130.45,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 31.79
+    },
+    "refined_-74.5500_+130.0000": {
+      "lat": -74.55,
+      "lon": 130,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 35.15
+    },
+    "refined_-75.0000_+129.5500": {
+      "lat": -75,
+      "lon": 129.55,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 31.18
+    },
+    "refined_-75.4500_+130.0000": {
+      "lat": -75.45,
+      "lon": 130,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 28.4
+    },
+    "refined_-74.5500_+130.4500": {
+      "lat": -74.55,
+      "lon": 130.45,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 35.76
+    },
+    "refined_-74.5500_+129.5500": {
+      "lat": -74.55,
+      "lon": 129.55,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 35.44
+    },
+    "refined_-75.4500_+130.4500": {
+      "lat": -75.45,
+      "lon": 130.45,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 28.74
+    },
+    "refined_-75.4500_+129.5500": {
+      "lat": -75.45,
+      "lon": 129.55,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 27.8
+    },
+    "refined_+60.0000_+150.4500": {
+      "lat": 60,
+      "lon": 150.45,
+      "map_review": [],
+      "positive_snow_months": 10,
+      "estimated_precip_mm": 967.54
+    },
+    "refined_+60.4500_+150.0000": {
+      "lat": 60.45,
+      "lon": 150,
+      "map_review": [],
+      "positive_snow_months": 11,
+      "estimated_precip_mm": 883.01
+    },
+    "refined_+60.0000_+149.5500": {
+      "lat": 60,
+      "lon": 149.55,
+      "map_review": [],
+      "positive_snow_months": 10,
+      "estimated_precip_mm": 1002.92
+    },
+    "refined_+59.5500_+150.0000": {
+      "lat": 59.55,
+      "lon": 150,
+      "map_review": [],
+      "positive_snow_months": 9,
+      "estimated_precip_mm": 938.17
+    },
+    "refined_+60.4500_+150.4500": {
+      "lat": 60.45,
+      "lon": 150.45,
+      "map_review": [],
+      "positive_snow_months": 11,
+      "estimated_precip_mm": 900.1
+    },
+    "refined_+60.4500_+149.5500": {
+      "lat": 60.45,
+      "lon": 149.55,
+      "map_review": [],
+      "positive_snow_months": 11,
+      "estimated_precip_mm": 796.39
+    },
+    "refined_+59.5500_+150.4500": {
+      "lat": 59.55,
+      "lon": 150.45,
+      "map_review": [],
+      "positive_snow_months": 9,
+      "estimated_precip_mm": 862.41
+    },
+    "refined_+59.5500_+149.5500": {
+      "lat": 59.55,
+      "lon": 149.55,
+      "map_review": [],
+      "positive_snow_months": 9,
+      "estimated_precip_mm": 982.22
+    },
+    "refined_-15.0000_-69.5500": {
+      "lat": -15,
+      "lon": -69.55,
+      "map_review": [],
+      "positive_snow_months": 12,
+      "estimated_precip_mm": 717.39
+    },
+    "refined_-14.5500_-70.0000": {
+      "lat": -14.55,
+      "lon": -70,
+      "map_review": [],
+      "positive_snow_months": 12,
+      "estimated_precip_mm": 777.37
+    },
+    "refined_-15.0000_-70.4500": {
+      "lat": -15,
+      "lon": -70.45,
+      "map_review": [],
+      "positive_snow_months": 12,
+      "estimated_precip_mm": 661.33
+    },
+    "refined_-15.4500_-70.0000": {
+      "lat": -15.45,
+      "lon": -70,
+      "map_review": [
+        "lakes"
+      ],
+      "positive_snow_months": 12,
+      "estimated_precip_mm": 656.81
+    },
+    "refined_-14.5500_-69.5500": {
+      "lat": -14.55,
+      "lon": -69.55,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": 12,
+      "estimated_precip_mm": 908.5
+    },
+    "refined_-14.5500_-70.4500": {
+      "lat": -14.55,
+      "lon": -70.45,
+      "map_review": [],
+      "positive_snow_months": 12,
+      "estimated_precip_mm": 851.73
+    },
+    "refined_-15.4500_-69.5500": {
+      "lat": -15.45,
+      "lon": -69.55,
+      "map_review": [
+        "lakes"
+      ],
+      "positive_snow_months": 12,
+      "estimated_precip_mm": 720.3
+    },
+    "refined_-15.4500_-70.4500": {
+      "lat": -15.45,
+      "lon": -70.45,
+      "map_review": [],
+      "positive_snow_months": 12,
+      "estimated_precip_mm": 636.62
+    },
+    "refined_+75.0000_-29.5500": {
+      "lat": 75,
+      "lon": -29.55,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 141.95
+    },
+    "refined_+75.4500_-30.0000": {
+      "lat": 75.45,
+      "lon": -30,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 126.66
+    },
+    "refined_+75.0000_-30.4500": {
+      "lat": 75,
+      "lon": -30.45,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 135.14
+    },
+    "refined_+74.5500_-30.0000": {
+      "lat": 74.55,
+      "lon": -30,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 157.3
+    },
+    "refined_+75.4500_-29.5500": {
+      "lat": 75.45,
+      "lon": -29.55,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 126.3
+    },
+    "refined_+75.4500_-30.4500": {
+      "lat": 75.45,
+      "lon": -30.45,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 127.02
+    },
+    "refined_+74.5500_-29.5500": {
+      "lat": 74.55,
+      "lon": -29.55,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 170.87
+    },
+    "refined_+74.5500_-30.4500": {
+      "lat": 74.55,
+      "lon": -30.45,
+      "map_review": [
+        "glaciated_areas"
+      ],
+      "positive_snow_months": null,
+      "estimated_precip_mm": 146.72
+    },
+    "refined_+30.0000_+110.4500": {
+      "lat": 30,
+      "lon": 110.45,
+      "map_review": [],
+      "positive_snow_months": 6,
+      "estimated_precip_mm": 1711.78
+    },
+    "refined_+30.4500_+110.0000": {
+      "lat": 30.45,
+      "lon": 110,
+      "map_review": [],
+      "positive_snow_months": 6,
+      "estimated_precip_mm": 1481.2
+    },
+    "refined_+30.0000_+109.5500": {
+      "lat": 30,
+      "lon": 109.55,
+      "map_review": [],
+      "positive_snow_months": 6,
+      "estimated_precip_mm": 1651.93
+    },
+    "refined_+29.5500_+110.0000": {
+      "lat": 29.55,
+      "lon": 110,
+      "map_review": [],
+      "positive_snow_months": 6,
+      "estimated_precip_mm": 1770.8
+    },
+    "refined_+30.4500_+110.4500": {
+      "lat": 30.45,
+      "lon": 110.45,
+      "map_review": [],
+      "positive_snow_months": 6,
+      "estimated_precip_mm": 1632.91
+    },
+    "refined_+30.4500_+109.5500": {
+      "lat": 30.45,
+      "lon": 109.55,
+      "map_review": [],
+      "positive_snow_months": 6,
+      "estimated_precip_mm": 1474.68
+    },
+    "refined_+29.5500_+110.4500": {
+      "lat": 29.55,
+      "lon": 110.45,
+      "map_review": [],
+      "positive_snow_months": 6,
+      "estimated_precip_mm": 1725.5
+    },
+    "refined_+29.5500_+109.5500": {
+      "lat": 29.55,
+      "lon": 109.55,
+      "map_review": [],
+      "positive_snow_months": 6,
+      "estimated_precip_mm": 1763.98
+    },
+    "refined_+45.0000_+10.4500": {
+      "lat": 45,
+      "lon": 10.45,
+      "map_review": [],
+      "positive_snow_months": 5,
+      "estimated_precip_mm": 1734.25
+    },
+    "refined_+45.4500_+10.0000": {
+      "lat": 45.45,
+      "lon": 10,
+      "map_review": [],
+      "positive_snow_months": 11,
+      "estimated_precip_mm": 1171.83
+    },
+    "refined_+45.0000_+9.5500": {
+      "lat": 45,
+      "lon": 9.55,
+      "map_review": [],
+      "positive_snow_months": 5,
+      "estimated_precip_mm": 1250.47
+    },
+    "refined_+44.5500_+10.0000": {
+      "lat": 44.55,
+      "lon": 10,
+      "map_review": [],
+      "positive_snow_months": 5,
+      "estimated_precip_mm": 2285.89
+    },
+    "refined_+45.4500_+10.4500": {
+      "lat": 45.45,
+      "lon": 10.45,
+      "map_review": [
+        "lakes"
+      ],
+      "positive_snow_months": 11,
+      "estimated_precip_mm": 1365.31
+    },
+    "refined_+45.4500_+9.5500": {
+      "lat": 45.45,
+      "lon": 9.55,
+      "map_review": [],
+      "positive_snow_months": 11,
+      "estimated_precip_mm": 1237.69
+    },
+    "refined_+44.5500_+10.4500": {
+      "lat": 44.55,
+      "lon": 10.45,
+      "map_review": [],
+      "positive_snow_months": 5,
+      "estimated_precip_mm": 2911.49
+    },
+    "refined_+44.5500_+9.5500": {
+      "lat": 44.55,
+      "lon": 9.55,
+      "map_review": [],
+      "positive_snow_months": 5,
+      "estimated_precip_mm": 2099.25
+    },
+    "refined_+0.0000_+10.4500": {
+      "lat": 0,
+      "lon": 10.45,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 978.9
+    },
+    "refined_+0.4500_+10.0000": {
+      "lat": 0.45,
+      "lon": 10,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 1752.88
+    },
+    "refined_+0.0000_+9.5500": {
+      "lat": 0,
+      "lon": 9.55,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 1669.05
+    },
+    "refined_-0.4500_+10.0000": {
+      "lat": -0.45,
+      "lon": 10,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 1391.38
+    },
+    "refined_+0.4500_+10.4500": {
+      "lat": 0.45,
+      "lon": 10.45,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 1212.53
+    },
+    "refined_+0.4500_+9.5500": {
+      "lat": 0.45,
+      "lon": 9.55,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 1797.94
+    },
+    "refined_-0.4500_+10.4500": {
+      "lat": -0.45,
+      "lon": 10.45,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 856.79
+    },
+    "refined_-0.4500_+9.5500": {
+      "lat": -0.45,
+      "lon": 9.55,
+      "map_review": [],
+      "positive_snow_months": 0,
+      "estimated_precip_mm": 1636.19
+    }
+  }
+}
