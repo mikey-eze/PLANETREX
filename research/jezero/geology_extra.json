@@ -1,0 +1,1901 @@
+{
+  "attribution": "Macrostrat and original geological map compilers, CC BY 4.0",
+  "records": {
+    "earth_-75_-010": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-75&lng=-10&response=long",
+      "retrieved": "2027-01-01T16:56:14.972660+00:00",
+      "units": [
+        {
+          "map_id": 3190577,
+          "source_id": 154,
+          "lith": "unclassified metamorphic rock",
+          "name": "Archean-Paleoproterozoic crystalline metamorphic rocks"
+        }
+      ]
+    },
+    "earth_-75_+010": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-75&lng=10&response=long",
+      "retrieved": "2027-01-01T16:56:14.973568+00:00",
+      "units": [
+        {
+          "map_id": 3185487,
+          "source_id": 154,
+          "lith": "",
+          "name": "Phanerozoic ice"
+        }
+      ]
+    },
+    "earth_-75_+030": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-75&lng=30&response=long",
+      "retrieved": "2027-01-01T16:56:14.974427+00:00",
+      "units": [
+        {
+          "map_id": 3185487,
+          "source_id": 154,
+          "lith": "",
+          "name": "Phanerozoic ice"
+        }
+      ]
+    },
+    "earth_-75_+050": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-75&lng=50&response=long",
+      "retrieved": "2027-01-01T16:56:14.975056+00:00",
+      "units": [
+        {
+          "map_id": 3185487,
+          "source_id": 154,
+          "lith": "",
+          "name": "Phanerozoic ice"
+        }
+      ]
+    },
+    "earth_-45_-070": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-45&lng=-70&response=long",
+      "retrieved": "2027-01-01T16:56:14.975550+00:00",
+      "units": [
+        {
+          "map_id": 4975276,
+          "source_id": 1087,
+          "lith": "Siliciclastic",
+          "name": "Neogene - Quaternary Siliciclastic"
+        },
+        {
+          "map_id": 3192342,
+          "source_id": 154,
+          "lith": "volcanic rocks",
+          "name": "Mesozoic-Cenozoic volcanic rocks"
+        }
+      ]
+    },
+    "earth_-45_+170": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-45&lng=170&response=long",
+      "retrieved": "2027-01-01T16:56:19.810332+00:00",
+      "units": [
+        {
+          "map_id": 1368491,
+          "source_id": 13,
+          "lith": "Major:: {gravel},Minor:: {sand, silt}",
+          "name": "OIS8 (Middle Pleistocene) river deposits"
+        },
+        {
+          "map_id": 1311117,
+          "source_id": 12,
+          "lith": "gravel, sand, silt, mud",
+          "name": "Middle Quaternary alluvium and colluvium"
+        },
+        {
+          "map_id": 3185705,
+          "source_id": 154,
+          "lith": "mafic volcanic rocks; basalt; chert,greywacke,argillite,limestone",
+          "name": "Mesozoic sedimentary and volcanic rocks"
+        }
+      ]
+    },
+    "earth_-30_+130": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-30&lng=130&response=long",
+      "retrieved": "2027-01-01T16:56:19.819210+00:00",
+      "units": [
+        {
+          "map_id": 932237,
+          "source_id": 5,
+          "lith": "",
+          "name": "residual sediments and calcrete 72999"
+        },
+        {
+          "map_id": 1299948,
+          "source_id": 11,
+          "lith": "regolith",
+          "name": "Cenozoic regolith "
+        },
+        {
+          "map_id": 3187517,
+          "source_id": 154,
+          "lith": "sandstone,limestone",
+          "name": "Cenozoic sedimentary rocks"
+        }
+      ]
+    },
+    "earth_-15_+130": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-15&lng=130&response=long",
+      "retrieved": "2027-01-01T16:56:19.820386+00:00",
+      "units": [
+        {
+          "map_id": 720528,
+          "source_id": 5,
+          "lith": "",
+          "name": "Moyle River Formation"
+        },
+        {
+          "map_id": 1301210,
+          "source_id": 11,
+          "lith": "sedimentary",
+          "name": "Mesoproterozoic sedimentary rocks "
+        },
+        {
+          "map_id": 3190955,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Mesoproterozoic sedimentary rocks"
+        }
+      ]
+    },
+    "earth_+00_-090": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=0&lng=-90&response=long",
+      "retrieved": "2027-01-01T16:56:19.875840+00:00",
+      "units": []
+    },
+    "earth_+00_-070": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=0&lng=-70&response=long",
+      "retrieved": "2027-01-01T16:56:19.876822+00:00",
+      "units": [
+        {
+          "map_id": 2282500,
+          "source_id": 43,
+          "lith": "meta granodiorite, meta monzogranite",
+          "name": "Cumati - litof\u00e1cies Querari"
+        },
+        {
+          "map_id": 4969887,
+          "source_id": 1087,
+          "lith": "Granite",
+          "name": "Statherian - Calymmian Granitic"
+        },
+        {
+          "map_id": 3184777,
+          "source_id": 154,
+          "lith": "medium-high grade unclassified metamorphic rock",
+          "name": "Paleoproterozoic-Mesoproterozoic crystalline metamorphic rocks"
+        }
+      ]
+    },
+    "earth_+00_-050": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=0&lng=-50&response=long",
+      "retrieved": "2027-01-01T16:56:22.918543+00:00",
+      "units": [
+        {
+          "map_id": 2302744,
+          "source_id": 43,
+          "lith": "",
+          "name": "Tucunar\u00e9 Forma\u00e7\u00e3o"
+        },
+        {
+          "map_id": 4969573,
+          "source_id": 1087,
+          "lith": "Siliciclastic",
+          "name": "Quaternary Siliciclastic"
+        },
+        {
+          "map_id": 3191314,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Cenozoic sedimentary rocks"
+        }
+      ]
+    },
+    "earth_+00_+030": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=0&lng=30&response=long",
+      "retrieved": "2027-01-01T16:56:22.920700+00:00",
+      "units": [
+        {
+          "map_id": 3310609,
+          "source_id": 190,
+          "lith": "sedimentary",
+          "name": ""
+        },
+        {
+          "map_id": 3192944,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Cenozoic sedimentary rocks"
+        }
+      ]
+    },
+    "earth_+00_+110": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=0&lng=110&response=long",
+      "retrieved": "2027-01-01T16:56:22.922653+00:00",
+      "units": [
+        {
+          "map_id": 3192110,
+          "source_id": 154,
+          "lith": "intrusive igneous rocks",
+          "name": "Mesozoic intrusive rocks"
+        }
+      ]
+    },
+    "earth_+00_+130": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=0&lng=130&response=long",
+      "retrieved": "2027-01-01T16:56:22.933216+00:00",
+      "units": []
+    },
+    "earth_+15_-010": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=15&lng=-10&response=long",
+      "retrieved": "2027-01-01T16:56:22.937457+00:00",
+      "units": [
+        {
+          "map_id": 3306592,
+          "source_id": 190,
+          "lith": "sedimentary",
+          "name": ""
+        },
+        {
+          "map_id": 3189443,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Precambrian-Phanerozoic sedimentary rocks"
+        }
+      ]
+    },
+    "earth_+15_+010": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=15&lng=10&response=long",
+      "retrieved": "2027-01-01T16:56:26.387306+00:00",
+      "units": [
+        {
+          "map_id": 3309813,
+          "source_id": 190,
+          "lith": "sedimentary",
+          "name": ""
+        },
+        {
+          "map_id": 3186962,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Mesozoic sedimentary rocks"
+        }
+      ]
+    },
+    "earth_+15_+050": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=15&lng=50&response=long",
+      "retrieved": "2027-01-01T16:56:26.389593+00:00",
+      "units": [
+        {
+          "map_id": 3192695,
+          "source_id": 154,
+          "lith": "sandstone-siltstone",
+          "name": "Cenozoic sedimentary rocks"
+        }
+      ]
+    },
+    "earth_+30_-110": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=30&lng=-110&response=long",
+      "retrieved": "2027-01-01T16:56:26.402506+00:00",
+      "units": [
+        {
+          "map_id": 2433194,
+          "source_id": 63,
+          "lith": "acidic igneous extrusive",
+          "name": ""
+        },
+        {
+          "map_id": 935871,
+          "source_id": 7,
+          "lith": "volcanic: felsic rocks",
+          "name": "Oligocene volcanic: felsic rocks"
+        },
+        {
+          "map_id": 3184329,
+          "source_id": 154,
+          "lith": "ignimbrite(s); felsic volcanic rocks",
+          "name": "Cenozoic volcanic rocks"
+        }
+      ]
+    },
+    "earth_+30_-090": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=30&lng=-90&response=long",
+      "retrieved": "2027-01-01T16:56:26.405741+00:00",
+      "units": [
+        {
+          "map_id": 3019657,
+          "source_id": 133,
+          "lith": "Major:{silt,clay}, Minor:{sand}",
+          "name": "Natural Levees"
+        },
+        {
+          "map_id": 3946244,
+          "source_id": 497,
+          "lith": "clay, sand, silt",
+          "name": "Natural Levees"
+        },
+        {
+          "map_id": 4047099,
+          "source_id": 511,
+          "lith": "clay, peat, silt",
+          "name": "Saline-Marsh Deposit"
+        },
+        {
+          "map_id": 948980,
+          "source_id": 7,
+          "lith": "sedimentary",
+          "name": "Quaternary sedimentary"
+        },
+        {
+          "map_id": 3186031,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Cenozoic sedimentary rocks"
+        }
+      ]
+    },
+    "earth_+30_+010": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=30&lng=10&response=long",
+      "retrieved": "2027-01-01T16:56:26.430241+00:00",
+      "units": [
+        {
+          "map_id": 3137262,
+          "source_id": 147,
+          "lith": "",
+          "name": "Late Cretaceous undifferentiated"
+        },
+        {
+          "map_id": 3308961,
+          "source_id": 190,
+          "lith": "sedimentary",
+          "name": ""
+        },
+        {
+          "map_id": 3191808,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Mesozoic sedimentary rocks"
+        }
+      ]
+    },
+    "earth_+30_+030": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=30&lng=30&response=long",
+      "retrieved": "2027-01-01T16:56:29.043713+00:00",
+      "units": [
+        {
+          "map_id": 3306828,
+          "source_id": 190,
+          "lith": "sedimentary",
+          "name": ""
+        },
+        {
+          "map_id": 3141213,
+          "source_id": 147,
+          "lith": "",
+          "name": "Miocene undifferentiated"
+        },
+        {
+          "map_id": 3188831,
+          "source_id": 154,
+          "lith": "sandstone-siltstone",
+          "name": "Cenozoic sedimentary rocks"
+        }
+      ]
+    },
+    "earth_+30_+050": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=30&lng=50&response=long",
+      "retrieved": "2027-01-01T16:56:29.068142+00:00",
+      "units": [
+        {
+          "map_id": 3331264,
+          "source_id": 191,
+          "lith": "",
+          "name": ""
+        },
+        {
+          "map_id": 3138386,
+          "source_id": 147,
+          "lith": "",
+          "name": "submarine continental crust"
+        }
+      ]
+    },
+    "earth_+30_+070": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=30&lng=70&response=long",
+      "retrieved": "2027-01-01T16:56:29.094606+00:00",
+      "units": [
+        {
+          "map_id": 3185708,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Cenozoic sedimentary rocks"
+        }
+      ]
+    },
+    "earth_+30_+090": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=30&lng=90&response=long",
+      "retrieved": "2027-01-01T16:56:29.098710+00:00",
+      "units": [
+        {
+          "map_id": 3184523,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Mesozoic sedimentary rocks"
+        }
+      ]
+    },
+    "earth_+45_-110": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=45&lng=-110&response=long",
+      "retrieved": "2027-01-01T16:56:29.107916+00:00",
+      "units": [
+        {
+          "map_id": 2074623,
+          "source_id": 25,
+          "lith": "sand, gravel",
+          "name": "Glacial moraine deposits"
+        },
+        {
+          "map_id": 3901463,
+          "source_id": 489,
+          "lith": "volcanic",
+          "name": "Volcanic Field"
+        },
+        {
+          "map_id": 2828646,
+          "source_id": 133,
+          "lith": "Major:{unconsolidated siliciclastic}",
+          "name": "Undivided surficial deposits"
+        },
+        {
+          "map_id": 3842396,
+          "source_id": 471,
+          "lith": "",
+          "name": "Undivided surficial deposits"
+        },
+        {
+          "map_id": 966000,
+          "source_id": 7,
+          "lith": "volcanic: interlayered sedimentary and volcanic rocks",
+          "name": "Eocene volcanic: interlayered sedimentary and volcanic rocks"
+        },
+        {
+          "map_id": 3186305,
+          "source_id": 154,
+          "lith": "flood basalt(s); mafic volcanic rocks; basalt",
+          "name": "Cenozoic volcanic rocks"
+        }
+      ]
+    },
+    "earth_+45_-090": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=45&lng=-90&response=long",
+      "retrieved": "2027-01-01T16:56:32.136584+00:00",
+      "units": [
+        {
+          "map_id": 2712136,
+          "source_id": 135,
+          "lith": "",
+          "name": "Granite"
+        },
+        {
+          "map_id": 3769880,
+          "source_id": 459,
+          "lith": "granitic",
+          "name": "Intermediate to granitic intrusive rocks"
+        },
+        {
+          "map_id": 4570095,
+          "source_id": 550,
+          "lith": "",
+          "name": "Rolling glacial sediment of the Marathon Formation"
+        },
+        {
+          "map_id": 4056011,
+          "source_id": 514,
+          "lith": "boulders, gneiss, granite, silt, minor limestone, minor sandstone, minor schist, minor shale",
+          "name": "Loamy Till"
+        },
+        {
+          "map_id": 3900856,
+          "source_id": 488,
+          "lith": "granite",
+          "name": "Alkali feldspar granite of 1,835 Ma age group"
+        },
+        {
+          "map_id": 3771423,
+          "source_id": 463,
+          "lith": "granite, granitic, granodiorite",
+          "name": "Granitoid rocks"
+        },
+        {
+          "map_id": 2942940,
+          "source_id": 133,
+          "lith": "Major:{alkali feldspar granite}",
+          "name": "Alkali feldspar granite of 1835 Ma age group"
+        },
+        {
+          "map_id": 940659,
+          "source_id": 7,
+          "lith": "plutonic: undivided granitic rocks",
+          "name": "Paleoproterozoic plutonic: undivided granitic rocks"
+        },
+        {
+          "map_id": 3184827,
+          "source_id": 154,
+          "lith": "volcanic rocks",
+          "name": "Paleoproterozoic volcanic rocks"
+        }
+      ]
+    },
+    "earth_+45_+050": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=45&lng=50&response=long",
+      "retrieved": "2027-01-01T16:56:32.138327+00:00",
+      "units": [
+        {
+          "map_id": 3139121,
+          "source_id": 147,
+          "lith": "Major:{sandstone}, Minor{claystone,limestone}",
+          "name": "East European, Pechora, Turanian plates"
+        }
+      ]
+    },
+    "earth_+45_+070": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=45&lng=70&response=long",
+      "retrieved": "2027-01-01T16:56:32.139349+00:00",
+      "units": [
+        {
+          "map_id": 3185708,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Cenozoic sedimentary rocks"
+        }
+      ]
+    },
+    "earth_+45_+090": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=45&lng=90&response=long",
+      "retrieved": "2027-01-01T16:56:32.143536+00:00",
+      "units": [
+        {
+          "map_id": 3190318,
+          "source_id": 154,
+          "lith": "intermediate volcanic rocks",
+          "name": "Paleozoic sedimentary and volcanic rocks"
+        }
+      ]
+    },
+    "earth_+45_+110": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=45&lng=110&response=long",
+      "retrieved": "2027-01-01T16:56:32.165245+00:00",
+      "units": [
+        {
+          "map_id": 3186618,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Mesozoic sedimentary rocks"
+        }
+      ]
+    },
+    "earth_+45_+130": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=45&lng=130&response=long",
+      "retrieved": "2027-01-01T16:56:35.062590+00:00",
+      "units": [
+        {
+          "map_id": 3187274,
+          "source_id": 154,
+          "lith": "intrusive igneous rocks",
+          "name": "Proterozoic intrusive rocks"
+        }
+      ]
+    },
+    "earth_+60_-150": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=60&lng=-150&response=long",
+      "retrieved": "2027-01-01T16:56:35.070098+00:00",
+      "units": [
+        {
+          "map_id": 1576192,
+          "source_id": 21,
+          "lith": "",
+          "name": "Glaciers"
+        },
+        {
+          "map_id": 628940,
+          "source_id": 2,
+          "lith": "",
+          "name": "ice"
+        },
+        {
+          "map_id": 4637233,
+          "source_id": 556,
+          "lith": "",
+          "name": "Glaciers"
+        },
+        {
+          "map_id": 3185945,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Mesozoic sedimentary rocks"
+        }
+      ]
+    },
+    "earth_+60_-130": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=60&lng=-130&response=long",
+      "retrieved": "2027-01-01T16:56:35.071591+00:00",
+      "units": [
+        {
+          "map_id": 646247,
+          "source_id": 2,
+          "lith": "limestone, dolostone, shale, evaporites, chalk; carbonate reefs",
+          "name": "Sedimentary; Carbonate"
+        },
+        {
+          "map_id": 956650,
+          "source_id": 7,
+          "lith": "sedimentary",
+          "name": "Cambrian-Devonian sedimentary"
+        },
+        {
+          "map_id": 3190887,
+          "source_id": 154,
+          "lith": "amphibolite; metavolcanic schist",
+          "name": "Neoproterozoic sedimentary rocks"
+        }
+      ]
+    },
+    "earth_+60_-070": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=60&lng=-70&response=long",
+      "retrieved": "2027-01-01T16:56:35.073365+00:00",
+      "units": []
+    },
+    "earth_+60_+010": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=60&lng=10&response=long",
+      "retrieved": "2027-01-01T16:56:35.119953+00:00",
+      "units": [
+        {
+          "map_id": 4397237,
+          "source_id": 1056,
+          "lith": "quartzite",
+          "name": "Quartzite, Calymmian"
+        },
+        {
+          "map_id": 3130792,
+          "source_id": 147,
+          "lith": "Major:{quartzite}, Minor{mica schist,marble,amphibolite}",
+          "name": "Proterozoic I quartzite"
+        },
+        {
+          "map_id": 3186372,
+          "source_id": 154,
+          "lith": "granitoid gneiss; orthogneiss/paragneiss",
+          "name": "Proterozoic crystalline metamorphic rocks"
+        }
+      ]
+    },
+    "earth_+60_+030": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=60&lng=30&response=long",
+      "retrieved": "2027-01-01T16:56:38.130071+00:00",
+      "units": [
+        {
+          "map_id": 3156279,
+          "source_id": 147,
+          "lith": "sandstone",
+          "name": "East European plate-Baltic region"
+        }
+      ]
+    },
+    "earth_+60_+110": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=60&lng=110&response=long",
+      "retrieved": "2027-01-01T16:56:38.137826+00:00",
+      "units": [
+        {
+          "map_id": 3192709,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Paleozoic sedimentary rocks"
+        }
+      ]
+    },
+    "earth_+60_+130": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=60&lng=130&response=long",
+      "retrieved": "2027-01-01T16:56:38.170090+00:00",
+      "units": [
+        {
+          "map_id": 3186075,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Mesozoic sedimentary rocks"
+        }
+      ]
+    },
+    "earth_+60_+170": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=60&lng=170&response=long",
+      "retrieved": "2027-01-01T16:56:38.174081+00:00",
+      "units": []
+    },
+    "earth_+75_-050": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=75&lng=-50&response=long",
+      "retrieved": "2027-01-01T16:56:38.214125+00:00",
+      "units": [
+        {
+          "map_id": 648142,
+          "source_id": 2,
+          "lith": "",
+          "name": "ice"
+        },
+        {
+          "map_id": 3184929,
+          "source_id": 154,
+          "lith": "",
+          "name": "Phanerozoic ice"
+        }
+      ]
+    },
+    "refined_-15.0000_-49.5500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-15&lng=-49.55&response=long",
+      "retrieved": "2027-01-01T16:56:41.020032+00:00",
+      "units": [
+        {
+          "map_id": 2315695,
+          "source_id": 43,
+          "lith": "granite, granodiorite",
+          "name": "Caiamar - Granodiorito \u00c1guas Claras"
+        },
+        {
+          "map_id": 4974244,
+          "source_id": 1087,
+          "lith": "Medium to high grade metamorphic",
+          "name": "Mesoarchean Medium to high grade"
+        },
+        {
+          "map_id": 3188265,
+          "source_id": 154,
+          "lith": "low-medium grade unclassified metamorphic rock",
+          "name": "Proterozoic crystalline metamorphic rocks"
+        }
+      ]
+    },
+    "refined_-14.5500_-50.0000": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-14.55&lng=-50&response=long",
+      "retrieved": "2027-01-01T16:56:41.055163+00:00",
+      "units": [
+        {
+          "map_id": 2297638,
+          "source_id": 43,
+          "lith": "andesite, amphibole schist, slate calcareous, felsic metavolcanic",
+          "name": "Rio Vermelho Forma\u00e7\u00e3o"
+        },
+        {
+          "map_id": 4969447,
+          "source_id": 1087,
+          "lith": "Low to medium grade metamorphic",
+          "name": "Mesoarchean Low to medium grade"
+        },
+        {
+          "map_id": 3186980,
+          "source_id": 154,
+          "lith": "medium-high grade orthogneiss",
+          "name": "Archean crystalline metamorphic rocks"
+        }
+      ]
+    },
+    "refined_-15.0000_-50.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-15&lng=-50.45&response=long",
+      "retrieved": "2027-01-01T16:56:41.072011+00:00",
+      "units": [
+        {
+          "map_id": 2310406,
+          "source_id": 43,
+          "lith": "granitoid (granite)",
+          "name": "Anta, granito gnaisse Unidade"
+        },
+        {
+          "map_id": 4974339,
+          "source_id": 1087,
+          "lith": "Medium to high grade metamorphic",
+          "name": "Mesoarchean Medium to high grade"
+        },
+        {
+          "map_id": 3186980,
+          "source_id": 154,
+          "lith": "medium-high grade orthogneiss",
+          "name": "Archean crystalline metamorphic rocks"
+        }
+      ]
+    },
+    "refined_-15.4500_-50.0000": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-15.45&lng=-50&response=long",
+      "retrieved": "2027-01-01T16:56:41.073419+00:00",
+      "units": [
+        {
+          "map_id": 2315194,
+          "source_id": 43,
+          "lith": "slate calcareous, mica schist",
+          "name": "Serra da Mesa B, metapsamo-pel\u00edtica"
+        },
+        {
+          "map_id": 4973488,
+          "source_id": 1087,
+          "lith": "Granite",
+          "name": "Ediacaran Granitic"
+        },
+        {
+          "map_id": 3186980,
+          "source_id": 154,
+          "lith": "medium-high grade orthogneiss",
+          "name": "Archean crystalline metamorphic rocks"
+        }
+      ]
+    },
+    "refined_-14.5500_-49.5500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-14.55&lng=-49.55&response=long",
+      "retrieved": "2027-01-01T16:56:41.078172+00:00",
+      "units": [
+        {
+          "map_id": 2295321,
+          "source_id": 43,
+          "lith": "gneiss granitic, gneiss granodiorite",
+          "name": "Hidrolina Complexo"
+        },
+        {
+          "map_id": 4969665,
+          "source_id": 1087,
+          "lith": "Medium to high grade metamorphic",
+          "name": "Neoarchean Medium to high grade"
+        },
+        {
+          "map_id": 3186980,
+          "source_id": 154,
+          "lith": "medium-high grade orthogneiss",
+          "name": "Archean crystalline metamorphic rocks"
+        }
+      ]
+    },
+    "refined_-14.5500_-50.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-14.55&lng=-50.45&response=long",
+      "retrieved": "2027-01-01T16:56:43.975683+00:00",
+      "units": [
+        {
+          "map_id": 2319445,
+          "source_id": 43,
+          "lith": "sand, clay, silt; alluvium",
+          "name": "Araguaia - dep\u00f3sitos aluvionares"
+        },
+        {
+          "map_id": 4969855,
+          "source_id": 1087,
+          "lith": "Siliciclastic",
+          "name": "Quaternary Siliciclastic"
+        },
+        {
+          "map_id": 3185382,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Cenozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_-15.4500_-49.5500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-15.45&lng=-49.55&response=long",
+      "retrieved": "2027-01-01T16:56:44.015687+00:00",
+      "units": [
+        {
+          "map_id": 2310931,
+          "source_id": 43,
+          "lith": "granitic gneiss, tonalitic gneiss",
+          "name": "Jurubatuba Su\u00edte"
+        },
+        {
+          "map_id": 4973490,
+          "source_id": 1087,
+          "lith": "Granite",
+          "name": "Rhyacian Granitic"
+        },
+        {
+          "map_id": 3188265,
+          "source_id": 154,
+          "lith": "low-medium grade unclassified metamorphic rock",
+          "name": "Proterozoic crystalline metamorphic rocks"
+        }
+      ]
+    },
+    "refined_-15.4500_-50.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-15.45&lng=-50.45&response=long",
+      "retrieved": "2027-01-01T16:56:44.016886+00:00",
+      "units": [
+        {
+          "map_id": 2310406,
+          "source_id": 43,
+          "lith": "granitoid (granite)",
+          "name": "Anta, granito gnaisse Unidade"
+        },
+        {
+          "map_id": 4974339,
+          "source_id": 1087,
+          "lith": "Medium to high grade metamorphic",
+          "name": "Mesoarchean Medium to high grade"
+        },
+        {
+          "map_id": 3186980,
+          "source_id": 154,
+          "lith": "medium-high grade orthogneiss",
+          "name": "Archean crystalline metamorphic rocks"
+        }
+      ]
+    },
+    "refined_-30.0000_+149.5500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-30&lng=149.55&response=long",
+      "retrieved": "2027-01-01T16:56:44.018731+00:00",
+      "units": [
+        {
+          "map_id": 846687,
+          "source_id": 5,
+          "lith": "",
+          "name": "sand plain 38499"
+        },
+        {
+          "map_id": 1301048,
+          "source_id": 11,
+          "lith": "regolith",
+          "name": "Cenozoic regolith "
+        },
+        {
+          "map_id": 3187964,
+          "source_id": 154,
+          "lith": "laterite,clay,gravel,sand,silt",
+          "name": "Cenozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_-29.5500_+150.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-29.55&lng=150.45&response=long",
+      "retrieved": "2027-01-01T16:56:44.027145+00:00",
+      "units": [
+        {
+          "map_id": 874139,
+          "source_id": 5,
+          "lith": "",
+          "name": "Hutton Sandstone"
+        },
+        {
+          "map_id": 1306379,
+          "source_id": 11,
+          "lith": "sedimentary",
+          "name": "Jurassic sedimentary rocks "
+        },
+        {
+          "map_id": 3189620,
+          "source_id": 154,
+          "lith": "volcanigenic siltstone,greywacke",
+          "name": "Paleozoic sedimentary and volcanic rocks"
+        }
+      ]
+    },
+    "refined_-29.5500_+149.5500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-29.55&lng=149.55&response=long",
+      "retrieved": "2027-01-01T16:56:46.812692+00:00",
+      "units": [
+        {
+          "map_id": 774627,
+          "source_id": 5,
+          "lith": "",
+          "name": "alluvium 38485"
+        },
+        {
+          "map_id": 1301048,
+          "source_id": 11,
+          "lith": "regolith",
+          "name": "Cenozoic regolith "
+        },
+        {
+          "map_id": 3187964,
+          "source_id": 154,
+          "lith": "laterite,clay,gravel,sand,silt",
+          "name": "Cenozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_-30.4500_+150.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-30.45&lng=150.45&response=long",
+      "retrieved": "2027-01-01T16:56:46.842196+00:00",
+      "units": [
+        {
+          "map_id": 781810,
+          "source_id": 5,
+          "lith": "",
+          "name": "Lowana Formation"
+        },
+        {
+          "map_id": 1306833,
+          "source_id": 11,
+          "lith": "sedimentary",
+          "name": "Devonian to Carboniferous volcaniclastic sedimentary rocks "
+        },
+        {
+          "map_id": 3189620,
+          "source_id": 154,
+          "lith": "volcanigenic siltstone,greywacke",
+          "name": "Paleozoic sedimentary and volcanic rocks"
+        }
+      ]
+    },
+    "refined_-30.4500_+149.5500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-30.45&lng=149.55&response=long",
+      "retrieved": "2027-01-01T16:56:46.843353+00:00",
+      "units": [
+        {
+          "map_id": 930796,
+          "source_id": 5,
+          "lith": "",
+          "name": "colluvium 38491"
+        },
+        {
+          "map_id": 1301939,
+          "source_id": 11,
+          "lith": "regolith",
+          "name": "Cenozoic regolith "
+        },
+        {
+          "map_id": 3187964,
+          "source_id": 154,
+          "lith": "laterite,clay,gravel,sand,silt",
+          "name": "Cenozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_-29.5500_-70.0000": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-29.55&lng=-70&response=long",
+      "retrieved": "2027-01-01T16:56:46.857551+00:00",
+      "units": [
+        {
+          "map_id": 4970644,
+          "source_id": 1087,
+          "lith": "Andesite and related volcanic",
+          "name": "Paleogene - Neogene Andesitic and related"
+        },
+        {
+          "map_id": 3190132,
+          "source_id": 154,
+          "lith": "intrusive igneous rocks",
+          "name": "Mesozoic-Cenozoic intrusive rocks"
+        }
+      ]
+    },
+    "refined_-30.4500_-70.0000": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-30.45&lng=-70&response=long",
+      "retrieved": "2027-01-01T16:56:46.910091+00:00",
+      "units": [
+        {
+          "map_id": 4973441,
+          "source_id": 1087,
+          "lith": "Volcanic",
+          "name": "Neogene Undifferentiated"
+        },
+        {
+          "map_id": 3187621,
+          "source_id": 154,
+          "lith": "volcanic rocks",
+          "name": "Cenozoic volcanic rocks"
+        }
+      ]
+    },
+    "refined_-29.5500_-70.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-29.55&lng=-70.45&response=long",
+      "retrieved": "2027-01-01T16:56:49.750995+00:00",
+      "units": [
+        {
+          "map_id": 4972950,
+          "source_id": 1087,
+          "lith": "Granite",
+          "name": "Paleogene Granitic"
+        },
+        {
+          "map_id": 3188135,
+          "source_id": 154,
+          "lith": "volcanic rocks",
+          "name": "Mesozoic-Cenozoic volcanic rocks"
+        }
+      ]
+    },
+    "refined_+14.5500_-90.0000": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=14.55&lng=-90&response=long",
+      "retrieved": "2027-01-01T16:56:49.759846+00:00",
+      "units": [
+        {
+          "map_id": 966316,
+          "source_id": 7,
+          "lith": "volcanic: felsic and intermediate rocks",
+          "name": "Miocene volcanic: felsic and intermediate rocks"
+        },
+        {
+          "map_id": 3188297,
+          "source_id": 154,
+          "lith": "intermediate-felsic volcanic rocks",
+          "name": "Cenozoic volcanic rocks"
+        }
+      ]
+    },
+    "refined_+15.4500_-89.5500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=15.45&lng=-89.55&response=long",
+      "retrieved": "2027-01-01T16:56:49.761945+00:00",
+      "units": [
+        {
+          "map_id": 3188263,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Cenozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_+15.4500_-90.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=15.45&lng=-90.45&response=long",
+      "retrieved": "2027-01-01T16:56:49.771988+00:00",
+      "units": [
+        {
+          "map_id": 936555,
+          "source_id": 7,
+          "lith": "sedimentary",
+          "name": "Cretaceous sedimentary"
+        },
+        {
+          "map_id": 3190856,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Mesozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_+14.5500_-90.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=14.55&lng=-90.45&response=long",
+      "retrieved": "2027-01-01T16:56:49.782337+00:00",
+      "units": [
+        {
+          "map_id": 966316,
+          "source_id": 7,
+          "lith": "volcanic: felsic and intermediate rocks",
+          "name": "Miocene volcanic: felsic and intermediate rocks"
+        },
+        {
+          "map_id": 3188297,
+          "source_id": 154,
+          "lith": "intermediate-felsic volcanic rocks",
+          "name": "Cenozoic volcanic rocks"
+        }
+      ]
+    },
+    "refined_-74.5500_+90.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-74.55&lng=90.45&response=long",
+      "retrieved": "2027-01-01T16:56:52.360893+00:00",
+      "units": [
+        {
+          "map_id": 3185487,
+          "source_id": 154,
+          "lith": "",
+          "name": "Phanerozoic ice"
+        }
+      ]
+    },
+    "refined_-75.4500_+89.5500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-75.45&lng=89.55&response=long",
+      "retrieved": "2027-01-01T16:56:52.362747+00:00",
+      "units": [
+        {
+          "map_id": 3185487,
+          "source_id": 154,
+          "lith": "",
+          "name": "Phanerozoic ice"
+        }
+      ]
+    },
+    "refined_-75.0000_+130.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-75&lng=130.45&response=long",
+      "retrieved": "2027-01-01T16:56:52.405722+00:00",
+      "units": [
+        {
+          "map_id": 3185487,
+          "source_id": 154,
+          "lith": "",
+          "name": "Phanerozoic ice"
+        }
+      ]
+    },
+    "refined_-75.0000_+129.5500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-75&lng=129.55&response=long",
+      "retrieved": "2027-01-01T16:56:52.407783+00:00",
+      "units": [
+        {
+          "map_id": 3185487,
+          "source_id": 154,
+          "lith": "",
+          "name": "Phanerozoic ice"
+        }
+      ]
+    },
+    "refined_-75.4500_+130.0000": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-75.45&lng=130&response=long",
+      "retrieved": "2027-01-01T16:56:52.418399+00:00",
+      "units": [
+        {
+          "map_id": 3185487,
+          "source_id": 154,
+          "lith": "",
+          "name": "Phanerozoic ice"
+        }
+      ]
+    },
+    "refined_-75.4500_+130.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-75.45&lng=130.45&response=long",
+      "retrieved": "2027-01-01T16:56:55.142041+00:00",
+      "units": [
+        {
+          "map_id": 3185487,
+          "source_id": 154,
+          "lith": "",
+          "name": "Phanerozoic ice"
+        }
+      ]
+    },
+    "refined_+60.0000_+150.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=60&lng=150.45&response=long",
+      "retrieved": "2027-01-01T16:56:55.143306+00:00",
+      "units": [
+        {
+          "map_id": 3184283,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Cenozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_+60.4500_+150.0000": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=60.45&lng=150&response=long",
+      "retrieved": "2027-01-01T16:56:55.173946+00:00",
+      "units": [
+        {
+          "map_id": 633049,
+          "source_id": 2,
+          "lith": "granite, monzogranite, quartz monzonite, leucogranite, alkalic granite, alaskite; ",
+          "name": "Igneous: intrusive; Intrusive: granitic"
+        },
+        {
+          "map_id": 3191548,
+          "source_id": 154,
+          "lith": "intrusive igneous rocks",
+          "name": "Mesozoic intrusive rocks"
+        }
+      ]
+    },
+    "refined_+60.0000_+149.5500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=60&lng=149.55&response=long",
+      "retrieved": "2027-01-01T16:56:55.181748+00:00",
+      "units": [
+        {
+          "map_id": 3191548,
+          "source_id": 154,
+          "lith": "intrusive igneous rocks",
+          "name": "Mesozoic intrusive rocks"
+        }
+      ]
+    },
+    "refined_+59.5500_+150.0000": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=59.55&lng=150&response=long",
+      "retrieved": "2027-01-01T16:56:55.182424+00:00",
+      "units": []
+    },
+    "refined_+60.4500_+150.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=60.45&lng=150.45&response=long",
+      "retrieved": "2027-01-01T16:56:58.365445+00:00",
+      "units": [
+        {
+          "map_id": 656500,
+          "source_id": 2,
+          "lith": "shale, chert, iron-formation, greywacke, turbidite, argillaceous limestone, matrix-supported conglomerate; ",
+          "name": "Sedimentary; Slope and deep water"
+        },
+        {
+          "map_id": 3186005,
+          "source_id": 154,
+          "lith": "intermediate volcanic rocks",
+          "name": "Mesozoic volcanic rocks"
+        }
+      ]
+    },
+    "refined_+59.5500_+149.5500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=59.55&lng=149.55&response=long",
+      "retrieved": "2027-01-01T16:56:58.370235+00:00",
+      "units": []
+    },
+    "refined_-14.5500_-70.0000": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-14.55&lng=-70&response=long",
+      "retrieved": "2027-01-01T16:56:58.414171+00:00",
+      "units": [
+        {
+          "map_id": 4969687,
+          "source_id": 1087,
+          "lith": "Siliciclastic",
+          "name": "Cretaceous Siliciclastic"
+        },
+        {
+          "map_id": 3192446,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Mesozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_-15.0000_-70.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-15&lng=-70.45&response=long",
+      "retrieved": "2027-01-01T16:56:58.414621+00:00",
+      "units": [
+        {
+          "map_id": 4971013,
+          "source_id": 1087,
+          "lith": "Siliciclastic",
+          "name": "Neogene Siliciclastic"
+        },
+        {
+          "map_id": 3186155,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Cenozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_-15.4500_-70.0000": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-15.45&lng=-70&response=long",
+      "retrieved": "2027-01-01T16:56:58.415507+00:00",
+      "units": [
+        {
+          "map_id": 4969703,
+          "source_id": 1087,
+          "lith": "Siliciclastic",
+          "name": "Cretaceous - Paleogene Siliciclastic"
+        },
+        {
+          "map_id": 3186155,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Cenozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_-14.5500_-70.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-14.55&lng=-70.45&response=long",
+      "retrieved": "2027-01-01T16:57:01.755960+00:00",
+      "units": [
+        {
+          "map_id": 4969687,
+          "source_id": 1087,
+          "lith": "Siliciclastic",
+          "name": "Cretaceous Siliciclastic"
+        },
+        {
+          "map_id": 3192446,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Mesozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_-15.4500_-70.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-15.45&lng=-70.45&response=long",
+      "retrieved": "2027-01-01T16:57:01.801621+00:00",
+      "units": [
+        {
+          "map_id": 4968341,
+          "source_id": 1087,
+          "lith": "Volcaniclastic, volcanic",
+          "name": "Neogene Volcano-sedimentary"
+        },
+        {
+          "map_id": 3187025,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Paleozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_+75.4500_-30.0000": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=75.45&lng=-30&response=long",
+      "retrieved": "2027-01-01T16:57:01.802255+00:00",
+      "units": [
+        {
+          "map_id": 3152561,
+          "source_id": 147,
+          "lith": "",
+          "name": "Quaternary "
+        },
+        {
+          "map_id": 648142,
+          "source_id": 2,
+          "lith": "",
+          "name": "ice"
+        },
+        {
+          "map_id": 3184929,
+          "source_id": 154,
+          "lith": "",
+          "name": "Phanerozoic ice"
+        }
+      ]
+    },
+    "refined_+75.0000_-30.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=75&lng=-30.45&response=long",
+      "retrieved": "2027-01-01T16:57:01.815645+00:00",
+      "units": [
+        {
+          "map_id": 3152561,
+          "source_id": 147,
+          "lith": "",
+          "name": "Quaternary "
+        },
+        {
+          "map_id": 648142,
+          "source_id": 2,
+          "lith": "",
+          "name": "ice"
+        },
+        {
+          "map_id": 3184929,
+          "source_id": 154,
+          "lith": "",
+          "name": "Phanerozoic ice"
+        }
+      ]
+    },
+    "refined_+74.5500_-30.0000": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=74.55&lng=-30&response=long",
+      "retrieved": "2027-01-01T16:57:01.844052+00:00",
+      "units": [
+        {
+          "map_id": 3152561,
+          "source_id": 147,
+          "lith": "",
+          "name": "Quaternary "
+        },
+        {
+          "map_id": 648142,
+          "source_id": 2,
+          "lith": "",
+          "name": "ice"
+        },
+        {
+          "map_id": 3184929,
+          "source_id": 154,
+          "lith": "",
+          "name": "Phanerozoic ice"
+        }
+      ]
+    },
+    "refined_+75.4500_-29.5500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=75.45&lng=-29.55&response=long",
+      "retrieved": "2027-01-01T16:57:04.647528+00:00",
+      "units": [
+        {
+          "map_id": 3152561,
+          "source_id": 147,
+          "lith": "",
+          "name": "Quaternary "
+        },
+        {
+          "map_id": 648142,
+          "source_id": 2,
+          "lith": "",
+          "name": "ice"
+        },
+        {
+          "map_id": 3184929,
+          "source_id": 154,
+          "lith": "",
+          "name": "Phanerozoic ice"
+        }
+      ]
+    },
+    "refined_+75.4500_-30.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=75.45&lng=-30.45&response=long",
+      "retrieved": "2027-01-01T16:57:04.659191+00:00",
+      "units": [
+        {
+          "map_id": 3152561,
+          "source_id": 147,
+          "lith": "",
+          "name": "Quaternary "
+        },
+        {
+          "map_id": 648142,
+          "source_id": 2,
+          "lith": "",
+          "name": "ice"
+        },
+        {
+          "map_id": 3184929,
+          "source_id": 154,
+          "lith": "",
+          "name": "Phanerozoic ice"
+        }
+      ]
+    },
+    "refined_+74.5500_-29.5500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=74.55&lng=-29.55&response=long",
+      "retrieved": "2027-01-01T16:57:04.686232+00:00",
+      "units": [
+        {
+          "map_id": 3152561,
+          "source_id": 147,
+          "lith": "",
+          "name": "Quaternary "
+        },
+        {
+          "map_id": 648142,
+          "source_id": 2,
+          "lith": "",
+          "name": "ice"
+        },
+        {
+          "map_id": 3184929,
+          "source_id": 154,
+          "lith": "",
+          "name": "Phanerozoic ice"
+        }
+      ]
+    },
+    "refined_+30.0000_+110.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=30&lng=110.45&response=long",
+      "retrieved": "2027-01-01T16:57:04.689883+00:00",
+      "units": [
+        {
+          "map_id": 3187133,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Paleozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_+30.4500_+110.0000": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=30.45&lng=110&response=long",
+      "retrieved": "2027-01-01T16:57:04.698008+00:00",
+      "units": [
+        {
+          "map_id": 3191248,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Mesozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_+30.0000_+109.5500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=30&lng=109.55&response=long",
+      "retrieved": "2027-01-01T16:57:07.164033+00:00",
+      "units": [
+        {
+          "map_id": 3191248,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Mesozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_+29.5500_+110.0000": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=29.55&lng=110&response=long",
+      "retrieved": "2027-01-01T16:57:07.208940+00:00",
+      "units": [
+        {
+          "map_id": 3187133,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Paleozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_+29.5500_+110.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=29.55&lng=110.45&response=long",
+      "retrieved": "2027-01-01T16:57:07.209336+00:00",
+      "units": [
+        {
+          "map_id": 3187133,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Paleozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_+29.5500_+109.5500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=29.55&lng=109.55&response=long",
+      "retrieved": "2027-01-01T16:57:07.225894+00:00",
+      "units": [
+        {
+          "map_id": 3187133,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Paleozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_+45.0000_+10.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=45&lng=10.45&response=long",
+      "retrieved": "2027-01-01T16:57:07.230698+00:00",
+      "units": [
+        {
+          "map_id": 4378936,
+          "source_id": 1056,
+          "lith": "siliciclastic",
+          "name": "Clastic sediment, Holocene"
+        },
+        {
+          "map_id": 3152889,
+          "source_id": 147,
+          "lith": "Major:{clay}, Minor{sand,conglomerate,limestone}",
+          "name": "Pliocene clay"
+        },
+        {
+          "map_id": 3185031,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Cenozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_+45.4500_+10.0000": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=45.45&lng=10&response=long",
+      "retrieved": "2027-01-01T16:57:10.203766+00:00",
+      "units": [
+        {
+          "map_id": 4379922,
+          "source_id": 1056,
+          "lith": "siliciclastic",
+          "name": "Clastic sediment, Pleistocene"
+        },
+        {
+          "map_id": 3152889,
+          "source_id": 147,
+          "lith": "Major:{clay}, Minor{sand,conglomerate,limestone}",
+          "name": "Pliocene clay"
+        },
+        {
+          "map_id": 3185031,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Cenozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_+45.0000_+9.5500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=45&lng=9.55&response=long",
+      "retrieved": "2027-01-01T16:57:10.206114+00:00",
+      "units": [
+        {
+          "map_id": 4160785,
+          "source_id": 1056,
+          "lith": "siliciclastic",
+          "name": "Clastic sediment, Pleistocene"
+        },
+        {
+          "map_id": 3162645,
+          "source_id": 147,
+          "lith": "Major:{clay}, Minor{sand,conglomerate,limestone}",
+          "name": "Pliocene clay"
+        },
+        {
+          "map_id": 3185031,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Cenozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_+44.5500_+10.0000": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=44.55&lng=10&response=long",
+      "retrieved": "2027-01-01T16:57:10.206755+00:00",
+      "units": [
+        {
+          "map_id": 4381993,
+          "source_id": 1056,
+          "lith": "limestone",
+          "name": "Limestone, Middle Jurassic"
+        },
+        {
+          "map_id": 3153568,
+          "source_id": 147,
+          "lith": "Major:{limestone}, Minor{sandstone,marl}",
+          "name": "Cretaceous limestone"
+        },
+        {
+          "map_id": 3186389,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Mesozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_+44.5500_+10.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=44.55&lng=10.45&response=long",
+      "retrieved": "2027-01-01T16:57:10.207217+00:00",
+      "units": [
+        {
+          "map_id": 4379238,
+          "source_id": 1056,
+          "lith": "impure limestone",
+          "name": "Impure limestone, Chattian"
+        },
+        {
+          "map_id": 3162159,
+          "source_id": 147,
+          "lith": "claystone",
+          "name": "Jurassic claystone"
+        },
+        {
+          "map_id": 3186389,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Mesozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_+44.5500_+9.5500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=44.55&lng=9.55&response=long",
+      "retrieved": "2027-01-01T16:57:10.207581+00:00",
+      "units": [
+        {
+          "map_id": 4381145,
+          "source_id": 1056,
+          "lith": "impure carbonate sediment",
+          "name": "Impure carbonate sediment, Upper Cretaceous"
+        },
+        {
+          "map_id": 3140994,
+          "source_id": 147,
+          "lith": "Major:{limestone}, Minor{sandstone,marl}",
+          "name": "Cretaceous limestone"
+        },
+        {
+          "map_id": 3186389,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Mesozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_+0.0000_+10.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=0&lng=10.45&response=long",
+      "retrieved": "2027-01-01T16:57:12.956720+00:00",
+      "units": [
+        {
+          "map_id": 3309876,
+          "source_id": 190,
+          "lith": "sedimentary",
+          "name": ""
+        },
+        {
+          "map_id": 3186536,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Mesozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_+0.4500_+10.0000": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=0.45&lng=10&response=long",
+      "retrieved": "2027-01-01T16:57:12.961696+00:00",
+      "units": [
+        {
+          "map_id": 3309876,
+          "source_id": 190,
+          "lith": "sedimentary",
+          "name": ""
+        },
+        {
+          "map_id": 3191793,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Neoproterozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_+0.0000_+9.5500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=0&lng=9.55&response=long",
+      "retrieved": "2027-01-01T16:57:12.970644+00:00",
+      "units": [
+        {
+          "map_id": 3309111,
+          "source_id": 190,
+          "lith": "sedimentary",
+          "name": ""
+        },
+        {
+          "map_id": 3186536,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Mesozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_-0.4500_+10.0000": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-0.45&lng=10&response=long",
+      "retrieved": "2027-01-01T16:57:13.000260+00:00",
+      "units": [
+        {
+          "map_id": 3309876,
+          "source_id": 190,
+          "lith": "sedimentary",
+          "name": ""
+        },
+        {
+          "map_id": 3186536,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Mesozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_+0.4500_+10.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=0.45&lng=10.45&response=long",
+      "retrieved": "2027-01-01T16:57:13.001043+00:00",
+      "units": [
+        {
+          "map_id": 3306568,
+          "source_id": 190,
+          "lith": "plutonic and metamorphic",
+          "name": ""
+        },
+        {
+          "map_id": 3189666,
+          "source_id": 154,
+          "lith": "migmatite; paragneiss",
+          "name": "Archean crystalline metamorphic rocks"
+        }
+      ]
+    },
+    "refined_+0.4500_+9.5500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=0.45&lng=9.55&response=long",
+      "retrieved": "2027-01-01T16:57:15.861398+00:00",
+      "units": [
+        {
+          "map_id": 3309876,
+          "source_id": 190,
+          "lith": "sedimentary",
+          "name": ""
+        },
+        {
+          "map_id": 3186536,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Mesozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_-0.4500_+10.4500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-0.45&lng=10.45&response=long",
+      "retrieved": "2027-01-01T16:57:15.862993+00:00",
+      "units": [
+        {
+          "map_id": 3309876,
+          "source_id": 190,
+          "lith": "sedimentary",
+          "name": ""
+        },
+        {
+          "map_id": 3186536,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Mesozoic sedimentary rocks"
+        }
+      ]
+    },
+    "refined_-0.4500_+9.5500": {
+      "url": "https://macrostrat.org/api/v2/geologic_units/map?lat=-0.45&lng=9.55&response=long",
+      "retrieved": "2027-01-01T16:57:15.903020+00:00",
+      "units": [
+        {
+          "map_id": 3309111,
+          "source_id": 190,
+          "lith": "sedimentary",
+          "name": ""
+        },
+        {
+          "map_id": 3186536,
+          "source_id": 154,
+          "lith": "sedimentary rocks",
+          "name": "Mesozoic sedimentary rocks"
+        }
+      ]
+    }
+  }
+}
