@@ -1,0 +1,19 @@
+{
+  "source": "https://atmos.nmsu.edu/PDS/data/PDS4/Mars2020/mars2020_meda/data_derived_env/sol_0000_0089/sol_0050/WE__0050___________DER_WS__________________P02.CSV",
+  "label": "https://atmos.nmsu.edu/PDS/data/PDS4/Mars2020/mars2020_meda/data_derived_env/sol_0000_0089/sol_0050/WE__0050___________DER_WS__________________P02.xml",
+  "sol": 50,
+  "lmst_bounds": [
+    "00050M11:32:36.677",
+    "00050M15:45:35.515"
+  ],
+  "raw_rows": 31130,
+  "accepted": 30511,
+  "missing_uncertainty": 30511,
+  "missing_boom_status": 30511,
+  "median_ms": 4.87,
+  "mean_ms": 5.069396283307659,
+  "min_ms": 0.08,
+  "max_ms": 16.97,
+  "paired": false,
+  "scope": "Provisional horizontal wind sample statistics only. No retrieval of surface grain size."
+}
