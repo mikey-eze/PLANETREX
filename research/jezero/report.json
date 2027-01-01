@@ -1,0 +1,117 @@
+{
+  "sources": {
+    "mars": {
+      "url": "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/P18_007925_1987_XN_18N282W__P19_008650_1987_XI_18N282W/P18_007925_1987_XN_18N282W__P19_008650_1987_XI_18N282W_dtm.tif",
+      "sha256": "2acf3fb601fc9728c88cf9b768cc20c0f51dd6ef143936d429f7ca1623ca1ba0"
+    },
+    "n": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_S15_00_W070_00_DEM/Copernicus_DSM_COG_10_S15_00_W070_00_DEM.tif",
+      "sha256": "bf7ede5959d8ad0933bab0be056ffdbaeb74fb48224cc5119497036fbae55a52"
+    },
+    "s": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_S16_00_W070_00_DEM/Copernicus_DSM_COG_10_S16_00_W070_00_DEM.tif",
+      "sha256": "79b4d06d149f92763ffb3ed750f6893694d1343ed4fb9aaeb4fc44b3d7cc35d0"
+    }
+  },
+  "status": "diagnostic only, no ranking",
+  "100": {
+    "jezero": {
+      "coverage": 0.8483776854389532,
+      "rejected": "below pilot threshold"
+    },
+    "earth": {
+      "coverage": 1.0,
+      "relief_m": 1079.758272794013,
+      "std_m": 247.72920734132722,
+      "robust_relief_m": 780.2236080504326,
+      "slope_deg_p10_p50_p90": [
+        4.040945467831556,
+        9.546408750269341,
+        16.667334592809876
+      ],
+      "slope_mean_deg": 10.022467791281917,
+      "neighbourhoods": 44288,
+      "median_plane_residual_rms_m": 3.3687249651983366
+    },
+    "common_mask_diagnostic_only": {
+      "jezero": {
+        "coverage": 0.8483776854389532,
+        "relief_m": 749.1774733150426,
+        "std_m": 118.75222175165669,
+        "robust_relief_m": 352.55100633759,
+        "slope_deg_p10_p50_p90": [
+          0.5433533263092657,
+          1.7600428707347542,
+          6.535909458895853
+        ],
+        "slope_mean_deg": 2.8373594816432908,
+        "neighbourhoods": 37506,
+        "median_plane_residual_rms_m": 1.1310750601587087
+      },
+      "earth": {
+        "coverage": 0.8483776854389532,
+        "relief_m": 1079.758272794013,
+        "std_m": 220.5445395881988,
+        "robust_relief_m": 693.0869889957557,
+        "slope_deg_p10_p50_p90": [
+          4.385880030091107,
+          9.642547828079376,
+          16.841215454370698
+        ],
+        "slope_mean_deg": 10.20613064738052,
+        "neighbourhoods": 37506,
+        "median_plane_residual_rms_m": 3.4239921870794223
+      }
+    }
+  },
+  "200": {
+    "jezero": {
+      "coverage": 0.8509377211606511,
+      "rejected": "below pilot threshold"
+    },
+    "earth": {
+      "coverage": 1.0,
+      "relief_m": 1065.6370903548013,
+      "std_m": 247.4693535040998,
+      "robust_relief_m": 780.6453787492997,
+      "slope_deg_p10_p50_p90": [
+        3.560730855734737,
+        8.13571534188021,
+        13.633027227877792
+      ],
+      "slope_mean_deg": 8.439630551618972,
+      "neighbourhoods": 10828,
+      "median_plane_residual_rms_m": 8.057370461081666
+    },
+    "common_mask_diagnostic_only": {
+      "jezero": {
+        "coverage": 0.8509377211606511,
+        "relief_m": 747.2356580065828,
+        "std_m": 119.72235170683409,
+        "robust_relief_m": 356.2185633928393,
+        "slope_deg_p10_p50_p90": [
+          0.41984471262838496,
+          1.4409380075756506,
+          5.297871966284112
+        ],
+        "slope_mean_deg": 2.321989215044232,
+        "neighbourhoods": 9181,
+        "median_plane_residual_rms_m": 1.8247000072320567
+      },
+      "earth": {
+        "coverage": 0.8509377211606511,
+        "relief_m": 1065.6370903548013,
+        "std_m": 220.63582612387685,
+        "robust_relief_m": 693.3348986804767,
+        "slope_deg_p10_p50_p90": [
+          3.864985437405219,
+          8.235121586937824,
+          13.745152031910948
+        ],
+        "slope_mean_deg": 8.578512024149928,
+        "neighbourhoods": 9181,
+        "median_plane_residual_rms_m": 8.171212091967643
+      }
+    }
+  }
+}
