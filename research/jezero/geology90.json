@@ -1,0 +1,2908 @@
+{
+  "attribution": "Macrostrat and original geological map compilers, CC BY 4.0",
+  "scope": "Point lithology mentions only. No mineral percentages or inferred absence.",
+  "inventory": 168,
+  "jezero": {
+    "scope": "sedimentary context for delta",
+    "source": "https://science.nasa.gov/photojournal/perseverance-view-of-the-delta-in-jezero-crater/",
+    "labels": {
+      "earth_+00_+010": [
+        "mentioned",
+        [
+          {
+            "map_id": 3309876,
+            "source_id": 190,
+            "lith": "sedimentary"
+          },
+          {
+            "map_id": 3186536,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+15_+030": [
+        "mentioned",
+        [
+          {
+            "map_id": 3190645,
+            "source_id": 154,
+            "lith": "mudstone-carbonate-sandstone-conglomerate"
+          }
+        ]
+      ],
+      "earth_+15_-090": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+30_+110": [
+        "mentioned",
+        [
+          {
+            "map_id": 3187133,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+45_+010": [
+        "mentioned",
+        [
+          {
+            "map_id": 3162645,
+            "source_id": 147,
+            "lith": "Major:{clay}, Minor{sand,conglomerate,limestone}"
+          },
+          {
+            "map_id": 3185031,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+45_-070": [
+        "mentioned",
+        [
+          {
+            "map_id": 3888862,
+            "source_id": 481,
+            "lith": "sandstone"
+          },
+          {
+            "map_id": 2877029,
+            "source_id": 133,
+            "lith": "Major:{sandstone,shale}, Minor:{quartzite}"
+          },
+          {
+            "map_id": 974575,
+            "source_id": 7,
+            "lith": "sedimentary"
+          },
+          {
+            "map_id": 3187973,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+60_+050": [
+        "mentioned",
+        [
+          {
+            "map_id": 658765,
+            "source_id": 2,
+            "lith": "sandstone, siltstone, shale, limestone; "
+          },
+          {
+            "map_id": 3162542,
+            "source_id": 147,
+            "lith": "Major:{claystone}, Minor{marl,limestone,sandstone}"
+          },
+          {
+            "map_id": 3187593,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+60_+070": [
+        "mentioned",
+        [
+          {
+            "map_id": 3162590,
+            "source_id": 147,
+            "lith": "Major:{clay}, Minor{sand,sandstone,marl}"
+          },
+          {
+            "map_id": 3185708,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+60_+090": [
+        "mentioned",
+        [
+          {
+            "map_id": 3186075,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+60_+150": [
+        "mentioned",
+        [
+          {
+            "map_id": 3184283,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+60_-110": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+75_+090": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+75_+110": [
+        "mentioned",
+        [
+          {
+            "map_id": 633336,
+            "source_id": 2,
+            "lith": "sandstone, siltstone, shale; marine fossils; "
+          },
+          {
+            "map_id": 3186075,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+75_+150": [
+        "mentioned",
+        [
+          {
+            "map_id": 636483,
+            "source_id": 2,
+            "lith": "sandstone, siltstone, shale, coal; plant fossils; "
+          },
+          {
+            "map_id": 3184490,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+75_-030": [
+        "unknown",
+        []
+      ],
+      "earth_+75_-090": [
+        "mentioned",
+        [
+          {
+            "map_id": 974681,
+            "source_id": 7,
+            "lith": "sedimentary"
+          },
+          {
+            "map_id": 653964,
+            "source_id": 2,
+            "lith": "limestone, dolostone, shale, evaporites, chalk; carbonate reefs"
+          },
+          {
+            "map_id": 3189765,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+75_-110": [
+        "mentioned",
+        [
+          {
+            "map_id": 646587,
+            "source_id": 2,
+            "lith": "redbeds, quartz arenite, arkose, conglomerate, evaporites"
+          },
+          {
+            "map_id": 959390,
+            "source_id": 7,
+            "lith": "sedimentary"
+          },
+          {
+            "map_id": 3189857,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_-15_+030": [
+        "no explicit mention",
+        []
+      ],
+      "earth_-15_+050": [
+        "no explicit mention",
+        []
+      ],
+      "earth_-15_-050": [
+        "no explicit mention",
+        []
+      ],
+      "earth_-15_-070": [
+        "mentioned",
+        [
+          {
+            "map_id": 3186155,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_-30_+030": [
+        "mentioned",
+        [
+          {
+            "map_id": 3309804,
+            "source_id": 190,
+            "lith": "sedimentary (karoo)"
+          },
+          {
+            "map_id": 3189153,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_-30_+150": [
+        "no explicit mention",
+        []
+      ],
+      "earth_-30_-070": [
+        "no explicit mention",
+        []
+      ],
+      "earth_-75_+070": [
+        "unknown",
+        []
+      ],
+      "earth_-75_+090": [
+        "unknown",
+        []
+      ],
+      "earth_-75_+110": [
+        "unknown",
+        []
+      ],
+      "earth_-75_+130": [
+        "unknown",
+        []
+      ],
+      "earth_-75_+150": [
+        "unknown",
+        []
+      ],
+      "earth_-75_-070": [
+        "unknown",
+        []
+      ],
+      "earth_-75_-090": [
+        "unknown",
+        []
+      ],
+      "earth_-75_-130": [
+        "unknown",
+        []
+      ],
+      "refined_+14.5500_-89.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+15.0000_-89.5500": [
+        "mentioned",
+        [
+          {
+            "map_id": 954637,
+            "source_id": 7,
+            "lith": "sedimentary"
+          }
+        ]
+      ],
+      "refined_+15.0000_-90.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+15.4500_-90.0000": [
+        "mentioned",
+        [
+          {
+            "map_id": 936555,
+            "source_id": 7,
+            "lith": "sedimentary"
+          },
+          {
+            "map_id": 3190856,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+30.4500_+109.5500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3187133,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+30.4500_+110.4500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3187133,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+45.4500_+10.4500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3152889,
+            "source_id": 147,
+            "lith": "Major:{clay}, Minor{sand,conglomerate,limestone}"
+          },
+          {
+            "map_id": 3185031,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+45.4500_+9.5500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3152889,
+            "source_id": 147,
+            "lith": "Major:{clay}, Minor{sand,conglomerate,limestone}"
+          },
+          {
+            "map_id": 3185031,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+59.5500_+150.4500": [
+        "unknown",
+        []
+      ],
+      "refined_+60.4500_+149.5500": [
+        "mentioned",
+        [
+          {
+            "map_id": 656406,
+            "source_id": 2,
+            "lith": "sandstone, siltstone, shale; marine fossils; "
+          }
+        ]
+      ],
+      "refined_+74.5500_-30.4500": [
+        "unknown",
+        []
+      ],
+      "refined_+75.0000_-29.5500": [
+        "unknown",
+        []
+      ],
+      "refined_-14.5500_-69.5500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3192909,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_-15.0000_-69.5500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3192446,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_-15.4500_-69.5500": [
+        "unknown",
+        []
+      ],
+      "refined_-29.5500_+150.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-29.5500_-69.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-30.0000_+150.4500": [
+        "mentioned",
+        [
+          {
+            "map_id": 1306833,
+            "source_id": 11,
+            "lith": "sedimentary"
+          },
+          {
+            "map_id": 3189620,
+            "source_id": 154,
+            "lith": "volcanigenic siltstone,greywacke"
+          }
+        ]
+      ],
+      "refined_-30.0000_-69.5500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3190828,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_-30.0000_-70.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-30.4500_+150.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-30.4500_-69.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-30.4500_-70.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-74.5500_+129.5500": [
+        "unknown",
+        []
+      ],
+      "refined_-74.5500_+130.0000": [
+        "unknown",
+        []
+      ],
+      "refined_-74.5500_+130.4500": [
+        "unknown",
+        []
+      ],
+      "refined_-74.5500_+89.5500": [
+        "unknown",
+        []
+      ],
+      "refined_-74.5500_+90.0000": [
+        "unknown",
+        []
+      ],
+      "refined_-75.0000_+89.5500": [
+        "unknown",
+        []
+      ],
+      "refined_-75.0000_+90.4500": [
+        "unknown",
+        []
+      ],
+      "refined_-75.4500_+129.5500": [
+        "unknown",
+        []
+      ],
+      "refined_-75.4500_+90.0000": [
+        "unknown",
+        []
+      ],
+      "refined_-75.4500_+90.4500": [
+        "unknown",
+        []
+      ],
+      "earth_-75_-010": [
+        "no explicit mention",
+        []
+      ],
+      "earth_-75_+010": [
+        "unknown",
+        []
+      ],
+      "earth_-75_+030": [
+        "unknown",
+        []
+      ],
+      "earth_-75_+050": [
+        "unknown",
+        []
+      ],
+      "earth_-45_-070": [
+        "no explicit mention",
+        []
+      ],
+      "earth_-45_+170": [
+        "mentioned",
+        [
+          {
+            "map_id": 3185705,
+            "source_id": 154,
+            "lith": "mafic volcanic rocks; basalt; chert,greywacke,argillite,limestone"
+          }
+        ]
+      ],
+      "earth_-30_+130": [
+        "mentioned",
+        [
+          {
+            "map_id": 3187517,
+            "source_id": 154,
+            "lith": "sandstone,limestone"
+          }
+        ]
+      ],
+      "earth_-15_+130": [
+        "mentioned",
+        [
+          {
+            "map_id": 1301210,
+            "source_id": 11,
+            "lith": "sedimentary"
+          },
+          {
+            "map_id": 3190955,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+00_-090": [
+        "unknown",
+        []
+      ],
+      "earth_+00_-070": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+00_-050": [
+        "mentioned",
+        [
+          {
+            "map_id": 3191314,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+00_+030": [
+        "mentioned",
+        [
+          {
+            "map_id": 3310609,
+            "source_id": 190,
+            "lith": "sedimentary"
+          },
+          {
+            "map_id": 3192944,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+00_+110": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+00_+130": [
+        "unknown",
+        []
+      ],
+      "earth_+15_-010": [
+        "mentioned",
+        [
+          {
+            "map_id": 3306592,
+            "source_id": 190,
+            "lith": "sedimentary"
+          },
+          {
+            "map_id": 3189443,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+15_+010": [
+        "mentioned",
+        [
+          {
+            "map_id": 3309813,
+            "source_id": 190,
+            "lith": "sedimentary"
+          },
+          {
+            "map_id": 3186962,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+15_+050": [
+        "mentioned",
+        [
+          {
+            "map_id": 3192695,
+            "source_id": 154,
+            "lith": "sandstone-siltstone"
+          }
+        ]
+      ],
+      "earth_+30_-110": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+30_-090": [
+        "mentioned",
+        [
+          {
+            "map_id": 948980,
+            "source_id": 7,
+            "lith": "sedimentary"
+          },
+          {
+            "map_id": 3186031,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+30_+010": [
+        "mentioned",
+        [
+          {
+            "map_id": 3308961,
+            "source_id": 190,
+            "lith": "sedimentary"
+          },
+          {
+            "map_id": 3191808,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+30_+030": [
+        "mentioned",
+        [
+          {
+            "map_id": 3306828,
+            "source_id": 190,
+            "lith": "sedimentary"
+          },
+          {
+            "map_id": 3188831,
+            "source_id": 154,
+            "lith": "sandstone-siltstone"
+          }
+        ]
+      ],
+      "earth_+30_+050": [
+        "unknown",
+        []
+      ],
+      "earth_+30_+070": [
+        "mentioned",
+        [
+          {
+            "map_id": 3185708,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+30_+090": [
+        "mentioned",
+        [
+          {
+            "map_id": 3184523,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+45_-110": [
+        "mentioned",
+        [
+          {
+            "map_id": 966000,
+            "source_id": 7,
+            "lith": "volcanic: interlayered sedimentary and volcanic rocks"
+          }
+        ]
+      ],
+      "earth_+45_-090": [
+        "mentioned",
+        [
+          {
+            "map_id": 4056011,
+            "source_id": 514,
+            "lith": "boulders, gneiss, granite, silt, minor limestone, minor sandstone, minor schist, minor shale"
+          }
+        ]
+      ],
+      "earth_+45_+050": [
+        "mentioned",
+        [
+          {
+            "map_id": 3139121,
+            "source_id": 147,
+            "lith": "Major:{sandstone}, Minor{claystone,limestone}"
+          }
+        ]
+      ],
+      "earth_+45_+070": [
+        "mentioned",
+        [
+          {
+            "map_id": 3185708,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+45_+090": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+45_+110": [
+        "mentioned",
+        [
+          {
+            "map_id": 3186618,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+45_+130": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+60_-150": [
+        "mentioned",
+        [
+          {
+            "map_id": 3185945,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+60_-130": [
+        "mentioned",
+        [
+          {
+            "map_id": 646247,
+            "source_id": 2,
+            "lith": "limestone, dolostone, shale, evaporites, chalk; carbonate reefs"
+          },
+          {
+            "map_id": 956650,
+            "source_id": 7,
+            "lith": "sedimentary"
+          }
+        ]
+      ],
+      "earth_+60_-070": [
+        "unknown",
+        []
+      ],
+      "earth_+60_+010": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+60_+030": [
+        "mentioned",
+        [
+          {
+            "map_id": 3156279,
+            "source_id": 147,
+            "lith": "sandstone"
+          }
+        ]
+      ],
+      "earth_+60_+110": [
+        "mentioned",
+        [
+          {
+            "map_id": 3192709,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+60_+130": [
+        "mentioned",
+        [
+          {
+            "map_id": 3186075,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "earth_+60_+170": [
+        "unknown",
+        []
+      ],
+      "earth_+75_-050": [
+        "unknown",
+        []
+      ],
+      "refined_-15.0000_-49.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-14.5500_-50.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-15.0000_-50.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-15.4500_-50.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-14.5500_-49.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-14.5500_-50.4500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3185382,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_-15.4500_-49.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-15.4500_-50.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-30.0000_+149.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-29.5500_+150.4500": [
+        "mentioned",
+        [
+          {
+            "map_id": 1306379,
+            "source_id": 11,
+            "lith": "sedimentary"
+          },
+          {
+            "map_id": 3189620,
+            "source_id": 154,
+            "lith": "volcanigenic siltstone,greywacke"
+          }
+        ]
+      ],
+      "refined_-29.5500_+149.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-30.4500_+150.4500": [
+        "mentioned",
+        [
+          {
+            "map_id": 1306833,
+            "source_id": 11,
+            "lith": "sedimentary"
+          },
+          {
+            "map_id": 3189620,
+            "source_id": 154,
+            "lith": "volcanigenic siltstone,greywacke"
+          }
+        ]
+      ],
+      "refined_-30.4500_+149.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-29.5500_-70.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-30.4500_-70.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-29.5500_-70.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+14.5500_-90.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+15.4500_-89.5500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3188263,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+15.4500_-90.4500": [
+        "mentioned",
+        [
+          {
+            "map_id": 936555,
+            "source_id": 7,
+            "lith": "sedimentary"
+          },
+          {
+            "map_id": 3190856,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+14.5500_-90.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-74.5500_+90.4500": [
+        "unknown",
+        []
+      ],
+      "refined_-75.4500_+89.5500": [
+        "unknown",
+        []
+      ],
+      "refined_-75.0000_+130.4500": [
+        "unknown",
+        []
+      ],
+      "refined_-75.0000_+129.5500": [
+        "unknown",
+        []
+      ],
+      "refined_-75.4500_+130.0000": [
+        "unknown",
+        []
+      ],
+      "refined_-75.4500_+130.4500": [
+        "unknown",
+        []
+      ],
+      "refined_+60.0000_+150.4500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3184283,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+60.4500_+150.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+60.0000_+149.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+59.5500_+150.0000": [
+        "unknown",
+        []
+      ],
+      "refined_+60.4500_+150.4500": [
+        "mentioned",
+        [
+          {
+            "map_id": 656500,
+            "source_id": 2,
+            "lith": "shale, chert, iron-formation, greywacke, turbidite, argillaceous limestone, matrix-supported conglomerate; "
+          }
+        ]
+      ],
+      "refined_+59.5500_+149.5500": [
+        "unknown",
+        []
+      ],
+      "refined_-14.5500_-70.0000": [
+        "mentioned",
+        [
+          {
+            "map_id": 3192446,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_-15.0000_-70.4500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3186155,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_-15.4500_-70.0000": [
+        "mentioned",
+        [
+          {
+            "map_id": 3186155,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_-14.5500_-70.4500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3192446,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_-15.4500_-70.4500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3187025,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+75.4500_-30.0000": [
+        "unknown",
+        []
+      ],
+      "refined_+75.0000_-30.4500": [
+        "unknown",
+        []
+      ],
+      "refined_+74.5500_-30.0000": [
+        "unknown",
+        []
+      ],
+      "refined_+75.4500_-29.5500": [
+        "unknown",
+        []
+      ],
+      "refined_+75.4500_-30.4500": [
+        "unknown",
+        []
+      ],
+      "refined_+74.5500_-29.5500": [
+        "unknown",
+        []
+      ],
+      "refined_+30.0000_+110.4500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3187133,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+30.4500_+110.0000": [
+        "mentioned",
+        [
+          {
+            "map_id": 3191248,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+30.0000_+109.5500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3191248,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+29.5500_+110.0000": [
+        "mentioned",
+        [
+          {
+            "map_id": 3187133,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+29.5500_+110.4500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3187133,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+29.5500_+109.5500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3187133,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+45.0000_+10.4500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3152889,
+            "source_id": 147,
+            "lith": "Major:{clay}, Minor{sand,conglomerate,limestone}"
+          },
+          {
+            "map_id": 3185031,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+45.4500_+10.0000": [
+        "mentioned",
+        [
+          {
+            "map_id": 3152889,
+            "source_id": 147,
+            "lith": "Major:{clay}, Minor{sand,conglomerate,limestone}"
+          },
+          {
+            "map_id": 3185031,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+45.0000_+9.5500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3162645,
+            "source_id": 147,
+            "lith": "Major:{clay}, Minor{sand,conglomerate,limestone}"
+          },
+          {
+            "map_id": 3185031,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+44.5500_+10.0000": [
+        "mentioned",
+        [
+          {
+            "map_id": 4381993,
+            "source_id": 1056,
+            "lith": "limestone"
+          },
+          {
+            "map_id": 3153568,
+            "source_id": 147,
+            "lith": "Major:{limestone}, Minor{sandstone,marl}"
+          },
+          {
+            "map_id": 3186389,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+44.5500_+10.4500": [
+        "mentioned",
+        [
+          {
+            "map_id": 4379238,
+            "source_id": 1056,
+            "lith": "impure limestone"
+          },
+          {
+            "map_id": 3162159,
+            "source_id": 147,
+            "lith": "claystone"
+          },
+          {
+            "map_id": 3186389,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+44.5500_+9.5500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3140994,
+            "source_id": 147,
+            "lith": "Major:{limestone}, Minor{sandstone,marl}"
+          },
+          {
+            "map_id": 3186389,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+0.0000_+10.4500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3309876,
+            "source_id": 190,
+            "lith": "sedimentary"
+          },
+          {
+            "map_id": 3186536,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+0.4500_+10.0000": [
+        "mentioned",
+        [
+          {
+            "map_id": 3309876,
+            "source_id": 190,
+            "lith": "sedimentary"
+          },
+          {
+            "map_id": 3191793,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+0.0000_+9.5500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3309111,
+            "source_id": 190,
+            "lith": "sedimentary"
+          },
+          {
+            "map_id": 3186536,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_-0.4500_+10.0000": [
+        "mentioned",
+        [
+          {
+            "map_id": 3309876,
+            "source_id": 190,
+            "lith": "sedimentary"
+          },
+          {
+            "map_id": 3186536,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_+0.4500_+10.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+0.4500_+9.5500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3309876,
+            "source_id": 190,
+            "lith": "sedimentary"
+          },
+          {
+            "map_id": 3186536,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_-0.4500_+10.4500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3309876,
+            "source_id": 190,
+            "lith": "sedimentary"
+          },
+          {
+            "map_id": 3186536,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ],
+      "refined_-0.4500_+9.5500": [
+        "mentioned",
+        [
+          {
+            "map_id": 3309111,
+            "source_id": 190,
+            "lith": "sedimentary"
+          },
+          {
+            "map_id": 3186536,
+            "source_id": 154,
+            "lith": "sedimentary rocks"
+          }
+        ]
+      ]
+    },
+    "100": [
+      [
+        1,
+        "earth_-45_+170",
+        0.1539272
+      ],
+      [
+        2,
+        "earth_+60_+150",
+        0.1959513
+      ],
+      [
+        3,
+        "refined_-30.0000_+150.4500",
+        0.2404968
+      ],
+      [
+        8,
+        "earth_+45_-070",
+        0.2669322
+      ],
+      [
+        9,
+        "refined_-30.4500_+150.4500",
+        0.2688573
+      ],
+      [
+        11,
+        "refined_-15.0000_-70.4500",
+        0.2742061
+      ],
+      [
+        13,
+        "earth_+60_-130",
+        0.3042293
+      ],
+      [
+        14,
+        "earth_-15_+130",
+        0.3087083
+      ],
+      [
+        15,
+        "refined_+15.4500_-89.5500",
+        0.3227353
+      ],
+      [
+        17,
+        "refined_-15.0000_-69.5500",
+        0.3321867
+      ],
+      [
+        18,
+        "refined_+15.0000_-89.5500",
+        0.3345081
+      ],
+      [
+        19,
+        "refined_+60.0000_+150.4500",
+        0.3548884
+      ],
+      [
+        20,
+        "earth_-15_-070",
+        0.3670896
+      ],
+      [
+        21,
+        "earth_-30_+030",
+        0.3680152
+      ],
+      [
+        22,
+        "refined_-15.4500_-70.4500",
+        0.3732992
+      ],
+      [
+        23,
+        "earth_+60_-150",
+        0.3806837
+      ],
+      [
+        24,
+        "refined_-0.4500_+9.5500",
+        0.3815699
+      ],
+      [
+        25,
+        "earth_+00_+030",
+        0.3840301
+      ],
+      [
+        26,
+        "earth_+30_+090",
+        0.3947242
+      ],
+      [
+        28,
+        "earth_+15_+050",
+        0.4160827
+      ],
+      [
+        29,
+        "refined_-0.4500_+10.0000",
+        0.4283496
+      ],
+      [
+        30,
+        "refined_-14.5500_-69.5500",
+        0.4313556
+      ],
+      [
+        32,
+        "refined_+0.0000_+10.4500",
+        0.4329353
+      ],
+      [
+        36,
+        "refined_+0.4500_+10.0000",
+        0.4543732
+      ],
+      [
+        37,
+        "refined_+15.4500_-90.4500",
+        0.45476
+      ],
+      [
+        38,
+        "earth_+30_+070",
+        0.4577048
+      ],
+      [
+        40,
+        "earth_+75_-090",
+        0.4620111
+      ],
+      [
+        41,
+        "earth_+45_-110",
+        0.4631234
+      ],
+      [
+        42,
+        "refined_-14.5500_-70.4500",
+        0.4673063
+      ],
+      [
+        43,
+        "refined_+44.5500_+10.0000",
+        0.4724169
+      ],
+      [
+        44,
+        "refined_+44.5500_+10.4500",
+        0.4755203
+      ],
+      [
+        48,
+        "earth_+00_+010",
+        0.4884944
+      ],
+      [
+        49,
+        "refined_-14.5500_-70.0000",
+        0.4933306
+      ],
+      [
+        50,
+        "refined_-0.4500_+10.4500",
+        0.4966155
+      ],
+      [
+        51,
+        "earth_+60_+090",
+        0.4989877
+      ],
+      [
+        53,
+        "refined_+44.5500_+9.5500",
+        0.5079395
+      ],
+      [
+        54,
+        "refined_+0.0000_+9.5500",
+        0.5120305
+      ],
+      [
+        55,
+        "refined_-15.4500_-70.0000",
+        0.5140851
+      ],
+      [
+        56,
+        "refined_+29.5500_+109.5500",
+        0.5153004
+      ],
+      [
+        57,
+        "refined_+30.4500_+109.5500",
+        0.518027
+      ],
+      [
+        58,
+        "refined_+30.0000_+109.5500",
+        0.5189673
+      ],
+      [
+        59,
+        "refined_+60.4500_+150.4500",
+        0.5315081
+      ],
+      [
+        61,
+        "refined_+29.5500_+110.4500",
+        0.533205
+      ],
+      [
+        64,
+        "refined_+60.4500_+149.5500",
+        0.5493875
+      ],
+      [
+        67,
+        "refined_+29.5500_+110.0000",
+        0.5523504
+      ],
+      [
+        68,
+        "refined_+30.0000_+110.4500",
+        0.5595527
+      ],
+      [
+        69,
+        "refined_-29.5500_+150.4500",
+        0.5632925
+      ],
+      [
+        71,
+        "refined_+30.4500_+110.0000",
+        0.5843086
+      ],
+      [
+        72,
+        "refined_+0.4500_+9.5500",
+        0.5917825
+      ],
+      [
+        76,
+        "earth_+60_+070",
+        0.6197413
+      ],
+      [
+        78,
+        "earth_+75_+110",
+        0.6207224
+      ],
+      [
+        79,
+        "earth_+60_+130",
+        0.620728
+      ],
+      [
+        81,
+        "earth_+30_+110",
+        0.6252562
+      ],
+      [
+        82,
+        "refined_+45.0000_+9.5500",
+        0.6341739
+      ],
+      [
+        84,
+        "refined_+30.4500_+110.4500",
+        0.6529342
+      ],
+      [
+        85,
+        "earth_+60_+050",
+        0.6536631
+      ],
+      [
+        86,
+        "earth_+45_-090",
+        0.6557336
+      ],
+      [
+        88,
+        "earth_+60_+110",
+        0.6677688
+      ],
+      [
+        89,
+        "refined_+15.4500_-90.0000",
+        0.6734428
+      ],
+      [
+        92,
+        "refined_-30.0000_-69.5500",
+        0.7013598
+      ],
+      [
+        96,
+        "refined_+45.4500_+10.4500",
+        0.7374585
+      ],
+      [
+        97,
+        "earth_+75_-110",
+        0.7383912
+      ],
+      [
+        102,
+        "refined_-14.5500_-50.4500",
+        0.7921664
+      ],
+      [
+        103,
+        "earth_+30_+010",
+        0.7924861
+      ],
+      [
+        105,
+        "earth_+30_+030",
+        0.8145653
+      ],
+      [
+        106,
+        "earth_+75_+150",
+        0.8369006
+      ],
+      [
+        107,
+        "earth_+45_+110",
+        0.843163
+      ],
+      [
+        111,
+        "refined_+45.4500_+9.5500",
+        0.8960255
+      ],
+      [
+        113,
+        "refined_+45.4500_+10.0000",
+        0.9013245
+      ],
+      [
+        117,
+        "earth_+45_+070",
+        0.9192506
+      ],
+      [
+        120,
+        "earth_+15_+030",
+        0.9243085
+      ],
+      [
+        122,
+        "earth_+15_-010",
+        0.9255545
+      ],
+      [
+        123,
+        "earth_+15_+010",
+        0.9276909
+      ],
+      [
+        125,
+        "earth_+45_+010",
+        0.9347048
+      ],
+      [
+        126,
+        "earth_-30_+130",
+        0.9355724
+      ],
+      [
+        127,
+        "refined_+45.0000_+10.4500",
+        0.9396374
+      ],
+      [
+        157,
+        "earth_+45_+050",
+        0.9966348
+      ]
+    ],
+    "200": [
+      [
+        1,
+        "refined_-30.0000_+150.4500",
+        0.1684056
+      ],
+      [
+        2,
+        "earth_-45_+170",
+        0.2083046
+      ],
+      [
+        4,
+        "refined_+15.4500_-89.5500",
+        0.2837927
+      ],
+      [
+        5,
+        "refined_+60.0000_+150.4500",
+        0.288573
+      ],
+      [
+        8,
+        "earth_+60_-150",
+        0.3155735
+      ],
+      [
+        9,
+        "earth_+00_+030",
+        0.3202663
+      ],
+      [
+        12,
+        "earth_-15_+130",
+        0.3486523
+      ],
+      [
+        13,
+        "refined_-30.4500_+150.4500",
+        0.3491592
+      ],
+      [
+        14,
+        "earth_+60_+150",
+        0.3545681
+      ],
+      [
+        15,
+        "earth_+45_-070",
+        0.3589989
+      ],
+      [
+        16,
+        "refined_+15.0000_-89.5500",
+        0.3591874
+      ],
+      [
+        17,
+        "earth_+75_-090",
+        0.3674468
+      ],
+      [
+        20,
+        "refined_-15.0000_-70.4500",
+        0.396002
+      ],
+      [
+        21,
+        "refined_-0.4500_+9.5500",
+        0.4030963
+      ],
+      [
+        24,
+        "earth_+60_-130",
+        0.414578
+      ],
+      [
+        25,
+        "refined_-15.0000_-69.5500",
+        0.4198365
+      ],
+      [
+        27,
+        "earth_+15_+050",
+        0.4301834
+      ],
+      [
+        29,
+        "refined_+0.0000_+10.4500",
+        0.4343199
+      ],
+      [
+        30,
+        "earth_-30_+030",
+        0.4377419
+      ],
+      [
+        31,
+        "earth_-15_-070",
+        0.4380974
+      ],
+      [
+        33,
+        "refined_+15.4500_-90.4500",
+        0.4405686
+      ],
+      [
+        34,
+        "refined_-15.4500_-70.0000",
+        0.4424175
+      ],
+      [
+        36,
+        "refined_+0.4500_+10.0000",
+        0.4503252
+      ],
+      [
+        38,
+        "refined_-15.4500_-70.4500",
+        0.4699432
+      ],
+      [
+        39,
+        "refined_-29.5500_+150.4500",
+        0.4795289
+      ],
+      [
+        41,
+        "refined_-0.4500_+10.0000",
+        0.4847476
+      ],
+      [
+        42,
+        "earth_+60_+090",
+        0.4956147
+      ],
+      [
+        47,
+        "earth_+30_+070",
+        0.5081667
+      ],
+      [
+        48,
+        "refined_+44.5500_+10.4500",
+        0.5088453
+      ],
+      [
+        49,
+        "refined_+29.5500_+109.5500",
+        0.5099224
+      ],
+      [
+        50,
+        "earth_+30_+090",
+        0.5175073
+      ],
+      [
+        51,
+        "earth_+45_-110",
+        0.5192587
+      ],
+      [
+        52,
+        "refined_+44.5500_+10.0000",
+        0.5197366
+      ],
+      [
+        53,
+        "refined_-14.5500_-69.5500",
+        0.521677
+      ],
+      [
+        54,
+        "earth_+60_+130",
+        0.5224974
+      ],
+      [
+        55,
+        "refined_-14.5500_-70.4500",
+        0.5304162
+      ],
+      [
+        56,
+        "refined_+30.4500_+109.5500",
+        0.5329849
+      ],
+      [
+        57,
+        "refined_+30.0000_+109.5500",
+        0.5387123
+      ],
+      [
+        58,
+        "refined_-14.5500_-70.0000",
+        0.5464338
+      ],
+      [
+        59,
+        "refined_+44.5500_+9.5500",
+        0.5472975
+      ],
+      [
+        60,
+        "refined_+29.5500_+110.4500",
+        0.5490756
+      ],
+      [
+        62,
+        "earth_+75_+110",
+        0.5561803
+      ],
+      [
+        64,
+        "refined_-0.4500_+10.4500",
+        0.5594664
+      ],
+      [
+        65,
+        "refined_+60.4500_+150.4500",
+        0.5610912
+      ],
+      [
+        67,
+        "earth_+00_+010",
+        0.5612694
+      ],
+      [
+        68,
+        "refined_+29.5500_+110.0000",
+        0.5694118
+      ],
+      [
+        69,
+        "refined_+30.0000_+110.4500",
+        0.5715663
+      ],
+      [
+        72,
+        "refined_+30.4500_+110.0000",
+        0.588789
+      ],
+      [
+        73,
+        "refined_+60.4500_+149.5500",
+        0.5940515
+      ],
+      [
+        74,
+        "refined_+0.0000_+9.5500",
+        0.5994606
+      ],
+      [
+        76,
+        "earth_+30_+110",
+        0.6367689
+      ],
+      [
+        77,
+        "earth_+45_-090",
+        0.63693
+      ],
+      [
+        78,
+        "earth_+60_+110",
+        0.6399908
+      ],
+      [
+        79,
+        "refined_+45.0000_+9.5500",
+        0.6410267
+      ],
+      [
+        80,
+        "refined_+0.4500_+9.5500",
+        0.6422979
+      ],
+      [
+        82,
+        "earth_+60_+070",
+        0.6528165
+      ],
+      [
+        84,
+        "earth_+60_+050",
+        0.6586619
+      ],
+      [
+        85,
+        "refined_+30.4500_+110.4500",
+        0.6816655
+      ],
+      [
+        86,
+        "refined_+15.4500_-90.0000",
+        0.6837555
+      ],
+      [
+        88,
+        "earth_+75_-110",
+        0.6961611
+      ],
+      [
+        94,
+        "refined_+45.4500_+10.4500",
+        0.7415364
+      ],
+      [
+        97,
+        "refined_-14.5500_-50.4500",
+        0.7476982
+      ],
+      [
+        100,
+        "refined_-30.0000_-69.5500",
+        0.7625173
+      ],
+      [
+        103,
+        "earth_+30_+010",
+        0.7837242
+      ],
+      [
+        104,
+        "earth_+30_+030",
+        0.7911805
+      ],
+      [
+        105,
+        "earth_+45_+110",
+        0.8185637
+      ],
+      [
+        107,
+        "earth_+75_+150",
+        0.8317048
+      ],
+      [
+        111,
+        "refined_+45.4500_+10.0000",
+        0.9058666
+      ],
+      [
+        112,
+        "refined_+45.4500_+9.5500",
+        0.9096029
+      ],
+      [
+        116,
+        "earth_+15_+030",
+        0.9139877
+      ],
+      [
+        119,
+        "earth_+45_+070",
+        0.9193009
+      ],
+      [
+        120,
+        "earth_+15_+010",
+        0.919379
+      ],
+      [
+        122,
+        "earth_+15_-010",
+        0.9202778
+      ],
+      [
+        124,
+        "earth_-30_+130",
+        0.9341926
+      ],
+      [
+        126,
+        "earth_+45_+010",
+        0.939959
+      ],
+      [
+        132,
+        "refined_+45.0000_+10.4500",
+        0.9501226
+      ],
+      [
+        157,
+        "earth_+45_+050",
+        0.9964732
+      ]
+    ]
+  },
+  "hadley": {
+    "scope": "basalt exposure on rille wall",
+    "source": "https://www.usgs.gov/publications/geologic-setting-apollo-15-samples",
+    "labels": {
+      "earth_+00_+010": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+15_+030": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+15_-090": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+30_+110": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+45_+010": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+45_-070": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+60_+050": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+60_+070": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+60_+090": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+60_+150": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+60_-110": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+75_+090": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+75_+110": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+75_+150": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+75_-030": [
+        "unknown",
+        []
+      ],
+      "earth_+75_-090": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+75_-110": [
+        "no explicit mention",
+        []
+      ],
+      "earth_-15_+030": [
+        "no explicit mention",
+        []
+      ],
+      "earth_-15_+050": [
+        "no explicit mention",
+        []
+      ],
+      "earth_-15_-050": [
+        "no explicit mention",
+        []
+      ],
+      "earth_-15_-070": [
+        "no explicit mention",
+        []
+      ],
+      "earth_-30_+030": [
+        "no explicit mention",
+        []
+      ],
+      "earth_-30_+150": [
+        "mentioned",
+        [
+          {
+            "map_id": 3186891,
+            "source_id": 154,
+            "lith": "mafic volcanic rocks; basalt"
+          }
+        ]
+      ],
+      "earth_-30_-070": [
+        "mentioned",
+        [
+          {
+            "map_id": 4967811,
+            "source_id": 1087,
+            "lith": "basalt"
+          }
+        ]
+      ],
+      "earth_-75_+070": [
+        "unknown",
+        []
+      ],
+      "earth_-75_+090": [
+        "unknown",
+        []
+      ],
+      "earth_-75_+110": [
+        "unknown",
+        []
+      ],
+      "earth_-75_+130": [
+        "unknown",
+        []
+      ],
+      "earth_-75_+150": [
+        "unknown",
+        []
+      ],
+      "earth_-75_-070": [
+        "unknown",
+        []
+      ],
+      "earth_-75_-090": [
+        "unknown",
+        []
+      ],
+      "earth_-75_-130": [
+        "unknown",
+        []
+      ],
+      "refined_+14.5500_-89.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+15.0000_-89.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+15.0000_-90.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+15.4500_-90.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+30.4500_+109.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+30.4500_+110.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+45.4500_+10.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+45.4500_+9.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+59.5500_+150.4500": [
+        "unknown",
+        []
+      ],
+      "refined_+60.4500_+149.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+74.5500_-30.4500": [
+        "unknown",
+        []
+      ],
+      "refined_+75.0000_-29.5500": [
+        "unknown",
+        []
+      ],
+      "refined_-14.5500_-69.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-15.0000_-69.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-15.4500_-69.5500": [
+        "unknown",
+        []
+      ],
+      "refined_-29.5500_+150.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-29.5500_-69.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-30.0000_+150.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-30.0000_-69.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-30.0000_-70.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-30.4500_+150.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-30.4500_-69.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-30.4500_-70.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-74.5500_+129.5500": [
+        "unknown",
+        []
+      ],
+      "refined_-74.5500_+130.0000": [
+        "unknown",
+        []
+      ],
+      "refined_-74.5500_+130.4500": [
+        "unknown",
+        []
+      ],
+      "refined_-74.5500_+89.5500": [
+        "unknown",
+        []
+      ],
+      "refined_-74.5500_+90.0000": [
+        "unknown",
+        []
+      ],
+      "refined_-75.0000_+89.5500": [
+        "unknown",
+        []
+      ],
+      "refined_-75.0000_+90.4500": [
+        "unknown",
+        []
+      ],
+      "refined_-75.4500_+129.5500": [
+        "unknown",
+        []
+      ],
+      "refined_-75.4500_+90.0000": [
+        "unknown",
+        []
+      ],
+      "refined_-75.4500_+90.4500": [
+        "unknown",
+        []
+      ],
+      "earth_-75_-010": [
+        "no explicit mention",
+        []
+      ],
+      "earth_-75_+010": [
+        "unknown",
+        []
+      ],
+      "earth_-75_+030": [
+        "unknown",
+        []
+      ],
+      "earth_-75_+050": [
+        "unknown",
+        []
+      ],
+      "earth_-45_-070": [
+        "no explicit mention",
+        []
+      ],
+      "earth_-45_+170": [
+        "mentioned",
+        [
+          {
+            "map_id": 3185705,
+            "source_id": 154,
+            "lith": "mafic volcanic rocks; basalt; chert,greywacke,argillite,limestone"
+          }
+        ]
+      ],
+      "earth_-30_+130": [
+        "no explicit mention",
+        []
+      ],
+      "earth_-15_+130": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+00_-090": [
+        "unknown",
+        []
+      ],
+      "earth_+00_-070": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+00_-050": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+00_+030": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+00_+110": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+00_+130": [
+        "unknown",
+        []
+      ],
+      "earth_+15_-010": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+15_+010": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+15_+050": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+30_-110": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+30_-090": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+30_+010": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+30_+030": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+30_+050": [
+        "unknown",
+        []
+      ],
+      "earth_+30_+070": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+30_+090": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+45_-110": [
+        "mentioned",
+        [
+          {
+            "map_id": 3186305,
+            "source_id": 154,
+            "lith": "flood basalt(s); mafic volcanic rocks; basalt"
+          }
+        ]
+      ],
+      "earth_+45_-090": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+45_+050": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+45_+070": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+45_+090": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+45_+110": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+45_+130": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+60_-150": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+60_-130": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+60_-070": [
+        "unknown",
+        []
+      ],
+      "earth_+60_+010": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+60_+030": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+60_+110": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+60_+130": [
+        "no explicit mention",
+        []
+      ],
+      "earth_+60_+170": [
+        "unknown",
+        []
+      ],
+      "earth_+75_-050": [
+        "unknown",
+        []
+      ],
+      "refined_-15.0000_-49.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-14.5500_-50.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-15.0000_-50.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-15.4500_-50.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-14.5500_-49.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-14.5500_-50.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-15.4500_-49.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-15.4500_-50.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-30.0000_+149.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-29.5500_+150.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-29.5500_+149.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-30.4500_+150.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-30.4500_+149.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-29.5500_-70.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-30.4500_-70.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-29.5500_-70.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+14.5500_-90.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+15.4500_-89.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+15.4500_-90.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+14.5500_-90.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-74.5500_+90.4500": [
+        "unknown",
+        []
+      ],
+      "refined_-75.4500_+89.5500": [
+        "unknown",
+        []
+      ],
+      "refined_-75.0000_+130.4500": [
+        "unknown",
+        []
+      ],
+      "refined_-75.0000_+129.5500": [
+        "unknown",
+        []
+      ],
+      "refined_-75.4500_+130.0000": [
+        "unknown",
+        []
+      ],
+      "refined_-75.4500_+130.4500": [
+        "unknown",
+        []
+      ],
+      "refined_+60.0000_+150.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+60.4500_+150.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+60.0000_+149.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+59.5500_+150.0000": [
+        "unknown",
+        []
+      ],
+      "refined_+60.4500_+150.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+59.5500_+149.5500": [
+        "unknown",
+        []
+      ],
+      "refined_-14.5500_-70.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-15.0000_-70.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-15.4500_-70.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-14.5500_-70.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-15.4500_-70.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+75.4500_-30.0000": [
+        "unknown",
+        []
+      ],
+      "refined_+75.0000_-30.4500": [
+        "unknown",
+        []
+      ],
+      "refined_+74.5500_-30.0000": [
+        "unknown",
+        []
+      ],
+      "refined_+75.4500_-29.5500": [
+        "unknown",
+        []
+      ],
+      "refined_+75.4500_-30.4500": [
+        "unknown",
+        []
+      ],
+      "refined_+74.5500_-29.5500": [
+        "unknown",
+        []
+      ],
+      "refined_+30.0000_+110.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+30.4500_+110.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+30.0000_+109.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+29.5500_+110.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+29.5500_+110.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+29.5500_+109.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+45.0000_+10.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+45.4500_+10.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+45.0000_+9.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+44.5500_+10.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+44.5500_+10.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+44.5500_+9.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+0.0000_+10.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+0.4500_+10.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+0.0000_+9.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-0.4500_+10.0000": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+0.4500_+10.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_+0.4500_+9.5500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-0.4500_+10.4500": [
+        "no explicit mention",
+        []
+      ],
+      "refined_-0.4500_+9.5500": [
+        "no explicit mention",
+        []
+      ]
+    },
+    "100": [
+      [
+        4,
+        "earth_-45_+170",
+        0.3524786
+      ],
+      [
+        62,
+        "earth_-30_-070",
+        0.6016499
+      ],
+      [
+        67,
+        "earth_+45_-110",
+        0.6137858
+      ],
+      [
+        69,
+        "earth_-30_+150",
+        0.6280629
+      ]
+    ],
+    "200": [
+      [
+        7,
+        "earth_-45_+170",
+        0.4256365
+      ],
+      [
+        42,
+        "earth_-30_+150",
+        0.5573272
+      ],
+      [
+        67,
+        "earth_-30_-070",
+        0.6223883
+      ],
+      [
+        72,
+        "earth_+45_-110",
+        0.6390438
+      ]
+    ]
+  }
+}
