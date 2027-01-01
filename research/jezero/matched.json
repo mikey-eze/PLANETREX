@@ -1,0 +1,113 @@
+{
+  "sources": {
+    "mars": {
+      "url": "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/P18_007925_1987_XN_18N282W__P19_008650_1987_XI_18N282W/P18_007925_1987_XN_18N282W__P19_008650_1987_XI_18N282W_dtm.tif",
+      "sha256": "2acf3fb601fc9728c88cf9b768cc20c0f51dd6ef143936d429f7ca1623ca1ba0"
+    },
+    "n": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_S15_00_W070_00_DEM/Copernicus_DSM_COG_10_S15_00_W070_00_DEM.tif",
+      "sha256": "bf7ede5959d8ad0933bab0be056ffdbaeb74fb48224cc5119497036fbae55a52"
+    },
+    "s": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_S16_00_W070_00_DEM/Copernicus_DSM_COG_10_S16_00_W070_00_DEM.tif",
+      "sha256": "79b4d06d149f92763ffb3ed750f6893694d1343ed4fb9aaeb4fc44b3d7cc35d0"
+    },
+    "m1": {
+      "url": "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/P02_001820_1984_XI_18N282W__P06_003442_1987_XI_18N282W/P02_001820_1984_XI_18N282W__P06_003442_1987_XI_18N282W_dtm.tif",
+      "sha256": "7ae74e348d9623053aec4028d27918c6234d465acc3b86b95313853c7e2ed2f1"
+    },
+    "m21": {
+      "url": "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/K13_058574_1983_XN_18N282W__K13_058640_1983_XN_18N282W/K13_058574_1983_XN_18N282W__K13_058640_1983_XN_18N282W_dtm.tif",
+      "sha256": "0fc733faf9b496016ae6f1b005f7da9235d712daa388ec875e8ee60269817ed2"
+    },
+    "m38": {
+      "url": "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/F05_037752_2008_XN_20N282W__F05_037607_2008_XN_20N282W/F05_037752_2008_XN_20N282W__F05_037607_2008_XN_20N282W_dtm.tif",
+      "sha256": "8615b1283497128b17be3b76fc674b034ce05e76465843de8bd5ff6cfd002a34"
+    },
+    "w1": {
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_S15W072_Map.tif",
+      "sha256": "7363f78f2d85e1553e24a8f6902e01008eb8173c50f955edbc5800b06e99755c"
+    },
+    "w2": {
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_S18W072_Map.tif",
+      "sha256": "4b4d2d8ca936965393ad5ae5b694b09a707005c64eb403823822e8c2343ba197"
+    }
+  },
+  "status": "pilot only, no catalog writes",
+  "100": {
+    "scene_coverage": {
+      "mars": 0.8483776854389532,
+      "m1": 0.789320130846079,
+      "m21": 0.9426885332861816,
+      "m38": 0.7939174255149855
+    },
+    "selected": "m21",
+    "land_coverage": 0.9998673857307047,
+    "jezero": {
+      "coverage": 0.9425559190168862,
+      "relief_m": 1074.6529519696246,
+      "std_m": 227.8836590343412,
+      "robust_relief_m": 753.7832833579962,
+      "slope_deg_p10_p50_p90": [
+        0.8249945711508188,
+        2.662584312864884,
+        10.968057828631888
+      ],
+      "slope_mean_deg": 4.399284498691585,
+      "neighbourhoods": 41667,
+      "median_plane_residual_rms_m": 1.8152980971647958
+    },
+    "earth": {
+      "coverage": 0.9425559190168862,
+      "relief_m": 1079.758272794013,
+      "std_m": 248.72821685649288,
+      "robust_relief_m": 786.236607187062,
+      "slope_deg_p10_p50_p90": [
+        4.000407739519002,
+        9.55416649423836,
+        16.796766281444338
+      ],
+      "slope_mean_deg": 10.045509802466318,
+      "neighbourhoods": 41667,
+      "median_plane_residual_rms_m": 3.418417634760031
+    }
+  },
+  "200": {
+    "scene_coverage": {
+      "mars": 0.8509377211606511,
+      "m1": 0.792728237791932,
+      "m21": 0.9452406227883935,
+      "m38": 0.7968860580325549
+    },
+    "selected": "m21",
+    "land_coverage": 0.9998230714791224,
+    "jezero": {
+      "coverage": 0.9450636942675159,
+      "relief_m": 1042.7768492196376,
+      "std_m": 227.6166133322516,
+      "robust_relief_m": 752.8989038726309,
+      "slope_deg_p10_p50_p90": [
+        0.5863114127524761,
+        1.990702995041247,
+        9.681423826117221
+      ],
+      "slope_mean_deg": 3.6576798767372565,
+      "neighbourhoods": 10201,
+      "median_plane_residual_rms_m": 2.749730138117495
+    },
+    "earth": {
+      "coverage": 0.9450636942675159,
+      "relief_m": 1065.6370903548013,
+      "std_m": 248.58887201804157,
+      "robust_relief_m": 786.1062555724857,
+      "slope_deg_p10_p50_p90": [
+        3.5397960700250164,
+        8.122085295551253,
+        13.759491884975075
+      ],
+      "slope_mean_deg": 8.451467453261191,
+      "neighbourhoods": 10201,
+      "median_plane_residual_rms_m": 8.138067238089462
+    }
+  }
+}
