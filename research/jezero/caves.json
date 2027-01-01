@@ -1,0 +1,878 @@
+{
+  "sources": {
+    "sisal.zip": "https://www.ncei.noaa.gov/pub/data/paleo/speleothem/SISAL-v3/sisalv3_database_mysql_csv.zip",
+    "pits.html": "https://lroc.im-ldi.com/atlases/pits/list",
+    "mojave": "https://www.nps.gov/places/the-lava-tube-at-mojave.htm"
+  },
+  "sha256": {
+    "sisal.zip": "3878aeab8d5a0e46a53cc54f6c886c241a449a4f2a3c01bc27b1f435b96b8e2e",
+    "pits.html": "6f685a7be670b3abe2cc468bb3dec275dd73ca393b14aecbecff4f77b9d0f456",
+    "mojave": "60139d3ce2f297d01577b2a86717962941f7db0eb27406b319eefc8be11858be"
+  },
+  "paired": false,
+  "void_depth_m": null,
+  "sisal_count": 365,
+  "lunar_pit_count": 278,
+  "earth": {
+    "earth_-75_-130": {
+      "nearest_record": "SISAL:162 Calcite cave (Mt Luxmore, Fiordland)",
+      "km": 4332.03,
+      "within_12km": []
+    },
+    "earth_-75_-090": {
+      "nearest_record": "SISAL:162 Calcite cave (Mt Luxmore, Fiordland)",
+      "km": 5457.527,
+      "within_12km": []
+    },
+    "earth_-75_-070": {
+      "nearest_record": "SISAL:144 Botuver\u00e1 cave",
+      "km": 5443.503,
+      "within_12km": []
+    },
+    "earth_-75_-010": {
+      "nearest_record": "SISAL:302 Crevice cave",
+      "km": 4851.859,
+      "within_12km": []
+    },
+    "earth_-75_+010": {
+      "nearest_record": "SISAL:302 Crevice cave",
+      "km": 4586.329,
+      "within_12km": []
+    },
+    "earth_-75_+030": {
+      "nearest_record": "SISAL:302 Crevice cave",
+      "km": 4559.911,
+      "within_12km": []
+    },
+    "earth_-75_+050": {
+      "nearest_record": "SISAL:302 Crevice cave",
+      "km": 4778.919,
+      "within_12km": []
+    },
+    "earth_-75_+070": {
+      "nearest_record": "SISAL:362 Labyrinth cave",
+      "km": 5117.051,
+      "within_12km": []
+    },
+    "earth_-75_+090": {
+      "nearest_record": "SISAL:199 Lynds cave",
+      "km": 4628.053,
+      "within_12km": []
+    },
+    "earth_-75_+110": {
+      "nearest_record": "SISAL:199 Lynds cave",
+      "km": 4137.451,
+      "within_12km": []
+    },
+    "earth_-75_+130": {
+      "nearest_record": "SISAL:162 Calcite cave (Mt Luxmore, Fiordland)",
+      "km": 3695.203,
+      "within_12km": []
+    },
+    "earth_-75_+150": {
+      "nearest_record": "SISAL:162 Calcite cave (Mt Luxmore, Fiordland)",
+      "km": 3339.838,
+      "within_12km": []
+    },
+    "earth_-45_-070": {
+      "nearest_record": "SISAL:144 Botuver\u00e1 cave",
+      "km": 2706.407,
+      "within_12km": []
+    },
+    "earth_-45_+170": {
+      "nearest_record": "SISAL:161 Aurora cave",
+      "km": 183.99,
+      "within_12km": []
+    },
+    "earth_-30_-070": {
+      "nearest_record": "SISAL:225 Chiflonkhakha cave",
+      "km": 1383.649,
+      "within_12km": []
+    },
+    "earth_-30_+030": {
+      "nearest_record": "SISAL:172 Wolkberg cave",
+      "km": 653.857,
+      "within_12km": []
+    },
+    "earth_-30_+130": {
+      "nearest_record": "SISAL:29 Mairs cave",
+      "km": 875.655,
+      "within_12km": []
+    },
+    "earth_-30_+150": {
+      "nearest_record": "SISAL:301 Cathedral cave",
+      "km": 307.199,
+      "within_12km": []
+    },
+    "earth_-15_-070": {
+      "nearest_record": "SISAL:225 Chiflonkhakha cave",
+      "km": 568.121,
+      "within_12km": []
+    },
+    "earth_-15_-050": {
+      "nearest_record": "SISAL:27 Tamboril cave",
+      "km": 340.371,
+      "within_12km": []
+    },
+    "earth_-15_+030": {
+      "nearest_record": "SISAL:7 Cold Air cave",
+      "km": 999.971,
+      "within_12km": []
+    },
+    "earth_-15_+050": {
+      "nearest_record": "SISAL:94 Anjohibe",
+      "km": 340.229,
+      "within_12km": []
+    },
+    "earth_-15_+130": {
+      "nearest_record": "SISAL:155 KNI-51",
+      "km": 151.985,
+      "within_12km": []
+    },
+    "earth_+00_-090": {
+      "nearest_record": "SISAL:274 Terciopelo cave",
+      "km": 1237.855,
+      "within_12km": []
+    },
+    "earth_+00_-070": {
+      "nearest_record": "SISAL:192 El Condor cave",
+      "km": 1043.075,
+      "within_12km": []
+    },
+    "earth_+00_-050": {
+      "nearest_record": "SISAL:3 Paraiso cave",
+      "km": 754.766,
+      "within_12km": []
+    },
+    "earth_+00_+010": {
+      "nearest_record": "SISAL:329 Matupi cave",
+      "km": 2210.503,
+      "within_12km": []
+    },
+    "earth_+00_+030": {
+      "nearest_record": "SISAL:329 Matupi cave",
+      "km": 139.663,
+      "within_12km": []
+    },
+    "earth_+00_+110": {
+      "nearest_record": "SISAL:146 Gunung-buda cave (snail shell cave)",
+      "km": 667.759,
+      "within_12km": []
+    },
+    "earth_+00_+130": {
+      "nearest_record": "SISAL:241 Gempa bumi cave",
+      "km": 1241.673,
+      "within_12km": []
+    },
+    "earth_+15_-090": {
+      "nearest_record": "SISAL:341 Rey Marcos",
+      "km": 56.118,
+      "within_12km": []
+    },
+    "earth_+15_-010": {
+      "nearest_record": "SISAL:42 Ifoulki cave",
+      "km": 1740.967,
+      "within_12km": []
+    },
+    "earth_+15_+010": {
+      "nearest_record": "SISAL:83 La Mine cave",
+      "km": 2330.1,
+      "within_12km": []
+    },
+    "earth_+15_+030": {
+      "nearest_record": "SISAL:309 Goda Mea cave",
+      "km": 1032.231,
+      "within_12km": []
+    },
+    "earth_+15_+050": {
+      "nearest_record": "SISAL:170 Defore cave",
+      "km": 498.308,
+      "within_12km": []
+    },
+    "earth_+30_-110": {
+      "nearest_record": "SISAL:134 Cave of the Bells",
+      "km": 206.848,
+      "within_12km": []
+    },
+    "earth_+30_-090": {
+      "nearest_record": "SISAL:37 DeSoto caverns",
+      "km": 508.329,
+      "within_12km": []
+    },
+    "earth_+30_+010": {
+      "nearest_record": "SISAL:83 La Mine cave",
+      "km": 669.425,
+      "within_12km": []
+    },
+    "earth_+30_+030": {
+      "nearest_record": "SISAL:282 Wadi Sannur cave",
+      "km": 197.611,
+      "within_12km": []
+    },
+    "earth_+30_+050": {
+      "nearest_record": "SISAL:320 Katalekhor",
+      "km": 671.18,
+      "within_12km": []
+    },
+    "earth_+30_+070": {
+      "nearest_record": "SISAL:43 Kalakot cave",
+      "km": 551.244,
+      "within_12km": []
+    },
+    "earth_+30_+090": {
+      "nearest_record": "SISAL:142 Tianmen",
+      "km": 101.827,
+      "within_12km": []
+    },
+    "earth_+30_+110": {
+      "nearest_record": "SISAL:122 Heshang cave",
+      "km": 64.013,
+      "within_12km": []
+    },
+    "earth_+45_-110": {
+      "nearest_record": "SISAL:200 Minnetonka cave",
+      "km": 346.075,
+      "within_12km": []
+    },
+    "earth_+45_-090": {
+      "nearest_record": "SISAL:190 Cold Water cave",
+      "km": 232.11,
+      "within_12km": []
+    },
+    "earth_+45_-070": {
+      "nearest_record": "SISAL:128 Buckeye creek",
+      "km": 1165.369,
+      "within_12km": []
+    },
+    "earth_+45_+010": {
+      "nearest_record": "SISAL:133 Buca della Renella",
+      "km": 103.586,
+      "within_12km": []
+    },
+    "earth_+45_+050": {
+      "nearest_record": "SISAL:344 Sarma cave",
+      "km": 789.84,
+      "within_12km": []
+    },
+    "earth_+45_+070": {
+      "nearest_record": "SISAL:92 Bir-Uja cave",
+      "km": 544.435,
+      "within_12km": []
+    },
+    "earth_+45_+090": {
+      "nearest_record": "SISAL:239 Baluk cave",
+      "km": 511.206,
+      "within_12km": []
+    },
+    "earth_+45_+110": {
+      "nearest_record": "SISAL:45 Kulishu cave",
+      "km": 751.919,
+      "within_12km": []
+    },
+    "earth_+45_+130": {
+      "nearest_record": "SISAL:218 Nuanhe cave",
+      "km": 580.132,
+      "within_12km": []
+    },
+    "earth_+60_-150": {
+      "nearest_record": "SISAL:227 El Capitan cave",
+      "km": 1069.219,
+      "within_12km": []
+    },
+    "earth_+60_-130": {
+      "nearest_record": "SISAL:227 El Capitan cave",
+      "km": 470.047,
+      "within_12km": []
+    },
+    "earth_+60_-110": {
+      "nearest_record": "SISAL:227 El Capitan cave",
+      "km": 1431.985,
+      "within_12km": []
+    },
+    "earth_+60_-070": {
+      "nearest_record": "SISAL:190 Cold Water cave",
+      "km": 2361.595,
+      "within_12km": []
+    },
+    "earth_+60_+010": {
+      "nearest_record": "SISAL:102 Korallgrottan cave",
+      "km": 585.499,
+      "within_12km": []
+    },
+    "earth_+60_+030": {
+      "nearest_record": "SISAL:102 Korallgrottan cave",
+      "km": 978.622,
+      "within_12km": []
+    },
+    "earth_+60_+050": {
+      "nearest_record": "SISAL:137 Kinderlinskaya cave",
+      "km": 771.772,
+      "within_12km": []
+    },
+    "earth_+60_+070": {
+      "nearest_record": "SISAL:137 Kinderlinskaya cave",
+      "km": 1026.648,
+      "within_12km": []
+    },
+    "earth_+60_+090": {
+      "nearest_record": "SISAL:323 Kyok-Tash cave",
+      "km": 959.689,
+      "within_12km": []
+    },
+    "earth_+60_+110": {
+      "nearest_record": "SISAL:323 Kyok-Tash cave",
+      "km": 1765.49,
+      "within_12km": []
+    },
+    "earth_+60_+130": {
+      "nearest_record": "SISAL:218 Nuanhe cave",
+      "km": 2105.847,
+      "within_12km": []
+    },
+    "earth_+60_+150": {
+      "nearest_record": "SISAL:218 Nuanhe cave",
+      "km": 2696.973,
+      "within_12km": []
+    },
+    "earth_+60_+170": {
+      "nearest_record": "SISAL:227 El Capitan cave",
+      "km": 3266.789,
+      "within_12km": []
+    },
+    "earth_+75_-110": {
+      "nearest_record": "SISAL:308 GD8",
+      "km": 1955.592,
+      "within_12km": []
+    },
+    "earth_+75_-090": {
+      "nearest_record": "SISAL:308 GD8",
+      "km": 1613.666,
+      "within_12km": []
+    },
+    "earth_+75_-050": {
+      "nearest_record": "SISAL:308 GD8",
+      "km": 885.138,
+      "within_12km": []
+    },
+    "earth_+75_-030": {
+      "nearest_record": "SISAL:308 GD8",
+      "km": 630.236,
+      "within_12km": []
+    },
+    "earth_+75_+090": {
+      "nearest_record": "SISAL:308 GD8",
+      "km": 2295.967,
+      "within_12km": []
+    },
+    "earth_+75_+110": {
+      "nearest_record": "SISAL:308 GD8",
+      "km": 2518.496,
+      "within_12km": []
+    },
+    "earth_+75_+150": {
+      "nearest_record": "SISAL:308 GD8",
+      "km": 2742.79,
+      "within_12km": []
+    },
+    "refined_-15.0000_-49.5500": {
+      "nearest_record": "SISAL:27 Tamboril cave",
+      "km": 295.129,
+      "within_12km": []
+    },
+    "refined_-14.5500_-50.0000": {
+      "nearest_record": "SISAL:27 Tamboril cave",
+      "km": 359.958,
+      "within_12km": []
+    },
+    "refined_-15.0000_-50.4500": {
+      "nearest_record": "SISAL:27 Tamboril cave",
+      "km": 386.348,
+      "within_12km": []
+    },
+    "refined_-15.4500_-50.0000": {
+      "nearest_record": "SISAL:27 Tamboril cave",
+      "km": 327.244,
+      "within_12km": []
+    },
+    "refined_-14.5500_-49.5500": {
+      "nearest_record": "SISAL:27 Tamboril cave",
+      "km": 317.424,
+      "within_12km": []
+    },
+    "refined_-14.5500_-50.4500": {
+      "nearest_record": "SISAL:27 Tamboril cave",
+      "km": 403.799,
+      "within_12km": []
+    },
+    "refined_-15.4500_-49.5500": {
+      "nearest_record": "SISAL:27 Tamboril cave",
+      "km": 279.999,
+      "within_12km": []
+    },
+    "refined_-15.4500_-50.4500": {
+      "nearest_record": "SISAL:27 Tamboril cave",
+      "km": 374.739,
+      "within_12km": []
+    },
+    "refined_-30.0000_+150.4500": {
+      "nearest_record": "SISAL:301 Cathedral cave",
+      "km": 323.801,
+      "within_12km": []
+    },
+    "refined_-29.5500_+150.0000": {
+      "nearest_record": "SISAL:301 Cathedral cave",
+      "km": 354.758,
+      "within_12km": []
+    },
+    "refined_-30.0000_+149.5500": {
+      "nearest_record": "SISAL:301 Cathedral cave",
+      "km": 295.911,
+      "within_12km": []
+    },
+    "refined_-30.4500_+150.0000": {
+      "nearest_record": "SISAL:301 Cathedral cave",
+      "km": 260.505,
+      "within_12km": []
+    },
+    "refined_-29.5500_+150.4500": {
+      "nearest_record": "SISAL:301 Cathedral cave",
+      "km": 369.294,
+      "within_12km": []
+    },
+    "refined_-29.5500_+149.5500": {
+      "nearest_record": "SISAL:301 Cathedral cave",
+      "km": 344.985,
+      "within_12km": []
+    },
+    "refined_-30.4500_+150.4500": {
+      "nearest_record": "SISAL:301 Cathedral cave",
+      "km": 279.804,
+      "within_12km": []
+    },
+    "refined_-30.4500_+149.5500": {
+      "nearest_record": "SISAL:301 Cathedral cave",
+      "km": 247.157,
+      "within_12km": []
+    },
+    "refined_-30.0000_-69.5500": {
+      "nearest_record": "SISAL:225 Chiflonkhakha cave",
+      "km": 1370.203,
+      "within_12km": []
+    },
+    "refined_-29.5500_-70.0000": {
+      "nearest_record": "SISAL:225 Chiflonkhakha cave",
+      "km": 1336.581,
+      "within_12km": []
+    },
+    "refined_-30.0000_-70.4500": {
+      "nearest_record": "SISAL:225 Chiflonkhakha cave",
+      "km": 1398.455,
+      "within_12km": []
+    },
+    "refined_-30.4500_-70.0000": {
+      "nearest_record": "SISAL:225 Chiflonkhakha cave",
+      "km": 1430.908,
+      "within_12km": []
+    },
+    "refined_-29.5500_-69.5500": {
+      "nearest_record": "SISAL:225 Chiflonkhakha cave",
+      "km": 1322.601,
+      "within_12km": []
+    },
+    "refined_-29.5500_-70.4500": {
+      "nearest_record": "SISAL:225 Chiflonkhakha cave",
+      "km": 1351.963,
+      "within_12km": []
+    },
+    "refined_-30.4500_-69.5500": {
+      "nearest_record": "SISAL:225 Chiflonkhakha cave",
+      "km": 1417.962,
+      "within_12km": []
+    },
+    "refined_-30.4500_-70.4500": {
+      "nearest_record": "SISAL:225 Chiflonkhakha cave",
+      "km": 1445.173,
+      "within_12km": []
+    },
+    "refined_+15.0000_-89.5500": {
+      "nearest_record": "SISAL:341 Rey Marcos",
+      "km": 91.669,
+      "within_12km": []
+    },
+    "refined_+15.4500_-90.0000": {
+      "nearest_record": "SISAL:341 Rey Marcos",
+      "km": 30.228,
+      "within_12km": []
+    },
+    "refined_+15.0000_-90.4500": {
+      "nearest_record": "SISAL:341 Rey Marcos",
+      "km": 50.701,
+      "within_12km": []
+    },
+    "refined_+14.5500_-90.0000": {
+      "nearest_record": "SISAL:341 Rey Marcos",
+      "km": 101.701,
+      "within_12km": []
+    },
+    "refined_+15.4500_-89.5500": {
+      "nearest_record": "SISAL:341 Rey Marcos",
+      "km": 78.463,
+      "within_12km": []
+    },
+    "refined_+15.4500_-90.4500": {
+      "nearest_record": "SISAL:341 Rey Marcos",
+      "km": 18.337,
+      "within_12km": []
+    },
+    "refined_+14.5500_-89.5500": {
+      "nearest_record": "SISAL:341 Rey Marcos",
+      "km": 124.932,
+      "within_12km": []
+    },
+    "refined_+14.5500_-90.4500": {
+      "nearest_record": "SISAL:341 Rey Marcos",
+      "km": 98.809,
+      "within_12km": []
+    },
+    "refined_-75.0000_+90.4500": {
+      "nearest_record": "SISAL:199 Lynds cave",
+      "km": 4615.868,
+      "within_12km": []
+    },
+    "refined_-74.5500_+90.0000": {
+      "nearest_record": "SISAL:199 Lynds cave",
+      "km": 4610.885,
+      "within_12km": []
+    },
+    "refined_-75.0000_+89.5500": {
+      "nearest_record": "SISAL:199 Lynds cave",
+      "km": 4640.275,
+      "within_12km": []
+    },
+    "refined_-75.4500_+90.0000": {
+      "nearest_record": "SISAL:199 Lynds cave",
+      "km": 4645.614,
+      "within_12km": []
+    },
+    "refined_-74.5500_+90.4500": {
+      "nearest_record": "SISAL:199 Lynds cave",
+      "km": 4598.305,
+      "within_12km": []
+    },
+    "refined_-74.5500_+89.5500": {
+      "nearest_record": "SISAL:199 Lynds cave",
+      "km": 4623.504,
+      "within_12km": []
+    },
+    "refined_-75.4500_+90.4500": {
+      "nearest_record": "SISAL:199 Lynds cave",
+      "km": 4633.823,
+      "within_12km": []
+    },
+    "refined_-75.4500_+89.5500": {
+      "nearest_record": "SISAL:199 Lynds cave",
+      "km": 4657.442,
+      "within_12km": []
+    },
+    "refined_-75.0000_+130.4500": {
+      "nearest_record": "SISAL:162 Calcite cave (Mt Luxmore, Fiordland)",
+      "km": 3685.13,
+      "within_12km": []
+    },
+    "refined_-74.5500_+130.0000": {
+      "nearest_record": "SISAL:162 Calcite cave (Mt Luxmore, Fiordland)",
+      "km": 3663.802,
+      "within_12km": []
+    },
+    "refined_-75.0000_+129.5500": {
+      "nearest_record": "SISAL:162 Calcite cave (Mt Luxmore, Fiordland)",
+      "km": 3705.355,
+      "within_12km": []
+    },
+    "refined_-75.4500_+130.0000": {
+      "nearest_record": "SISAL:162 Calcite cave (Mt Luxmore, Fiordland)",
+      "km": 3726.972,
+      "within_12km": []
+    },
+    "refined_-74.5500_+130.4500": {
+      "nearest_record": "SISAL:162 Calcite cave (Mt Luxmore, Fiordland)",
+      "km": 3653.355,
+      "within_12km": []
+    },
+    "refined_-74.5500_+129.5500": {
+      "nearest_record": "SISAL:162 Calcite cave (Mt Luxmore, Fiordland)",
+      "km": 3674.329,
+      "within_12km": []
+    },
+    "refined_-75.4500_+130.4500": {
+      "nearest_record": "SISAL:162 Calcite cave (Mt Luxmore, Fiordland)",
+      "km": 3717.269,
+      "within_12km": []
+    },
+    "refined_-75.4500_+129.5500": {
+      "nearest_record": "SISAL:162 Calcite cave (Mt Luxmore, Fiordland)",
+      "km": 3736.752,
+      "within_12km": []
+    },
+    "refined_+60.0000_+150.4500": {
+      "nearest_record": "SISAL:41 Fukugaguchi cave",
+      "km": 2713.023,
+      "within_12km": []
+    },
+    "refined_+60.4500_+150.0000": {
+      "nearest_record": "SISAL:218 Nuanhe cave",
+      "km": 2728.808,
+      "within_12km": []
+    },
+    "refined_+60.0000_+149.5500": {
+      "nearest_record": "SISAL:218 Nuanhe cave",
+      "km": 2677.566,
+      "within_12km": []
+    },
+    "refined_+59.5500_+150.0000": {
+      "nearest_record": "SISAL:41 Fukugaguchi cave",
+      "km": 2656.906,
+      "within_12km": []
+    },
+    "refined_+60.4500_+150.4500": {
+      "nearest_record": "SISAL:218 Nuanhe cave",
+      "km": 2747.934,
+      "within_12km": []
+    },
+    "refined_+60.4500_+149.5500": {
+      "nearest_record": "SISAL:218 Nuanhe cave",
+      "km": 2709.877,
+      "within_12km": []
+    },
+    "refined_+59.5500_+150.4500": {
+      "nearest_record": "SISAL:41 Fukugaguchi cave",
+      "km": 2667.707,
+      "within_12km": []
+    },
+    "refined_+59.5500_+149.5500": {
+      "nearest_record": "SISAL:218 Nuanhe cave",
+      "km": 2645.779,
+      "within_12km": []
+    },
+    "refined_-15.0000_-69.5500": {
+      "nearest_record": "SISAL:225 Chiflonkhakha cave",
+      "km": 530.807,
+      "within_12km": []
+    },
+    "refined_-14.5500_-70.0000": {
+      "nearest_record": "SISAL:225 Chiflonkhakha cave",
+      "km": 600.082,
+      "within_12km": []
+    },
+    "refined_-15.0000_-70.4500": {
+      "nearest_record": "SISAL:225 Chiflonkhakha cave",
+      "km": 606.941,
+      "within_12km": []
+    },
+    "refined_-15.4500_-70.0000": {
+      "nearest_record": "SISAL:225 Chiflonkhakha cave",
+      "km": 538.863,
+      "within_12km": []
+    },
+    "refined_-14.5500_-69.5500": {
+      "nearest_record": "SISAL:225 Chiflonkhakha cave",
+      "km": 564.803,
+      "within_12km": []
+    },
+    "refined_-14.5500_-70.4500": {
+      "nearest_record": "SISAL:225 Chiflonkhakha cave",
+      "km": 637.036,
+      "within_12km": []
+    },
+    "refined_-15.4500_-69.5500": {
+      "nearest_record": "SISAL:225 Chiflonkhakha cave",
+      "km": 499.461,
+      "within_12km": []
+    },
+    "refined_-15.4500_-70.4500": {
+      "nearest_record": "SISAL:225 Chiflonkhakha cave",
+      "km": 579.557,
+      "within_12km": []
+    },
+    "refined_+75.0000_-29.5500": {
+      "nearest_record": "SISAL:308 GD8",
+      "km": 627.14,
+      "within_12km": []
+    },
+    "refined_+75.4500_-30.0000": {
+      "nearest_record": "SISAL:308 GD8",
+      "km": 581.653,
+      "within_12km": []
+    },
+    "refined_+75.0000_-30.4500": {
+      "nearest_record": "SISAL:308 GD8",
+      "km": 633.487,
+      "within_12km": []
+    },
+    "refined_+74.5500_-30.0000": {
+      "nearest_record": "SISAL:308 GD8",
+      "km": 679.055,
+      "within_12km": []
+    },
+    "refined_+75.4500_-29.5500": {
+      "nearest_record": "SISAL:308 GD8",
+      "km": 578.398,
+      "within_12km": []
+    },
+    "refined_+75.4500_-30.4500": {
+      "nearest_record": "SISAL:308 GD8",
+      "km": 585.071,
+      "within_12km": []
+    },
+    "refined_+74.5500_-29.5500": {
+      "nearest_record": "SISAL:308 GD8",
+      "km": 676.098,
+      "within_12km": []
+    },
+    "refined_+74.5500_-30.4500": {
+      "nearest_record": "SISAL:308 GD8",
+      "km": 682.162,
+      "within_12km": []
+    },
+    "refined_+30.0000_+110.4500": {
+      "nearest_record": "SISAL:122 Heshang cave",
+      "km": 49.988,
+      "within_12km": []
+    },
+    "refined_+30.4500_+110.0000": {
+      "nearest_record": "SISAL:242 Haozhu cave",
+      "km": 25.914,
+      "within_12km": []
+    },
+    "refined_+30.0000_+109.5500": {
+      "nearest_record": "SISAL:198 Lianhua cave, Hunan",
+      "km": 57.664,
+      "within_12km": []
+    },
+    "refined_+29.5500_+110.0000": {
+      "nearest_record": "SISAL:198 Lianhua cave, Hunan",
+      "km": 45.908,
+      "within_12km": []
+    },
+    "refined_+30.4500_+110.4500": {
+      "nearest_record": "SISAL:122 Heshang cave",
+      "km": 3.198,
+      "within_12km": [
+        "SISAL:122 Heshang cave"
+      ]
+    },
+    "refined_+30.4500_+109.5500": {
+      "nearest_record": "SISAL:112 Xinya cave",
+      "km": 34.132,
+      "within_12km": []
+    },
+    "refined_+29.5500_+110.4500": {
+      "nearest_record": "SISAL:198 Lianhua cave, Hunan",
+      "km": 89.214,
+      "within_12km": []
+    },
+    "refined_+29.5500_+109.5500": {
+      "nearest_record": "SISAL:198 Lianhua cave, Hunan",
+      "km": 7.926,
+      "within_12km": [
+        "SISAL:198 Lianhua cave, Hunan"
+      ]
+    },
+    "refined_+45.0000_+10.4500": {
+      "nearest_record": "SISAL:133 Buca della Renella",
+      "km": 103.997,
+      "within_12km": []
+    },
+    "refined_+45.4500_+10.0000": {
+      "nearest_record": "SISAL:187 Cesare Battisti cave",
+      "km": 110.119,
+      "within_12km": []
+    },
+    "refined_+45.0000_+9.5500": {
+      "nearest_record": "SISAL:133 Buca della Renella",
+      "km": 114.903,
+      "within_12km": []
+    },
+    "refined_+44.5500_+10.0000": {
+      "nearest_record": "SISAL:133 Buca della Renella",
+      "km": 54.847,
+      "within_12km": []
+    },
+    "refined_+45.4500_+10.4500": {
+      "nearest_record": "SISAL:187 Cesare Battisti cave",
+      "km": 88.012,
+      "within_12km": []
+    },
+    "refined_+45.4500_+9.5500": {
+      "nearest_record": "SISAL:187 Cesare Battisti cave",
+      "km": 137.675,
+      "within_12km": []
+    },
+    "refined_+44.5500_+10.4500": {
+      "nearest_record": "SISAL:133 Buca della Renella",
+      "km": 55.625,
+      "within_12km": []
+    },
+    "refined_+44.5500_+9.5500": {
+      "nearest_record": "SISAL:133 Buca della Renella",
+      "km": 74.162,
+      "within_12km": []
+    },
+    "refined_+0.0000_+10.4500": {
+      "nearest_record": "SISAL:329 Matupi cave",
+      "km": 2160.513,
+      "within_12km": []
+    },
+    "refined_+0.4500_+10.0000": {
+      "nearest_record": "SISAL:329 Matupi cave",
+      "km": 2207.864,
+      "within_12km": []
+    },
+    "refined_+0.0000_+9.5500": {
+      "nearest_record": "SISAL:329 Matupi cave",
+      "km": 2260.496,
+      "within_12km": []
+    },
+    "refined_-0.4500_+10.0000": {
+      "nearest_record": "SISAL:329 Matupi cave",
+      "km": 2214.211,
+      "within_12km": []
+    },
+    "refined_+0.4500_+10.4500": {
+      "nearest_record": "SISAL:329 Matupi cave",
+      "km": 2157.817,
+      "within_12km": []
+    },
+    "refined_+0.4500_+9.5500": {
+      "nearest_record": "SISAL:329 Matupi cave",
+      "km": 2257.912,
+      "within_12km": []
+    },
+    "refined_-0.4500_+10.4500": {
+      "nearest_record": "SISAL:329 Matupi cave",
+      "km": 2164.306,
+      "within_12km": []
+    },
+    "refined_-0.4500_+9.5500": {
+      "nearest_record": "SISAL:329 Matupi cave",
+      "km": 2264.125,
+      "within_12km": []
+    }
+  },
+  "hadley": {
+    "nearest_record": "Aristillus 4",
+    "km": 234.257,
+    "within_12km": []
+  },
+  "jezero": {
+    "status": "unassessed",
+    "within_12km": null,
+    "source": "https://catalog.data.gov/dataset/mars-global-cave-candidate-catalog-archive-bundle-851be"
+  },
+  "lunar_comparison": {
+    "name": "Mare Tranquillitatis Pit",
+    "evidence": "Radar evidence for a conduit at this pit only",
+    "source": "https://doi.org/10.1038/s41550-024-02302-y"
+  },
+  "limits": "Distances to catalog points only. No hit leaves cave presence unknown. No access, stability or shelter assessment."
+}
