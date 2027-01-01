@@ -1,0 +1,606 @@
+{
+  "tiles": {
+    "Copernicus_DSM_COG_30_N18_00_W156_00_DEM": "602ca82d3fcfa5a43c6f79c1d0a2fd43a691d6c951b34ac8ac28a3e9692aa76e",
+    "Copernicus_DSM_COG_30_N19_00_W155_00_DEM": "1bba5142d8f3d8b2328cf712a5aada27b49ba21e6946c946983fe345ad9e3992",
+    "Copernicus_DSM_COG_30_N19_00_W156_00_DEM": "8c78154b67e784a520a6cbae2c87ad3017341f9501fce862dafcfff3061a377d",
+    "Copernicus_DSM_COG_30_N37_00_E029_00_DEM": "dfcb6a4aceacb5d1f149839215d7f0f0555590103d03a170b699c72a5b2f8d89",
+    "Copernicus_DSM_COG_30_N37_00_E030_00_DEM": "6bfc4e7f0ff1de997487ab6994d2763876658cd1e317a9bfef5eade779b5b3f0"
+  },
+  "method": "Independent insertion into 157 eligible sites, lower distance first. No fitting.",
+  "jezero": {
+    "name": "Lake Salda",
+    "source": "https://iugs-geoheritage.org/geoheritage_sites/mars-analog-of-lake-salda/",
+    "points": {
+      "center": {
+        "lat": 37.552499999999995,
+        "lon": 29.68138888888889,
+        "100": {
+          "coverage": 1.0,
+          "relief_m": 1052.8298967815513,
+          "std_m": 189.11180291283213,
+          "robust_relief_m": 605.2692834741581,
+          "slope_deg_p10_p50_p90": [
+            0.22670510247776865,
+            6.577970005794584,
+            15.947946471601055
+          ],
+          "slope_mean_deg": 7.5187574412457225,
+          "neighbourhoods": 44288,
+          "median_plane_residual_rms_m": 2.8597362599520775,
+          "n_with_probe": 158,
+          "scores": {
+            "balanced": {
+              "rank": 15,
+              "distance": 0.32123191337496776
+            },
+            "elevation": {
+              "rank": 8,
+              "distance": 0.26617187118720165
+            },
+            "slope": {
+              "rank": 23,
+              "distance": 0.35869598155396853
+            },
+            "roughness": {
+              "rank": 23,
+              "distance": 0.3388278873837331
+            }
+          }
+        },
+        "200": {
+          "coverage": 1.0,
+          "relief_m": 1035.2167729738499,
+          "std_m": 188.90079342495346,
+          "robust_relief_m": 605.0858129786004,
+          "slope_deg_p10_p50_p90": [
+            0.280231918198571,
+            5.386699232175854,
+            12.74717486833305
+          ],
+          "slope_mean_deg": 6.162715016397087,
+          "neighbourhoods": 10828,
+          "median_plane_residual_rms_m": 6.79562909824312,
+          "n_with_probe": 158,
+          "scores": {
+            "balanced": {
+              "rank": 20,
+              "distance": 0.3950196619245288
+            },
+            "elevation": {
+              "rank": 13,
+              "distance": 0.3102953021429702
+            },
+            "slope": {
+              "rank": 23,
+              "distance": 0.3996047538625776
+            },
+            "roughness": {
+              "rank": 38,
+              "distance": 0.4751589297680387
+            }
+          }
+        }
+      },
+      "north": {
+        "lat": 37.85249999999999,
+        "lon": 29.68138888888889,
+        "100": {
+          "coverage": 1.0,
+          "relief_m": 905.1546840666535,
+          "std_m": 229.76250281947426,
+          "robust_relief_m": 670.2033260101966,
+          "slope_deg_p10_p50_p90": [
+            0.12268712309306626,
+            3.912535172369315,
+            13.600211047007656
+          ],
+          "slope_mean_deg": 5.6463501275982315,
+          "neighbourhoods": 44288,
+          "median_plane_residual_rms_m": 1.64616738722204,
+          "n_with_probe": 158,
+          "scores": {
+            "balanced": {
+              "rank": 1,
+              "distance": 0.12452029760518078
+            },
+            "elevation": {
+              "rank": 1,
+              "distance": 0.0985237684227756
+            },
+            "slope": {
+              "rank": 3,
+              "distance": 0.1630570810735808
+            },
+            "roughness": {
+              "rank": 2,
+              "distance": 0.11198004331918592
+            }
+          }
+        },
+        "200": {
+          "coverage": 1.0,
+          "relief_m": 897.9642437452453,
+          "std_m": 229.65011345458345,
+          "robust_relief_m": 669.3667558893219,
+          "slope_deg_p10_p50_p90": [
+            0.11632387959083201,
+            3.4240000754317856,
+            11.285402086083645
+          ],
+          "slope_mean_deg": 4.759669856639022,
+          "neighbourhoods": 10828,
+          "median_plane_residual_rms_m": 3.526612874323594,
+          "n_with_probe": 158,
+          "scores": {
+            "balanced": {
+              "rank": 2,
+              "distance": 0.17057303260362433
+            },
+            "elevation": {
+              "rank": 1,
+              "distance": 0.12630424719426442
+            },
+            "slope": {
+              "rank": 4,
+              "distance": 0.1949544428275387
+            },
+            "roughness": {
+              "rank": 2,
+              "distance": 0.19046040778906986
+            }
+          }
+        }
+      },
+      "south": {
+        "lat": 37.2525,
+        "lon": 29.68138888888889,
+        "100": {
+          "coverage": 1.0,
+          "relief_m": 917.1867162833145,
+          "std_m": 186.94429989119377,
+          "robust_relief_m": 594.8772483266049,
+          "slope_deg_p10_p50_p90": [
+            1.176421559090311,
+            6.085175645689061,
+            15.877831327411066
+          ],
+          "slope_mean_deg": 7.491472069546385,
+          "neighbourhoods": 44288,
+          "median_plane_residual_rms_m": 2.6400527165075127,
+          "n_with_probe": 158,
+          "scores": {
+            "balanced": {
+              "rank": 14,
+              "distance": 0.3067975352266988
+            },
+            "elevation": {
+              "rank": 8,
+              "distance": 0.2621708339215675
+            },
+            "slope": {
+              "rank": 20,
+              "distance": 0.34918292476450585
+            },
+            "roughness": {
+              "rank": 20,
+              "distance": 0.309038846994023
+            }
+          }
+        },
+        "200": {
+          "coverage": 1.0,
+          "relief_m": 911.2708528894342,
+          "std_m": 186.66213182300186,
+          "robust_relief_m": 592.9871904146577,
+          "slope_deg_p10_p50_p90": [
+            1.1220867028483588,
+            5.144381837295766,
+            13.010291831958163
+          ],
+          "slope_mean_deg": 6.251720883041154,
+          "neighbourhoods": 10828,
+          "median_plane_residual_rms_m": 5.595890494629311,
+          "n_with_probe": 158,
+          "scores": {
+            "balanced": {
+              "rank": 18,
+              "distance": 0.37323651554224785
+            },
+            "elevation": {
+              "rank": 12,
+              "distance": 0.3024063372450295
+            },
+            "slope": {
+              "rank": 23,
+              "distance": 0.38991483453003406
+            },
+            "roughness": {
+              "rank": 32,
+              "distance": 0.42738837485167985
+            }
+          }
+        }
+      },
+      "west": {
+        "lat": 37.552499999999995,
+        "lon": 29.30298094721492,
+        "100": {
+          "coverage": 1.0,
+          "relief_m": 1373.5116890266713,
+          "std_m": 301.64574652753447,
+          "robust_relief_m": 895.5463106421914,
+          "slope_deg_p10_p50_p90": [
+            0.39671822270536633,
+            5.911864513994756,
+            18.192965972702012
+          ],
+          "slope_mean_deg": 7.719458181232967,
+          "neighbourhoods": 44288,
+          "median_plane_residual_rms_m": 2.0838937647300737,
+          "n_with_probe": 158,
+          "scores": {
+            "balanced": {
+              "rank": 5,
+              "distance": 0.25347024570476956
+            },
+            "elevation": {
+              "rank": 7,
+              "distance": 0.23264814413138074
+            },
+            "slope": {
+              "rank": 17,
+              "distance": 0.32412394645032033
+            },
+            "roughness": {
+              "rank": 8,
+              "distance": 0.20363864653260771
+            }
+          }
+        },
+        "200": {
+          "coverage": 1.0,
+          "relief_m": 1360.8622566860008,
+          "std_m": 301.59289563150946,
+          "robust_relief_m": 896.1486129565573,
+          "slope_deg_p10_p50_p90": [
+            0.3844136983696911,
+            5.357425580068913,
+            16.27465018786047
+          ],
+          "slope_mean_deg": 6.9036120582478535,
+          "neighbourhoods": 10828,
+          "median_plane_residual_rms_m": 4.705373413611891,
+          "n_with_probe": 158,
+          "scores": {
+            "balanced": {
+              "rank": 17,
+              "distance": 0.3627885926371461
+            },
+            "elevation": {
+              "rank": 12,
+              "distance": 0.29870028011838656
+            },
+            "slope": {
+              "rank": 23,
+              "distance": 0.4057446841747804
+            },
+            "roughness": {
+              "rank": 25,
+              "distance": 0.3839208136182712
+            }
+          }
+        }
+      },
+      "east": {
+        "lat": 37.552499999999995,
+        "lon": 30.05979683056286,
+        "100": {
+          "coverage": 1.0,
+          "relief_m": 898.0874979080504,
+          "std_m": 153.0429385138408,
+          "robust_relief_m": 469.9694974511325,
+          "slope_deg_p10_p50_p90": [
+            0.394514692181289,
+            3.491824272405693,
+            14.369424194540093
+          ],
+          "slope_mean_deg": 5.596870297635688,
+          "neighbourhoods": 44288,
+          "median_plane_residual_rms_m": 1.632844192040102,
+          "n_with_probe": 158,
+          "scores": {
+            "balanced": {
+              "rank": 3,
+              "distance": 0.22231698909658992
+            },
+            "elevation": {
+              "rank": 8,
+              "distance": 0.2743772796785441
+            },
+            "slope": {
+              "rank": 9,
+              "distance": 0.21897987020640422
+            },
+            "roughness": {
+              "rank": 4,
+              "distance": 0.1735938174048214
+            }
+          }
+        },
+        "200": {
+          "coverage": 1.0,
+          "relief_m": 874.6933654343934,
+          "std_m": 152.7178900523672,
+          "robust_relief_m": 468.74160598597905,
+          "slope_deg_p10_p50_p90": [
+            0.39940475254486196,
+            3.1040694537472584,
+            12.230104943250678
+          ],
+          "slope_mean_deg": 4.782282022072152,
+          "neighbourhoods": 10828,
+          "median_plane_residual_rms_m": 3.3749908324622657,
+          "n_with_probe": 158,
+          "scores": {
+            "balanced": {
+              "rank": 3,
+              "distance": 0.257886707573727
+            },
+            "elevation": {
+              "rank": 12,
+              "distance": 0.29602684218896647
+            },
+            "slope": {
+              "rank": 10,
+              "distance": 0.24879608351394186
+            },
+            "roughness": {
+              "rank": 4,
+              "distance": 0.22883719701827276
+            }
+          }
+        }
+      }
+    }
+  },
+  "hadley": {
+    "name": "Mauna Ulu",
+    "source": "https://files.hawaii.gov/dbedt/op/gis/bgn/Binder-20210504.pdf#page=95",
+    "points": {
+      "center": {
+        "lat": 19.3678716,
+        "lon": -155.2024267,
+        "100": {
+          "coverage": 0.9999778976217841,
+          "relief_m": 1242.6400188703785,
+          "std_m": 323.1854257441456,
+          "robust_relief_m": 1118.274736814713,
+          "slope_deg_p10_p50_p90": [
+            1.1656746797267994,
+            2.720351053518284,
+            7.396710372896577
+          ],
+          "slope_mean_deg": 3.912856857980969,
+          "neighbourhoods": 44287,
+          "median_plane_residual_rms_m": 0.702722002449442,
+          "n_with_probe": 158,
+          "scores": {
+            "balanced": {
+              "rank": 11,
+              "distance": 0.4262970474565822
+            },
+            "elevation": {
+              "rank": 7,
+              "distance": 0.3877968948259207
+            },
+            "slope": {
+              "rank": 33,
+              "distance": 0.450232287078009
+            },
+            "roughness": {
+              "rank": 22,
+              "distance": 0.44086196046581694
+            }
+          }
+        },
+        "200": {
+          "coverage": 1.0,
+          "relief_m": 1241.8367786605977,
+          "std_m": 323.0255261629896,
+          "robust_relief_m": 1116.341479229541,
+          "slope_deg_p10_p50_p90": [
+            1.1973315883805071,
+            2.633837335764105,
+            7.574767275574556
+          ],
+          "slope_mean_deg": 3.7717383341658492,
+          "neighbourhoods": 10828,
+          "median_plane_residual_rms_m": 1.3846791523751776,
+          "n_with_probe": 158,
+          "scores": {
+            "balanced": {
+              "rank": 3,
+              "distance": 0.3827229658123656
+            },
+            "elevation": {
+              "rank": 6,
+              "distance": 0.362295518305076
+            },
+            "slope": {
+              "rank": 23,
+              "distance": 0.4178412985087876
+            },
+            "roughness": {
+              "rank": 3,
+              "distance": 0.36803208062323317
+            }
+          }
+        }
+      },
+      "north": {
+        "lat": 19.6678716,
+        "lon": -155.2024267,
+        "100": {
+          "coverage": 1.0,
+          "relief_m": 1388.6686823045397,
+          "std_m": 344.91921233474153,
+          "robust_relief_m": 1114.9100654836202,
+          "slope_deg_p10_p50_p90": [
+            2.16468157163842,
+            3.657148103965667,
+            5.453889127336222
+          ],
+          "slope_mean_deg": 3.783337311869168,
+          "neighbourhoods": 44288,
+          "median_plane_residual_rms_m": 1.079551990831909,
+          "n_with_probe": 158,
+          "scores": {
+            "balanced": {
+              "rank": 3,
+              "distance": 0.32926785466298275
+            },
+            "elevation": {
+              "rank": 4,
+              "distance": 0.32158798360349206
+            },
+            "slope": {
+              "rank": 19,
+              "distance": 0.3988185513511271
+            },
+            "roughness": {
+              "rank": 2,
+              "distance": 0.26739702903432894
+            }
+          }
+        },
+        "200": {
+          "coverage": 1.0,
+          "relief_m": 1383.2940781331847,
+          "std_m": 344.78131550760054,
+          "robust_relief_m": 1114.4292796786426,
+          "slope_deg_p10_p50_p90": [
+            2.349038388466351,
+            3.514310266989175,
+            4.739942399096289
+          ],
+          "slope_mean_deg": 3.5425442676068193,
+          "neighbourhoods": 10828,
+          "median_plane_residual_rms_m": 1.8617503435158544,
+          "n_with_probe": 158,
+          "scores": {
+            "balanced": {
+              "rank": 2,
+              "distance": 0.31152370677371866
+            },
+            "elevation": {
+              "rank": 3,
+              "distance": 0.31139812038981063
+            },
+            "slope": {
+              "rank": 23,
+              "distance": 0.38799155951544306
+            },
+            "roughness": {
+              "rank": 2,
+              "distance": 0.23518144041590236
+            }
+          }
+        }
+      },
+      "south": {
+        "lat": 19.0678716,
+        "lon": -155.2024267,
+        "100": {
+          "coverage": 0.0,
+          "rejected": "below pilot threshold"
+        },
+        "200": {
+          "coverage": 0.0,
+          "rejected": "below pilot threshold"
+        }
+      },
+      "west": {
+        "lat": 19.3678716,
+        "lon": -155.5204224726086,
+        "100": {
+          "coverage": 1.0,
+          "relief_m": 3391.3855094181863,
+          "std_m": 874.8857830957124,
+          "robust_relief_m": 2867.0399627566185,
+          "slope_deg_p10_p50_p90": [
+            4.720008961550531,
+            7.877885398604137,
+            11.040553986626378
+          ],
+          "slope_mean_deg": 8.015142019106827,
+          "neighbourhoods": 44288,
+          "median_plane_residual_rms_m": 1.106642568295161,
+          "n_with_probe": 158,
+          "scores": {
+            "balanced": {
+              "rank": 2,
+              "distance": 0.21187926919544944
+            },
+            "elevation": {
+              "rank": 2,
+              "distance": 0.2998405289100006
+            },
+            "slope": {
+              "rank": 2,
+              "distance": 0.14711862009355256
+            },
+            "roughness": {
+              "rank": 2,
+              "distance": 0.18867865858279514
+            }
+          }
+        },
+        "200": {
+          "coverage": 1.0,
+          "relief_m": 3387.995096062629,
+          "std_m": 874.620597368296,
+          "robust_relief_m": 2864.8003873277517,
+          "slope_deg_p10_p50_p90": [
+            4.968356309545465,
+            7.841455011113064,
+            10.730464225503889
+          ],
+          "slope_mean_deg": 7.973746923979061,
+          "neighbourhoods": 10828,
+          "median_plane_residual_rms_m": 1.9711852140862658,
+          "n_with_probe": 158,
+          "scores": {
+            "balanced": {
+              "rank": 2,
+              "distance": 0.20213394491579947
+            },
+            "elevation": {
+              "rank": 3,
+              "distance": 0.2935946552707746
+            },
+            "slope": {
+              "rank": 2,
+              "distance": 0.1639346731469829
+            },
+            "roughness": {
+              "rank": 2,
+              "distance": 0.14887250632964089
+            }
+          }
+        }
+      },
+      "east": {
+        "lat": 19.3678716,
+        "lon": -154.88443092739138,
+        "100": {
+          "coverage": 0.2961939704712227,
+          "rejected": "below pilot threshold"
+        },
+        "200": {
+          "coverage": 0.29644373673036095,
+          "rejected": "below pilot threshold"
+        }
+      }
+    }
+  }
+}
