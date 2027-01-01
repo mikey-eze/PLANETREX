@@ -1,0 +1,102 @@
+{
+  "sources": {
+    "float.lbl": [
+      "https://imbrium.mit.edu/DATA/SLDEM2015/TILES/FLOAT_IMG/SLDEM2015_512_00N_30N_000_045_FLOAT.LBL",
+      "575e055a07344769d74546d3fdbc8c10c2704dd684eed17babc890429ee6412b"
+    ],
+    "sample": [
+      "https://imbrium.mit.edu/DATA/SLDEM2015/TILES/FLOAT_IMG/SLDEM2015_512_00N_30N_000_045_FLOAT.IMG",
+      "41bc296da9527601138369e1354e82642c00305747fb18ddd58388da45cd47b4"
+    ],
+    "moon.jp2": [
+      "https://imbrium.mit.edu/DATA/SLDEM2015/TILES/JP2/SLDEM2015_512_00N_30N_000_045.JP2",
+      "8d6e9bb9687bd19dbc9de57c8044932540bb934e5ef557b473660f5056484a73"
+    ],
+    "Copernicus_DSM_COG_10_S30_00_W070_00_DEM.tif": [
+      "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_S30_00_W070_00_DEM/Copernicus_DSM_COG_10_S30_00_W070_00_DEM.tif",
+      "fdfadaf5dbac9a70c18140f4c69ec6ee4f1472ce1527053f1aac83b1ebd9c86d"
+    ],
+    "Copernicus_DSM_COG_10_S30_00_W071_00_DEM.tif": [
+      "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_S30_00_W071_00_DEM/Copernicus_DSM_COG_10_S30_00_W071_00_DEM.tif",
+      "ef0a6d0e85c43ff51f6ae876c3fab98ff2d8f121163929aa6d50f4ab0252b4aa"
+    ],
+    "Copernicus_DSM_COG_10_S31_00_W070_00_DEM.tif": [
+      "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_S31_00_W070_00_DEM/Copernicus_DSM_COG_10_S31_00_W070_00_DEM.tif",
+      "b39bc061bf62d3c8b9d1953f20795fd37277553b46a90a7effb1b1d709f0a346"
+    ],
+    "Copernicus_DSM_COG_10_S31_00_W071_00_DEM.tif": [
+      "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_S31_00_W071_00_DEM/Copernicus_DSM_COG_10_S31_00_W071_00_DEM.tif",
+      "09b8393e48c97b81401357cdd53f46f40bf62ec0ea0a286408bf2e5774b722dc"
+    ],
+    "ESA_WorldCover_10m_2021_v200_S30W072_Map.tif": [
+      "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_S30W072_Map.tif",
+      "9460d233b356ae110b70c1cd1642242c0040df40b8410054c5e7c885d352c463"
+    ],
+    "ESA_WorldCover_10m_2021_v200_S33W072_Map.tif": [
+      "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_S33W072_Map.tif",
+      "d6f02e9a92c4713b586a0b660503952f52064cef432e095069fa7f8c2f309aeb"
+    ]
+  },
+  "status": "diagnostic only",
+  "lunar_range": "bytes=182484240-182484279",
+  "100": {
+    "hadley": {
+      "coverage": 0.9961983909468659,
+      "relief_m": 3116.5088022840437,
+      "std_m": 516.1846970204962,
+      "robust_relief_m": 1566.6446168616642,
+      "slope_deg_p10_p50_p90": [
+        0.47254827191312737,
+        2.070186595842827,
+        23.732599538003395
+      ],
+      "slope_mean_deg": 7.61456408510385,
+      "neighbourhoods": 43418,
+      "median_plane_residual_rms_m": 1.3078991347883469
+    },
+    "earth": {
+      "coverage": 0.9961983909468659,
+      "relief_m": 4117.502483556378,
+      "std_m": 829.2538046724912,
+      "robust_relief_m": 2590.3736383148575,
+      "slope_deg_p10_p50_p90": [
+        9.656827676360914,
+        21.64241881290614,
+        32.73432453754491
+      ],
+      "slope_mean_deg": 21.41076799902931,
+      "neighbourhoods": 43418,
+      "median_plane_residual_rms_m": 6.553388344704098
+    }
+  },
+  "200": {
+    "hadley": {
+      "coverage": 0.9957537154989384,
+      "relief_m": 3101.9638857317145,
+      "std_m": 516.6673865243974,
+      "robust_relief_m": 1569.0379984959259,
+      "slope_deg_p10_p50_p90": [
+        0.32099962022735784,
+        1.5503131387984959,
+        22.92891467069983
+      ],
+      "slope_mean_deg": 7.123460316887055,
+      "neighbourhoods": 10562,
+      "median_plane_residual_rms_m": 2.1172326607772547
+    },
+    "earth": {
+      "coverage": 0.9957537154989384,
+      "relief_m": 4079.560531291633,
+      "std_m": 828.1480738791181,
+      "robust_relief_m": 2583.5479061516003,
+      "slope_deg_p10_p50_p90": [
+        8.887638538428623,
+        19.138019462374988,
+        29.954840422818926
+      ],
+      "slope_mean_deg": 19.225881317775297,
+      "neighbourhoods": 10562,
+      "median_plane_residual_rms_m": 14.937489124324156
+    }
+  }
+}
