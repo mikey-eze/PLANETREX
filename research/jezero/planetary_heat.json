@@ -1,0 +1,30 @@
+{
+  "paired": false,
+  "reason": "Different physical quantities, local times and footprints. No paired incoming sunlight.",
+  "hadley": {
+    "source": "https://pds-geosciences.wustl.edu/lro/urn-nasa-pds-lro_diviner_derived1/data_derived_ghrm/img/dghrm_tbol_m_70s70n_img.img",
+    "label": "https://pds-geosciences.wustl.edu/lro/urn-nasa-pds-lro_diviner_derived1/data_derived_ghrm/img/dghrm_tbol_m_70s70n_img.xml",
+    "pixel_byte": 1034958660,
+    "midnight_bolometric_K": 97.86481475830078,
+    "period": "2009-07 to 2022-08 mosaic"
+  },
+  "jezero": {
+    "source": "https://atmos.nmsu.edu/PDS/data/PDS4/Mars2020/mars2020_meda/data_calibrated_env/sol_0000_0089/sol_0050/WE__0050___________CAL_TIRS________________P04.CSV",
+    "label": "https://atmos.nmsu.edu/PDS/data/PDS4/Mars2020/mars2020_meda/data_calibrated_env/sol_0000_0089/sol_0050/WE__0050___________CAL_TIRS________________P04.xml",
+    "sol": 50,
+    "rows": 56002,
+    "flags_required": [
+      "ROVER_STILL",
+      "ROVER_LOW_TILT",
+      "TIRS_GROUND_FOOTPRINT_NOT_IN_SHADOW",
+      "SUN_OUTSIDE_TIRS_FOV"
+    ],
+    "accepted": 41064,
+    "ground_brightness_range_K": [
+      193.03,
+      272.0
+    ],
+    "wheel_status_missing": 56002,
+    "status": "provisional, wheel clearance unknown"
+  }
+}
