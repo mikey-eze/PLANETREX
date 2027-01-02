@@ -63,6 +63,7 @@ function setMode(mode){
  requestAnimationFrame(paintBoth);
 }
 function setBody(body){
+ const finder=$("discover-link");if(finder)finder.href="/explorer-assets/discover.html?target="+(body==="moon"?"hadley":"jezero");
  state.body=body;globes.target.texture=body;
  for(const kind of ["moon","mars"]){
   const node=$("target-"+kind);node.classList.toggle("active",kind===body);
