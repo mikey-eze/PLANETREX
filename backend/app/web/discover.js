@@ -9,7 +9,7 @@ const methods=[
  'Wind uses the same percentile for lower Earth wind speed at 10 m. This is an Earth field preference. Dust is unscored and the Moon lacks atmospheric wind.',
  'Surface uses the share of classified samples mapped as bare or sparse. This is a habitat proxy, not evidence of biological absence.',
  'Caves give 100 for a catalogued record within 12 km and 0 for no local record. Inventory gaps are possible.',
- 'Engineering uses the lower share of terrain at or below 5° slope across both grids. It cannot establish safe access or bearing strength.'
+ 'Engineering uses the lower share of terrain at or below 5° slope across the available grids and products. It cannot establish safe access or bearing strength.'
 ];
 function lower(rows,key,x){
  if(x==null)return null;
@@ -31,10 +31,25 @@ function rank(rows,target,weights,floor){
  }
  return out.sort((a,b)=>b.fit-a.fit||b.parts[0]-a.parts[0]||a.r.id.localeCompare(b.r.id));
 }
-if(typeof module!=='undefined')module.exports={rank,presets};
+function regionalRows(scan,evidence,target){
+ return scan.targets[target].map(r=>{
+  const id=r.lat+','+r.lon, data=evidence[id];
+  if(!data)throw Error('Missing coordinate '+id);
+  const mean=r.scores.reduce((a,b)=>a+b,0)/r.scores.length;
+  return {...r,...data,id,terrain:{[target]:mean},flags:[]};
+ });
+}
+function csv(matches,target,weights){
+ const header=['target','lat','lon','fit_pct',...labels.map(l=>l+' score'),...labels.map(l=>l+' weight'),
+  'annual_precip_mm','wind_ms','cold_months','cave_records','nearest_record_km','classified_pct',
+  'GLO90_100','Skadi_100','GLO90_200','Skadi_200'];
+ return [header,...matches.map(({r,fit,parts})=>[target,r.lat,r.lon,fit.toFixed(4),...parts,...weights,
+  r.rain,r.wind,r.cold,r.caves,r.nearest,r.classified,...r.scores])].map(row=>row.join(',')).join('\r\n');
+}
+if(typeof module!=='undefined')module.exports={rank,presets,regionalRows,csv};
 else{
  const $=id=>document.getElementById(id);
- let rows=[],limit=10,weights,scan;
+ let rows,limit=10,weights,scan,evidence,failed=new Set();
  function add(parent,tag,text){
   const el=document.createElement(tag);el.textContent=text;parent.append(el);return el;
  }
@@ -71,14 +86,39 @@ else{
   const expanded=$('mode').value==='scan';
   $('scanSettings').hidden=$('scanHelp').hidden=!expanded;
   $('preferences').hidden=$('explain').hidden=expanded;
-  if(expanded)return drawScan();
+  const regional=$('mode').value==='regional';
+  $('regionalNote').hidden=$('regionalControls').hidden=!regional;
+  if(expanded&&scan)return drawScan();
+  const needs=expanded?['scan']:regional?['scan','regional']:['weighted'];
+  if(expanded||(regional?(!scan||!evidence):!rows)){
+   $('count').textContent=needs.some(k=>failed.has(k))?'Catalogue unavailable. Reload to retry.':'Loading candidates…';
+   $('list').replaceChildren();$('more').hidden=true;$('download').disabled=true;return;
+  }
   const sum=weights.reduce((a,b)=>a+b,0);
   weights.forEach((w,i)=>$('o'+i).value=fmt(sum?100*w/sum:0));
   const floor=$('floor').valueAsNumber,target=$('target').value;
-  const valid=Number.isFinite(floor)&&$('floor').validity.valid;
-  const matches=valid?rank(rows,target,weights,floor):[];
+  const bare=regional?$('bare').valueAsNumber:0;
+  const valid=Number.isFinite(floor)&&$('floor').validity.valid&&Number.isInteger(bare)&&bare>=0&&bare<=100;
+  let pool=rows;
+  if(regional){
+   try{pool=regionalRows(scan,evidence,target)}
+   catch{
+    $('count').textContent='Shortlist and evidence versions differ. Reload to retry.';
+    $('download').disabled=true;$('list').replaceChildren();$('more').hidden=true;return;
+   }
+  }
+  const matches=valid?rank(pool,target,weights,floor).filter(({r})=>!bare||r.surface?.bare_sparse>=bare):[];
+  if(regional){
+   $('caveNote').textContent=pool.every(r=>r.caves===0)?'No cave records within 12 km. The cave criterion scores zero for every site. Set its weight to zero to omit it.':'';
+   $('download').disabled=!matches.length;
+   $('download').onclick=()=>{
+    const url=URL.createObjectURL(new Blob([csv(matches,target,weights)],{type:'text/csv'}));
+    const a=document.createElement('a');a.href=url;a.download='planetrex-'+target+'.csv';a.click();
+    setTimeout(()=>URL.revokeObjectURL(url),1000);
+   };
+  }
   $('count').textContent=!valid?'Choose a minimum from 0 to 100.':!sum?'Give at least one criterion some weight.':
-   matches.length+' of '+rows.length+' eligible sites meet your terrain minimum and have all selected measurements.';
+   matches.length+' of '+pool.length+' sites meet your filters and have all selected measurements.';
   $('more').hidden=matches.length<=limit;
   $('list').replaceChildren();
   matches.slice(0,limit).forEach(({r,parts,fit},i)=>{
@@ -89,6 +129,10 @@ else{
    add(head,'b',fmt(fit)+' fit');
    if(r.flags.length)add(card,'p','Map review · '+r.flags.join(', ')).className='tag';
    if(r.surface)add(card,'small','Water '+fmt(r.surface.water)+' · Snow/ice '+fmt(r.surface.snow_ice)+' · Built '+fmt(r.surface.built)+' · Vegetation '+fmt(r.surface.vegetation));
+   if(regional){
+    add(card,'small','Terrain range '+fmt(Math.min(...r.scores))+' to '+fmt(Math.max(...r.scores))+' · WorldCover classified '+fmt(r.classified));
+    add(card,'small','Nearest catalogued cave record · '+r.nearest+' km');
+   }
    const notes=['',r.geology[target],r.cold==null?'':r.cold+'/12',r.rain==null?'':r.rain+' mm',r.wind==null?'':r.wind+' m/s','',r.caves+' recorded','≤5°'];
    parts.forEach((p,j)=>{
     const line=add(card,'div','');line.className='row';
@@ -97,6 +141,14 @@ else{
    });
    const link=add(card,'a','Map ↗');link.href='https://www.openstreetmap.org/?mlat='+r.lat+'&mlon='+r.lon+'#map=11/'+r.lat+'/'+r.lon;
    link.target='_blank';link.rel='noopener';
+   if(regional){
+    const links={'Geology':'https://macrostrat.org/api/v2/geologic_units/map?lat='+r.lat+'&lng='+r.lon+'&response=long',
+     'Climate':'https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=TS,ALLSKY_SFC_SW_DWN,WS10M,AOD_55,PRECTOTCORR,SNODP&community=RE&longitude='+r.lon+'&latitude='+r.lat+'&start=2025&end=2025&format=JSON'};
+    for(const [title,url] of Object.entries(links)){
+     const a=add(card,'a',title+' ↗');a.style.marginLeft='1em';a.href=url;a.target='_blank';a.rel='noopener';
+    }
+    return;
+   }
    const api=add(card,'a','Evidence ↗');api.style.marginLeft='1em';api.href='/science/v3/site?'+new URLSearchParams({target,earth_id:r.id});api.target='_blank';api.rel='noopener';
   });
  }
@@ -113,12 +165,19 @@ else{
   s.oninput=()=>{weights[i]=+s.value;$('preset').value='custom';limit=10;draw()};
  });
  $('target').value=new URLSearchParams(location.search).get('target')==='hadley'?'hadley':'jezero';
- $('mode').onchange=$('gentle').oninput=$('order').onchange=$('target').onchange=$('floor').oninput=()=>{limit=10;draw()};
+ $('bare').oninput=$('mode').onchange=$('gentle').oninput=$('order').onchange=$('target').onchange=$('floor').oninput=()=>{limit=10;draw()};
+ $('toRegional').onclick=()=>{$('mode').value='regional';limit=10;draw()};
  $('preset').onchange=reset;
- $('reset').onclick=()=>{$('gentle').value=0;$('order').value='min';$('preset').value='equal';$('floor').value=40;reset()};
+ $('reset').onclick=()=>{$('bare').value=0;$('gentle').value=0;$('order').value='min';$('preset').value='equal';$('floor').value=40;reset()};
  $('more').onclick=()=>{limit+=10;draw()};
- weights=[...presets.equal];
- if(new URLSearchParams(location.search).get('mode')==='scan')$('mode').value='scan';
- fetch('terrain_search.json').then(r=>r.json()).then(data=>{scan=data;if($('mode').value==='scan')draw()}).catch(()=>{if($('mode').value==='scan')draw()});
- fetch('discovery.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{rows=data;reset()}).catch(()=>{$('count').textContent='Could not load the discovery catalogue. Reload to retry.'});
+ const mode=new URLSearchParams(location.search).get('mode');
+ if(['scan','regional'].includes(mode))$('mode').value=mode;
+ reset();
+ function load(key,file,assign){
+  fetch(file).then(r=>{if(!r.ok)throw Error();return r.json()}).then(assign)
+   .catch(()=>failed.add(key)).finally(draw);
+ }
+ load('scan','terrain_search.json',data=>{scan=data});
+ load('regional','regional.json',data=>{evidence=data});
+ load('weighted','discovery.json',data=>{rows=data});
 }
