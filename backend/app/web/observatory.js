@@ -244,7 +244,7 @@ function renderSites(){
 }
 async function loadSites(body){
  const token=++state.requestToken;
- state.sites=[];state.candidates=[];state.site=null;state.earth=null;state.reference=null;state.evidence=null;
+ state.sites=[];state.candidates=[];state.site=null;$("pilot-v3")?.remove();state.earth=null;state.reference=null;state.evidence=null;
  $("target-sites").replaceChildren();
  setText("target-selection","Retrieving documented mission sites…");
  setText("earth-selection","Select a target site");
@@ -266,7 +266,7 @@ async function loadSites(body){
  }
 }
 async function chooseSite(site){
- state.site=site;state.earth=null;state.reference=null;state.candidates=[];state.evidence=null;
+ state.site=site;$("pilot-v3")?.remove();state.earth=null;state.reference=null;state.candidates=[];state.evidence=null;
  const token=++state.requestToken;
  openData();
  setText("target-selection",site.name);
@@ -318,6 +318,50 @@ const eightDomainLabels={
  caves_subsurface:"Caves & subsurface",
  engineering_resources:"Engineering & resources"
 };
+async function loadPilot(earth){
+ let panel=$("pilot-v3");
+ if(!panel){
+  panel=document.createElement("section");panel.id="pilot-v3";panel.className="instrument";
+  panel.setAttribute("aria-live","polite");
+  $("eight-domain-comparison").closest("section").before(panel);
+ }
+ const site=state.site;
+ panel.replaceChildren();
+ const target={"mars:perseverance":"jezero","moon:apollo-15":"hadley"}[state.body+":"+site?.id];
+ panel.hidden=!target;
+ if(!target)return;
+ const url="/science/v3/site?"+new URLSearchParams({target,earth_id:earth.id});
+ const current=()=>state.site===site&&state.earth===earth;
+ const line=text=>{
+  const p=document.createElement("p");p.className="simple-note";p.textContent=text;panel.append(p);
+ };
+ line("Loading V3 evidence…");
+ try{
+  const response=await fetch(url);
+  const data=await response.json();
+  if(!current())return;
+  panel.replaceChildren();
+  if(!response.ok){line(response.status===404?"Outside the V3 candidate set.":"V3 evidence unavailable.");return;}
+  const r=data.summary, w=r.wind_dust;
+  const title=document.createElement("h3");
+  title.textContent="V3 PILOT · "+target.toUpperCase();panel.append(title);
+  line("Only terrain is ranked. Lower distance means closer terrain.");
+  for(const step of ["100","200"]){
+   const g=r.terrain[step], pair=g[target];
+   line(step+" m · "+(pair?"Rank "+pair[0]+" · Distance "+pair[1].toFixed(4)+" · Largest 5° patch "+r.largest_patch_5deg_km2[step]+" km²":g.rejected));
+  }
+  line((target==="jezero"?"Sedimentary":"Basalt")+" map context · "+r.geology[target]);
+  line("Earth skin temperature · "+r.thermal_skin_months+" months · Snow months "+(r.water_snow_months??"unknown"));
+  line("Earth wind · "+w.wind_months+" months · Dust "+w.valid_dust_hours+" valid hours"+(w.review_zero_dust?" · Review zero readings":""));
+  line("Vegetation record "+(r.habitat_vegetation_record?"available":"unavailable")+" · "+r.cave_inventory_hits+" cave records within 12 km. Inventory gaps remain possible.");
+  if(r.map_review.length)line("Map review · "+r.map_review.join(", "));
+  const link=document.createElement("a");link.href=url;link.target="_blank";link.rel="noopener";
+  link.textContent="Inspect V3 evidence (JSON)";panel.append(link);
+ }catch{
+  if(current())panel.textContent="V3 evidence unavailable.";
+ }
+}
+
 async function loadEightDomainComparison(earth){
  const target=$("eight-domain-comparison");
  if(!target||!state.site)return;
@@ -369,6 +413,7 @@ async function loadEightDomainComparison(earth){
 }
 
 async function chooseEarth(earth){
+ loadPilot(earth);
  loadEightDomainComparison(earth);
  state.earth=earth;state.evidence=null;
  openData();
