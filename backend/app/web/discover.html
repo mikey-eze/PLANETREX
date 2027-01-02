@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PLANETREX · Analogue finder</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1150px;background:#08121b;color:#e4eef4;font:16px/1.5 system-ui;padding:24px}a,b,output{color:#7ae6d0}header,summary,label,.row{display:flex;justify-content:space-between;align-items:center;gap:10px}header{letter-spacing:.1em;font:14px monospace}h1{font-size:clamp(30px,5vw,52px);letter-spacing:-.045em;margin:28px 0 0}p,small{color:#b3c5d1}main{display:grid;grid-template-columns:320px 1fr;gap:24px}aside,details{border:1px solid #294455;border-radius:12px;padding:18px;background:#0f202e}aside{align-self:start}select,button,input[type=number]{padding:8px;color:inherit;background:#102e40;border:1px solid #487080;border-radius:6px;font:inherit;max-width:100%}select,button,summary{cursor:pointer}input[type=range]{accent-color:#7ae6d0;width:100%;margin:6px 0 13px}details{margin-bottom:10px}summary{font-weight:650;flex-wrap:wrap}summary b{font-size:21px}summary:before{content:'+'}details[open] summary:before{content:'−'}summary span{flex:1}small{display:block;font-size:14px;font-weight:400}hr{border:0;border-top:1px solid #294455;margin:16px 0}.row{border-bottom:1px solid #294455;padding:6px 0}#results{min-width:0}#count{margin-top:0}.tag{color:#eebf80}button:hover,a:hover{color:white;background:#21425a}button{margin:4px 0}h2{font-size:18px;margin:0 0 10px}@media(max-width:740px){main{grid-template-columns:1fr}body{padding:14px}aside,details{padding:12px}header{font-size:12px}summary{font-size:14px}summary b{font-size:18px}}
+</style></head>
+<body><header><strong>PLANETREX / DISCOVERY</strong><a href="/observatory">Observatory ↗</a></header>
+<h1>Find an Earth analogue</h1>
+<p>Choose the conditions that matter for your field test. Fit measures your preferences. Only terrain compares Earth directly with the planetary site.</p>
+<main><aside>
+<label>Target<select id="target"><option value="jezero">Mars · Jezero</option><option value="hadley">Moon · Hadley</option></select></label>
+<hr><h2>Weight by importance</h2>
+<select id="preset" aria-label="Weight preset"><option value="field">Dry, exposed terrain</option><option value="equal" selected>All eight equally</option><option value="shape">Terrain only</option><option value="rover">Gentle rover terrain</option><option value="custom" disabled>Custom</option></select>
+<p><small>Weights automatically scale to 100%. A zero weight skips the criterion.</small></p>
+<div id="weights"></div>
+<label>Minimum terrain % <input type="number" min="0" max="100" step="1" value="40" id="floor"></label>
+<hr><button id="reset">Reset preferences</button>
+</aside>
+<section id="results"><p id="count" role="status">Loading candidates…</p>
+<details><summary>How the percentages work</summary>
+<p>Fit is the weighted mean of the eight criteria below. Sites missing an active criterion are excluded. These are exploratory choices. A high fit cannot establish safety, habitability or a new scientific discovery.</p>
+<ol id="method"></ol>
+<p>Each window has a 12 km radius. The Earth land-cover samples come from <a href="https://esa-worldcover.org/en/data-access">ESA WorldCover 2021 v200</a>. See the <a href="https://github.com/mikey-eze/PLANETREX/tree/main/research/jezero">research methods and sources</a>.</p></details>
+<div id="list"></div><button hidden id="more">Show more sites</button></section></main>
+<script src="discover.js"></script></body></html>
