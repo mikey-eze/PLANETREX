@@ -1,4 +1,5 @@
 """Read-only pilot. Keep the rest of the observatory usable without research files."""
+import hashlib
 import importlib.util
 import json
 from functools import lru_cache
@@ -26,6 +27,24 @@ def snapshot():
         raise HTTPException(503, "V3 snapshot missing or inconsistent") from exc
 
 
+@lru_cache(maxsize=1)
+def cover_snapshot():
+    try:
+        result = json.loads((ROOT / "worldcover.json").read_bytes())
+        raw = (ROOT / "worldcover_tiles.json").read_bytes()
+        if (hashlib.sha256(raw).hexdigest() != result["tile_sha256"]
+                or set(result["earth"]) != set(snapshot()[2]["earth"])):
+            raise ValueError("Mismatched land cover")
+        return result
+    except (OSError, ValueError, TypeError, KeyError) as exc:
+        raise HTTPException(503, "Land cover missing or inconsistent") from exc
+
+
+@router.get("/land-cover")
+def land_cover():
+    return cover_snapshot()
+
+
 @router.get("/catalog")
 def catalogue():
     return snapshot()[2]
@@ -37,5 +56,11 @@ def site(target: Literal["jezero", "hadley"], earth_id: str):
     row = catalog["earth"].get(earth_id)
     if row is None:
         raise HTTPException(404, "Earth candidate outside V3 pilot")
-    return {"target": target, "earth_id": earth_id, "scored_domains": ["terrain"],
+    try:
+        cover = cover_snapshot()
+        surface = {"source": cover["source"], "radius_km": cover["radius_km"],
+                   "grid_m": cover["grid_m"], **cover["earth"][earth_id]}
+    except HTTPException:
+        surface = None
+    return {"land_cover": surface, "target": target, "earth_id": earth_id, "scored_domains": ["terrain"],
             **engine.evidence(data, row, earth_id, target)}
