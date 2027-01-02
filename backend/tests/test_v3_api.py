@@ -26,3 +26,21 @@ def test_missing_snapshot():
     v3.snapshot.cache_clear()
     with TemporaryDirectory() as folder, patch.object(v3, 'ROOT', Path(folder)):
         assert client.get('/science/v3/catalog').status_code == 503
+
+
+def test_land_cover():
+    response = client.get('/science/v3/land-cover')
+    assert response.status_code == 200
+    assert len(response.json()['earth']) == 168
+    for target in ('jezero', 'hadley'):
+        r = client.get('/science/v3/site', params=dict(target=target, earth_id='earth_+60_+010'))
+        assert r.json()['land_cover']['percent']['water'] == 15.59
+        assert r.json()['scored_domains'] == ['terrain']
+
+
+def test_missing_cover():
+    from unittest.mock import patch
+    from fastapi import HTTPException
+    with patch.object(v3, 'cover_snapshot', side_effect=HTTPException(503)):
+        r = client.get('/science/v3/site', params=dict(target='jezero', earth_id='earth_+60_+010'))
+        assert r.status_code == 200 and r.json()['land_cover'] is None
