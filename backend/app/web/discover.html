@@ -9,17 +9,27 @@
 <p>Choose the conditions that matter for your field test. Fit measures your preferences. Only terrain compares Earth directly with the planetary site.</p>
 <main><aside>
 <label>Target<select id="target"><option value="jezero">Mars · Jezero</option><option value="hadley">Moon · Hadley</option></select></label>
-<hr><h2>Weight by importance</h2>
+<hr><label for="mode">Search catalogue</label>
+<select id="mode" style="width:100%"><option value="weighted">8 preferences · 157 sites</option><option value="scan">Terrain · 16,384 windows</option></select>
+<div id="scanSettings" hidden><p>Search the terrain shortlist from 256 existing tiles. The wider scan has no local climate, geology or surface measurements.</p>
+<label>Minimum gentle area % <input id="gentle" type="number" min="0" max="100" value="0"></label>
+<p><small>Gentle area is the lowest share of slopes ≤5° in the four runs. It does not certify safe travel.</small></p>
+<label for="order">Rank by</label><select id="order"><option value="min">Lowest terrain index</option><option value="avg">Mean terrain index</option></select>
+</div><div id="preferences"><hr><h2>Weight by importance</h2>
 <select id="preset" aria-label="Weight preset"><option value="field">Dry, exposed terrain</option><option value="equal" selected>All eight equally</option><option value="shape">Terrain only</option><option value="rover">Gentle rover terrain</option><option value="custom" disabled>Custom</option></select>
 <p><small>Weights automatically scale to 100%. A zero weight skips the criterion.</small></p>
-<div id="weights"></div>
+<div id="weights"></div></div><hr>
 <label>Minimum terrain % <input type="number" min="0" max="100" step="1" value="40" id="floor"></label>
 <hr><button id="reset">Reset preferences</button>
 </aside>
 <section id="results"><p id="count" role="status">Loading candidates…</p>
-<details><summary>How the percentages work</summary>
+<details id="explain"><summary>How the percentages work</summary>
 <p>Fit is the weighted mean of the eight criteria below. Sites missing an active criterion are excluded. These are exploratory choices. A high fit cannot establish safety, habitability or a new scientific discovery.</p>
 <ol id="method"></ol>
 <p>Each window has a 12 km radius. The Earth land-cover samples come from <a href="https://esa-worldcover.org/en/data-access">ESA WorldCover 2021 v200</a>. See the <a href="https://github.com/mikey-eze/PLANETREX/tree/main/research/jezero">research methods and sources</a>.</p></details>
+<details id="scanHelp" hidden><summary>How we screened the windows</summary>
+<p>First pass: 12 km radius windows on a 200 m Copernicus grid. For each target we kept the top 100 centres at least 25 km apart. We then masked water using a coarse land mask and required at least 90% coverage in every run.</p>
+<p>Each index is 100 × (1 − terrain distance). The default ranks by the weakest result across four runs. The minimum terrain filter always applies to all four. The windows overlap in the first pass, and nearby sites can share terrain. These results do not establish physical suitability or novelty.</p>
+<a href="https://github.com/mikey-eze/PLANETREX/blob/main/research/jezero/EXPANSION.md">Sources and reproducibility ↗</a></details>
 <div id="list"></div><button hidden id="more">Show more sites</button></section></main>
-<script src="discover.js"></script></body></html>
+<script src="discover.js?v=2"></script></body></html>
