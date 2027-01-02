@@ -1,0 +1,33 @@
+name: PLANETREX terrain watch
+on:
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/terrain-watch.yml'
+      - 'research/jezero/terrain_watch.py'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: planetrex-terrain-watch
+  cancel-in-progress: false
+
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 rasterio==1.5.2 global-land-mask==1.0.0
+      - name: Screen new windows and compare both targets
+        working-directory: research/jezero
+        run: python terrain_watch.py
