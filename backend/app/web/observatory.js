@@ -353,7 +353,20 @@ async function loadPilot(earth){
   line((target==="jezero"?"Sedimentary":"Basalt")+" map context · "+r.geology[target]);
   line("Earth skin temperature · "+r.thermal_skin_months+" months · Snow months "+(r.water_snow_months??"unknown"));
   line("Earth wind · "+w.wind_months+" months · Dust "+w.valid_dust_hours+" valid hours"+(w.review_zero_dust?" · Review zero readings":""));
-  line("Vegetation record "+(r.habitat_vegetation_record?"available":"unavailable")+" · "+r.cave_inventory_hits+" cave records within 12 km. Inventory gaps remain possible.");
+  line("MODIS vegetation record "+(r.habitat_vegetation_record?"available":"unavailable")+" · "+r.cave_inventory_hits+" cave records within 12 km. Inventory gaps remain possible.");
+  const cover=data.land_cover;
+  if(cover){
+   const pct=cover.percent;
+   line(cover.source+" · "+cover.radius_km+" km radius · "+cover.coverage_pct+"% classified");
+   if(pct){
+    const fmt=n=>n.toFixed(2)+"%";
+    line("Permanent water "+fmt(pct.water)+" · Snow/ice "+fmt(pct.snow_ice)+" · Built-up "+fmt(pct.built));
+    line("Vegetation "+fmt(pct.vegetation)+" · Bare/sparse "+fmt(pct.bare_sparse));
+    if(pct.vegetation>50)line("Most samples are vegetated. Check surface conditions before interpreting terrain similarity.");
+    if(pct.water>50||pct.snow_ice>50)line("Water or snow/ice dominates this window. Check exposed terrain separately.");
+    line("Sampled every "+cover.grid_m+" m. Surface cover does not change terrain ranks.");
+   }else line("Insufficient classified samples to estimate surface cover.");
+  }else line("Land cover unavailable.");
   if(r.map_review.length)line("Map review · "+r.map_review.join(", "));
   const link=document.createElement("a");link.href=url;link.target="_blank";link.rel="noopener";
   link.textContent="Inspect V3 evidence (JSON)";panel.append(link);
@@ -413,9 +426,9 @@ async function loadEightDomainComparison(earth){
 }
 
 async function chooseEarth(earth){
+ state.earth=earth;state.evidence=null;
  loadPilot(earth);
  loadEightDomainComparison(earth);
- state.earth=earth;state.evidence=null;
  openData();
  setText("earth-selection",earth.name);
  setText("earth-coordinates",coords(earth)+" · "+(earth.search_stage==="coarse_to_fine_refinement"?"Refined Earth sample":"Global Earth sample"));
