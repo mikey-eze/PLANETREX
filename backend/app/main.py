@@ -11,6 +11,7 @@ from fastapi.responses import FileResponse, RedirectResponse, Response
 from fastapi import HTTPException
 from fastapi.staticfiles import StaticFiles
 
+from app.api.routes.science_v3 import router as pilot_router
 from app.api.routes.health import router as health_router
 from app.api.routes.scientific import router as scientific_router
 from app.api.routes.discovery import router as discovery_router
@@ -49,6 +50,7 @@ def create_app() -> FastAPI:
         allow_headers=["*"],
     )
     application.include_router(health_router)
+    application.include_router(pilot_router)
     application.include_router(scientific_router)
     application.include_router(discovery_router)
     application.include_router(profiles_router)
