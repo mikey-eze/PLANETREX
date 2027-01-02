@@ -34,13 +34,44 @@ function rank(rows,target,weights,floor){
 if(typeof module!=='undefined')module.exports={rank,presets};
 else{
  const $=id=>document.getElementById(id);
- let rows=[],limit=10,weights;
+ let rows=[],limit=10,weights,scan;
  function add(parent,tag,text){
   const el=document.createElement(tag);el.textContent=text;parent.append(el);return el;
  }
  const fmt=x=>Number.isFinite(x)?x.toFixed(1)+'%':'Unknown';
  const coord=(x,pos,neg)=>Math.abs(x)+'° '+(x<0?neg:pos);
+ function drawScan(){
+  $('list').replaceChildren();$('more').hidden=true;
+  if(!scan){$('count').textContent='Terrain shortlist unavailable. Reload to retry.';return}
+  const floor=$('floor').valueAsNumber,gentle=$('gentle').valueAsNumber;
+  if(![floor,gentle].every(n=>Number.isInteger(n)&&n>=0&&n<=100)){
+   $('count').textContent='Choose whole percentages from 0 to 100.';return;
+  }
+  const all=scan.targets[$('target').value];
+  const index=r=>$('order').value==='min'?Math.min(...r.scores):r.scores.reduce((a,b)=>a+b,0)/4;
+  const hits=all.filter(r=>Math.min(...r.scores)>=floor&&r.gentle>=gentle).sort((a,b)=>index(b)-index(a));
+  $('count').textContent=hits.length+' of '+all.length+' verified windows meet your filters. '+scan.screened.toLocaleString('en-US')+' of '+scan.attempted.toLocaleString('en-US')+' windows passed first-stage coverage.';
+  $('more').hidden=hits.length<=limit;
+  hits.slice(0,limit).forEach((r,i)=>{
+   const card=add($('list'),'details','');card.open=i===0;
+   const head=add(card,'summary','');
+   const label=add(head,'span',coord(r.lat,'N','S')+' · '+coord(r.lon,'E','W'));
+   add(label,'small','Gentle area '+fmt(r.gentle)+' · Coverage '+fmt(r.coverage));
+   add(head,'b',fmt(index(r))+($('order').value==='min'?' minimum':' mean'));
+   ['Copernicus · 100 m','Skadi · 100 m','Copernicus · 200 m','Skadi · 200 m'].forEach((name,j)=>{
+    const line=add(card,'div','');line.className='row';
+    add(line,'span',name);add(line,'b',fmt(r.scores[j]));
+   });
+   const link=add(card,'a','Open map ↗');
+   link.href='https://www.openstreetmap.org/?mlat='+r.lat+'&mlon='+r.lon+'#map=11/'+r.lat+'/'+r.lon;
+   link.target='_blank';link.rel='noopener';
+  });
+ }
  function draw(){
+  const expanded=$('mode').value==='scan';
+  $('scanSettings').hidden=$('scanHelp').hidden=!expanded;
+  $('preferences').hidden=$('explain').hidden=expanded;
+  if(expanded)return drawScan();
   const sum=weights.reduce((a,b)=>a+b,0);
   weights.forEach((w,i)=>$('o'+i).value=fmt(sum?100*w/sum:0));
   const floor=$('floor').valueAsNumber,target=$('target').value;
@@ -82,10 +113,12 @@ else{
   s.oninput=()=>{weights[i]=+s.value;$('preset').value='custom';limit=10;draw()};
  });
  $('target').value=new URLSearchParams(location.search).get('target')==='hadley'?'hadley':'jezero';
- $('target').onchange=$('floor').oninput=()=>{limit=10;draw()};
+ $('mode').onchange=$('gentle').oninput=$('order').onchange=$('target').onchange=$('floor').oninput=()=>{limit=10;draw()};
  $('preset').onchange=reset;
- $('reset').onclick=()=>{$('preset').value='equal';$('floor').value=40;reset()};
+ $('reset').onclick=()=>{$('gentle').value=0;$('order').value='min';$('preset').value='equal';$('floor').value=40;reset()};
  $('more').onclick=()=>{limit+=10;draw()};
  weights=[...presets.equal];
+ if(new URLSearchParams(location.search).get('mode')==='scan')$('mode').value='scan';
+ fetch('terrain_search.json').then(r=>r.json()).then(data=>{scan=data;if($('mode').value==='scan')draw()}).catch(()=>{if($('mode').value==='scan')draw()});
  fetch('discovery.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{rows=data;reset()}).catch(()=>{$('count').textContent='Could not load the discovery catalogue. Reload to retry.'});
 }
