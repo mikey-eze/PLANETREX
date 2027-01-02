@@ -1,0 +1,197 @@
+{
+  "verified_distances": 628,
+  "sources": {
+    "S46E169": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/S46/S46E169.hgt.gz",
+      "hgt_sha256": "ad769e5b92514b309cc2cf020cf51f0a9b94451c449fd5f77671289fe3d07835"
+    },
+    "S46E170": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/S46/S46E170.hgt.gz",
+      "hgt_sha256": "d9d472d1401993782d29924f1348a4bc0592fe3791c149520af253b7c1470a38"
+    },
+    "S45E169": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/S45/S45E169.hgt.gz",
+      "hgt_sha256": "2803d5e1dc884c9e7d2d34a78ce512bc2385bed60660369581b256be1ccd3578"
+    },
+    "S45E170": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/S45/S45E170.hgt.gz",
+      "hgt_sha256": "b1d36fa1be062c3c4e963237ae6ac25afb5a945e9cf3dec0662c3a4ee46de92f"
+    },
+    "N15W090": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N15/N15W090.hgt.gz",
+      "hgt_sha256": "7679d2805ee463d8f861160873dfa40bd9ba128140620b2c4e0b3d0125ea6de2"
+    },
+    "S31E150": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/S31/S31E150.hgt.gz",
+      "hgt_sha256": "65facd92f1d6e69d85d8cea99bdf9031e90f1ca66e219a9f762472033ccb7591"
+    },
+    "S30E150": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/S30/S30E150.hgt.gz",
+      "hgt_sha256": "3c0ce3f02b8debd44a3d2939637623d17b7a76c4b2d709e5a579e39ba6cca4cc"
+    }
+  },
+  "results": {
+    "earth_-45_+170": {
+      "100": {
+        "skadi": {
+          "coverage": 1.0,
+          "relief_m": 1247.763605218941,
+          "std_m": 200.25841757849727,
+          "robust_relief_m": 620.6405747010438,
+          "slope_deg_p10_p50_p90": [
+            0.979906944810417,
+            3.5273056393102955,
+            15.261210381725265
+          ],
+          "slope_mean_deg": 6.188818355143354,
+          "neighbourhoods": 44288,
+          "median_plane_residual_rms_m": 1.8753263799328859
+        },
+        "distances": {
+          "jezero": {
+            "glo90": 0.1539272,
+            "skadi": 0.1566981
+          },
+          "hadley": {
+            "glo90": 0.3524786,
+            "skadi": 0.3659185
+          }
+        }
+      },
+      "200": {
+        "skadi": {
+          "coverage": 1.0,
+          "relief_m": 1233.2069065361798,
+          "std_m": 199.87350276366456,
+          "robust_relief_m": 615.5804804505951,
+          "slope_deg_p10_p50_p90": [
+            0.9576557352836609,
+            2.897615150606914,
+            11.79670035248046
+          ],
+          "slope_mean_deg": 5.07470735035073,
+          "neighbourhoods": 10828,
+          "median_plane_residual_rms_m": 3.4569340417848817
+        },
+        "distances": {
+          "jezero": {
+            "glo90": 0.2083046,
+            "skadi": 0.2119815
+          },
+          "hadley": {
+            "glo90": 0.4256365,
+            "skadi": 0.4285187
+          }
+        }
+      }
+    },
+    "refined_+15.4500_-89.5500": {
+      "100": {
+        "skadi": {
+          "coverage": 1.0,
+          "relief_m": 1143.5877771001383,
+          "std_m": 310.26700526720595,
+          "robust_relief_m": 892.2303459159905,
+          "slope_deg_p10_p50_p90": [
+            0.22381662922360093,
+            1.9904263704014928,
+            24.784122124024847
+          ],
+          "slope_mean_deg": 8.580751983864454,
+          "neighbourhoods": 44288,
+          "median_plane_residual_rms_m": 1.585983850617081
+        },
+        "distances": {
+          "jezero": {
+            "glo90": 0.3227353,
+            "skadi": 0.2746593
+          },
+          "hadley": {
+            "glo90": 0.1754796,
+            "skadi": 0.2342138
+          }
+        }
+      },
+      "200": {
+        "skadi": {
+          "coverage": 1.0,
+          "relief_m": 1122.7611681077933,
+          "std_m": 310.0039027711638,
+          "robust_relief_m": 892.1138324418774,
+          "slope_deg_p10_p50_p90": [
+            0.11002470404617322,
+            1.6116878862243917,
+            20.81427581921322
+          ],
+          "slope_mean_deg": 7.188382582974178,
+          "neighbourhoods": 10828,
+          "median_plane_residual_rms_m": 2.3328670506855467
+        },
+        "distances": {
+          "jezero": {
+            "glo90": 0.2837927,
+            "skadi": 0.2845586
+          },
+          "hadley": {
+            "glo90": 0.1679116,
+            "skadi": 0.1723915
+          }
+        }
+      }
+    },
+    "refined_-30.0000_+150.4500": {
+      "100": {
+        "skadi": {
+          "coverage": 1.0,
+          "relief_m": 532.5421559783329,
+          "std_m": 122.58225319808489,
+          "robust_relief_m": 376.428095329958,
+          "slope_deg_p10_p50_p90": [
+            0.9897011781346582,
+            2.779765623592074,
+            10.576650235849257
+          ],
+          "slope_mean_deg": 4.4757110676937755,
+          "neighbourhoods": 44288,
+          "median_plane_residual_rms_m": 1.6144768011891686
+        },
+        "distances": {
+          "jezero": {
+            "glo90": 0.2404968,
+            "skadi": 0.2030175
+          },
+          "hadley": {
+            "glo90": 0.4147369,
+            "skadi": 0.454411
+          }
+        }
+      },
+      "200": {
+        "skadi": {
+          "coverage": 1.0,
+          "relief_m": 522.9476593299978,
+          "std_m": 122.39054056173168,
+          "robust_relief_m": 376.37396258188073,
+          "slope_deg_p10_p50_p90": [
+            0.8713379510523639,
+            2.269767536316517,
+            8.361824922728673
+          ],
+          "slope_mean_deg": 3.6105710207801556,
+          "neighbourhoods": 10828,
+          "median_plane_residual_rms_m": 2.839495308211753
+        },
+        "distances": {
+          "jezero": {
+            "glo90": 0.1684056,
+            "skadi": 0.1752301
+          },
+          "hadley": {
+            "glo90": 0.4977196,
+            "skadi": 0.5030422
+          }
+        }
+      }
+    }
+  }
+}
